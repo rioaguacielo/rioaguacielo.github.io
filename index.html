@@ -359,12 +359,33 @@
     .form-msg { font-size: .9rem; font-weight: 600; color: var(--text-main); }
     @media (max-width: 600px) { form.inquiry .row { grid-template-columns: 1fr; } .logo img { height: 22px; } }
     .card-note { margin: 10px 0 0; padding: 8px 10px; font-size: 12.5px; line-height: 1.55; color: #6b5a1e; background: #fbf3dc; border-radius: 4px; }
+    .logo-pair { display: flex; align-items: center; gap: .55rem; }
+    .logo-pair img { height: 24px; width: auto; }
+    .logo-pair .logo-road { height: 22px; }
+    .logo-x, .collab-x { color: var(--accent); font-family: 'Pretendard', sans-serif; font-weight: 300; }
+    .logo-x { font-size: 1.1rem; }
+    .collab { display: flex; align-items: center; flex-wrap: wrap; gap: 1.1rem 1.4rem; margin: .4rem 0 2.2rem; padding: 1.4rem 1.8rem; background: #fff; border: 1px solid var(--border-color); border-radius: 14px; width: fit-content; max-width: 100%; }
+    .collab img { height: 44px; width: auto; display: block; }
+    .collab .collab-road { height: 40px; }
+    .collab-x { font-size: 2rem; line-height: 1; }
+    .about-logos { display: flex; align-items: center; gap: .6rem; margin-bottom: 1.2rem; }
+    .about-logos img { width: 40px; height: 40px; }
+    .about-logos span { color: var(--accent); font-size: 1.2rem; }
+    .about-logos em { font-style: normal; font-weight: 600; margin-left: .4rem; color: var(--text-main); }
+    .logo-pair .logo-mark, .logo-pair .mx { display: none; }
+    @media (max-width: 600px) {
+      .logo-pair .logo-road, .logo-pair .logo-omni, .logo-pair .logo-x:not(.mx) { display: none; }
+      .logo-pair .logo-mark { display: block; height: 30px; width: 30px; }
+      .logo-pair .mx { display: inline; }
+      .collab { flex-direction: column; align-items: flex-start; gap: .6rem; padding: 1.1rem 1.3rem; }
+      .collab img { height: 32px; } .collab .collab-road { height: 29px; } .collab-x { font-size: 1.3rem; }
+    }
 </style>
 </head>
 <body>
   <header>
     <div class="nav-container">
-      <a href="#" class="logo"><img src="images/logo-omnicanvas.svg" alt="OmniCanvas" width="574" height="104" /></a>
+      <a href="#" class="logo logo-pair" aria-label="The Road × OmniCanvas"><img src="images/logo-theroad.png" alt="The Road" width="1032" height="160" class="logo-road" /><span class="logo-x">×</span><img src="images/logo-omnicanvas.svg" alt="OmniCanvas" width="574" height="104" class="logo-omni" /><img src="images/theroad-mark.png" alt="" width="256" height="256" class="logo-mark m1" /><span class="logo-x mx">×</span><img src="images/favicon.svg" alt="" width="64" height="64" class="logo-mark m2" /></a>
       <nav>
         <ul>
           <li><a href="#work">Work</a></li>
@@ -378,8 +399,13 @@
   <main>
     <section class="hero">
       <span class="hero-tag">Newspaper · Editorial · Book · Print · Web · Logo</span>
+      <div class="collab" aria-label="The Road × OmniCanvas">
+        <img src="images/logo-theroad.png" alt="The Road" width="1032" height="160" class="collab-road" />
+        <span class="collab-x">×</span>
+        <img src="images/logo-omnicanvas.svg" alt="OmniCanvas" width="574" height="104" class="collab-omni" />
+      </div>
       <h1>우리가 함께 만들어가는 페이지</h1>
-      <p>인쇄·편집·웹 디자인 작업을 모은 OmniCanvas 포트폴리오입니다.</p>
+      <p>더로드와 옴니캔버스가 함께 작업한 인쇄·편집·웹 디자인 포트폴리오입니다.</p>
     </section>
 
     <section class="work-section" id="work">
@@ -752,6 +778,7 @@
     <div class="about-container">
       <div class="about-box" id="about">
         <h2>About</h2>
+        <div class="about-logos"><img src="images/theroad-mark.png" alt="The Road" width="256" height="256" /><span>×</span><img src="images/favicon.svg" alt="OmniCanvas" width="64" height="64" /><em>The Road × OmniCanvas</em></div>
         <p class="about-text">더로드와 옴니캔버스가 함께 만드는 토탈 프린팅 &amp; 웹 서비스 포트폴리오입니다.<br />
           기자·편집자로 일한 경험을 살려 신문·잡지·책부터 인쇄물, 홈페이지까지 맡습니다.<br />
           <strong>더 나은 미래를 위해, 당신의 디자인을 업그레이드하세요.</strong></p>
@@ -789,7 +816,7 @@
     </div>
   </section>
 
-  <footer>© 2026 OmniCanvas · The Road. All rights reserved.</footer>
+  <footer>© 2026 The Road × OmniCanvas. All rights reserved.</footer>
 
   <script>
     const buttons = document.querySelectorAll('.filter-btn');
