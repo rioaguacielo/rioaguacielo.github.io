@@ -326,6 +326,15 @@
 
     body { word-break: keep-all; overflow-wrap: break-word; }
     .thumb-wrap { display: block; }
+    .thumb-badge { position: absolute; right: .75rem; bottom: .75rem; background: rgba(20,20,20,.72); color: #fff; font-size: .75rem; padding: .25rem .6rem; border-radius: 999px; pointer-events: none; }
+    .lb { position: fixed; inset: 0; background: rgba(15,15,15,.92); display: none; align-items: center; justify-content: center; z-index: 1000; }
+    .lb.open { display: flex; }
+    .lb img { max-width: 92vw; max-height: 86vh; box-shadow: 0 10px 40px rgba(0,0,0,.5); background: #fff; }
+    .lb button { position: absolute; background: none; border: 0; color: #fff; font-size: 2.2rem; cursor: pointer; padding: 1rem; line-height: 1; }
+    .lb .lb-close { top: .5rem; right: .75rem; }
+    .lb .lb-prev { left: .5rem; top: 50%; transform: translateY(-50%); }
+    .lb .lb-next { right: .5rem; top: 50%; transform: translateY(-50%); }
+    .lb .lb-count { position: absolute; bottom: 1rem; left: 50%; transform: translateX(-50%); color: #ddd; font-size: .9rem; }
     .card-tags { list-style: none; display: flex; flex-wrap: wrap; gap: .35rem; margin-top: .9rem; padding: 0; }
     .card-tags li { font-size: .78rem; color: var(--text-muted); border: 1px solid var(--border-color, #e5e2dc); border-radius: 999px; padding: .15rem .6rem; }
     .card-link { display: inline-block; margin-top: 1.1rem; font-size: .9rem; font-weight: 600; color: var(--text-main); border-bottom: 1px solid currentColor; align-self: flex-start; }
@@ -566,6 +575,51 @@
         </article>
 
         <article class="project-card" data-category="book">
+          <a class="thumb-wrap" href="images/works/selection-2025/01.jpg" data-gallery="images/works/selection-2025/01.jpg,images/works/selection-2025/02.jpg,images/works/selection-2025/03.jpg,images/works/selection-2025/04.jpg" target="_blank" rel="noopener">
+            <img src="images/works/selection-2025.jpg" alt="독립잡지 2025 SELECTION 표지" width="960" height="720" loading="lazy" />
+            <span class="thumb-badge">4쪽 보기</span>
+          </a>
+          <div class="card-body">
+            <div>
+              <div class="card-meta"><span>Book · 독립잡지</span><span class="card-year">2025</span></div>
+              <h3 class="card-title">2025 SELECTION</h3>
+              <p class="card-desc">‘소비, 공간, 그리고 한 권의 책’을 주제로 한 독립잡지입니다. 어두운 사진 위에 굵은 타이틀을 얹은 표지와, 사진과 글이 번갈아 흐르는 펼침면을 만들었습니다.</p>
+              <ul class="card-tags"><li>독립잡지</li><li>펼침면 구성</li><li>매거진</li></ul>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="book">
+          <a class="thumb-wrap" href="images/works/go-magazine/01.jpg" data-gallery="images/works/go-magazine/01.jpg,images/works/go-magazine/02.jpg,images/works/go-magazine/03.jpg,images/works/go-magazine/04.jpg,images/works/go-magazine/05.jpg" target="_blank" rel="noopener">
+            <img src="images/works/go-magazine.jpg" alt="G.O. MAGAZINE ART + NATURE 표지" width="960" height="720" loading="lazy" />
+            <span class="thumb-badge">5쪽 보기</span>
+          </a>
+          <div class="card-body">
+            <div>
+              <div class="card-meta"><span>Book · 매거진</span><span class="card-year">2025</span></div>
+              <h3 class="card-title">G.O. MAGAZINE 「ART + NATURE」</h3>
+              <p class="card-desc">예술과 환경을 잇는 활동을 담은 45쪽 A4 매거진입니다. 강한 그린 표지와 인터뷰·기획 기사 내지를 같은 톤으로 엮었습니다.</p>
+              <ul class="card-tags"><li>45쪽</li><li>A4</li><li>인터뷰·기획</li></ul>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="book">
+          <a class="thumb-wrap" href="images/works/bukyeoju-20years/01.jpg" data-gallery="images/works/bukyeoju-20years/01.jpg,images/works/bukyeoju-20years/02.jpg,images/works/bukyeoju-20years/03.jpg,images/works/bukyeoju-20years/04.jpg,images/works/bukyeoju-20years/05.jpg,images/works/bukyeoju-20years/06.jpg,images/works/bukyeoju-20years/07.jpg,images/works/bukyeoju-20years/08.jpg,images/works/bukyeoju-20years/09.jpg,images/works/bukyeoju-20years/10.jpg" target="_blank" rel="noopener">
+            <img src="images/works/bukyeoju-20years.jpg" alt="북여주성당 20년사 표지" width="960" height="720" loading="lazy" />
+            <span class="thumb-badge">10쪽 보기</span>
+          </a>
+          <div class="card-body">
+            <div>
+              <div class="card-meta"><span>Book · 20년사</span><span class="card-year">2024</span></div>
+              <h3 class="card-title">북여주성당 20년사 (2004–2024)</h3>
+              <p class="card-desc">본당 20년의 역사를 정리한 161쪽 기념 책자입니다. 흑백 사진 표지와 내부표지, 연도별 색을 달리한 연혁 페이지, 사계절 화보를 구성했습니다.</p>
+              <ul class="card-tags"><li>161쪽</li><li>기념 책자</li><li>연혁 디자인</li></ul>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="book">
           <a class="thumb-wrap" href="images/works/korea-japan-forum.jpg" target="_blank" rel="noopener">
             <img src="images/works/korea-japan-forum.jpg" alt="제33차 한일포럼 자료집 표지" width="960" height="720" loading="lazy" />
           </a>
@@ -617,6 +671,21 @@
               <h3 class="card-title">단행본 본문 조판 「우아한 쇠퇴」</h3>
               <p class="card-desc">신국판 단행본의 본문 조판 작업입니다. 글이 숨 쉴 수 있는 여백과 행간, 각주 배치를 다듬었습니다.</p>
               <ul class="card-tags"><li>본문 조판</li><li>신국판</li><li>타이포그래피</li></ul>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="book">
+          <a class="thumb-wrap" href="images/works/talent-note/01.jpg" data-gallery="images/works/talent-note/01.jpg,images/works/talent-note/02.jpg,images/works/talent-note/03.jpg,images/works/talent-note/04.jpg,images/works/talent-note/05.jpg" target="_blank" rel="noopener">
+            <img src="images/works/talent-note.jpg" alt="넌 뭘 잘하니 재능관찰 노트 표지" width="960" height="720" loading="lazy" />
+            <span class="thumb-badge">5쪽 보기</span>
+          </a>
+          <div class="card-body">
+            <div>
+              <div class="card-meta"><span>Book · 워크북</span><span class="card-year">2021</span></div>
+              <h3 class="card-title">재능관찰 노트 「넌 뭘 잘하니」</h3>
+              <p class="card-desc">부모가 아이의 재능을 관찰하고 기록하는 130쪽 워크북입니다. 캐릭터 일러스트와 자주색 포인트로 일지·테스트·워크시트 페이지를 통일했습니다.</p>
+              <ul class="card-tags"><li>130쪽</li><li>워크북</li><li>일러스트</li></ul>
             </div>
           </div>
         </article>
@@ -738,6 +807,28 @@
           card.classList.toggle('hidden', f !== 'all' && card.dataset.category !== f);
         });
       });
+    });
+
+    // 책 작업물: 표지를 누르면 내지 여러 쪽을 넘겨 볼 수 있습니다.
+    const lb = document.createElement('div');
+    lb.className = 'lb';
+    lb.innerHTML = '<button class="lb-close" aria-label="닫기">×</button><button class="lb-prev" aria-label="이전">‹</button><img alt="" /><button class="lb-next" aria-label="다음">›</button><span class="lb-count"></span>';
+    document.body.appendChild(lb);
+    let gal = [], gi = 0;
+    const show = () => { lb.querySelector('img').src = gal[gi]; lb.querySelector('.lb-count').textContent = (gi + 1) + ' / ' + gal.length; };
+    const close = () => lb.classList.remove('open');
+    document.querySelectorAll('[data-gallery]').forEach(a => a.addEventListener('click', e => {
+      e.preventDefault(); gal = a.dataset.gallery.split(','); gi = 0; show(); lb.classList.add('open');
+    }));
+    lb.querySelector('.lb-prev').onclick = e => { e.stopPropagation(); gi = (gi - 1 + gal.length) % gal.length; show(); };
+    lb.querySelector('.lb-next').onclick = e => { e.stopPropagation(); gi = (gi + 1) % gal.length; show(); };
+    lb.querySelector('.lb-close').onclick = close;
+    lb.addEventListener('click', e => { if (e.target === lb) close(); });
+    document.addEventListener('keydown', e => {
+      if (!lb.classList.contains('open')) return;
+      if (e.key === 'Escape') close();
+      if (e.key === 'ArrowLeft') lb.querySelector('.lb-prev').click();
+      if (e.key === 'ArrowRight') lb.querySelector('.lb-next').click();
     });
 
     // 문의 양식: 구글 Apps Script로 보내고 결과를 페이지 안에서 보여 줍니다.
