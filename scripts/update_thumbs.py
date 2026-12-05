@@ -9,7 +9,7 @@ BASE = "https://omnicanvas.kr"
 SITES = ["fine_re", "art_yj", "cepca_re", "hwain_s", "yeoju21_re"]
 OUT = Path(__file__).resolve().parent.parent / "images" / "works"
 BLUR_PHONE = {"cepca_re"}  # 썸네일에서 전화번호를 흐리게 처리할 사이트
-THRESHOLD = 0.002  # 눈에 띄게 바뀐 픽셀 비율. 0.2% 미만이면 같은 화면으로 본다.
+THRESHOLD = 0.0003  # 눈에 띄게 바뀐 픽셀 비율. 0.03% 미만이면 같은 화면으로 본다.
 
 FREEZE = "*,*::before,*::after{animation:none!important;transition:none!important;caret-color:transparent!important}"
 
