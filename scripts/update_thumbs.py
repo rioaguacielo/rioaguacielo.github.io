@@ -9,15 +9,16 @@ BASE = "https://omnicanvas.kr"
 SITES = ["fine_re", "art_yj", "cepca_re", "hwain_s", "yeoju21_re"]
 OUT = Path(__file__).resolve().parent.parent / "images" / "works"
 BLUR_PHONE = {"cepca_re"}  # 썸네일에서 전화번호를 흐리게 처리할 사이트
-THRESHOLD = 2.0  # 평균 픽셀 차이(0~255). 이보다 작으면 같은 화면으로 본다.
+THRESHOLD = 0.002  # 눈에 띄게 바뀐 픽셀 비율. 0.2% 미만이면 같은 화면으로 본다.
 
 FREEZE = "*,*::before,*::after{animation:none!important;transition:none!important;caret-color:transparent!important}"
 
 def diff(a, b):
     if a.size != b.size:
         return 999
-    st = ImageStat.Stat(ImageChops.difference(a.convert("RGB"), b.convert("RGB")))
-    return sum(st.mean) / 3
+    g = ImageChops.difference(a.convert("RGB"), b.convert("RGB")).convert("L")
+    hist = g.point(lambda v: 255 if v > 40 else 0).histogram()
+    return hist[255] / (g.size[0] * g.size[1])
 
 changed = []
 with sync_playwright() as p:
@@ -40,7 +41,7 @@ with sync_playwright() as p:
         new = shot.resize((960, 720), Image.LANCZOS)
         path = OUT / f"{s}.jpg"
         d = diff(new, Image.open(path)) if path.exists() else 999
-        print(f"{s}: diff={d:.2f}")
+        print(f"{s}: diff={d:.4f}")
         if d >= THRESHOLD:
             new.save(path, "JPEG", quality=85, optimize=True, progressive=True)
             changed.append(s)
