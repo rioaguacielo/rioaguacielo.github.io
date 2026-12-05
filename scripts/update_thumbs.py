@@ -8,6 +8,7 @@ from playwright.sync_api import sync_playwright
 BASE = "https://omnicanvas.kr"
 SITES = ["fine_re", "art_yj", "cepca_re", "hwain_s", "yeoju21_re"]
 OUT = Path(__file__).resolve().parent.parent / "images" / "works"
+BLUR_PHONE = {"cepca_re"}  # 썸네일에서 전화번호를 흐리게 처리할 사이트
 THRESHOLD = 2.0  # 평균 픽셀 차이(0~255). 이보다 작으면 같은 화면으로 본다.
 
 FREEZE = "*,*::before,*::after{animation:none!important;transition:none!important;caret-color:transparent!important}"
@@ -27,6 +28,10 @@ with sync_playwright() as p:
         try:
             pg.goto(url, wait_until="networkidle", timeout=60000)
             pg.add_style_tag(content=FREEZE)
+            if s in BLUR_PHONE:
+                pg.evaluate("""() => { const re=/\\d{2,4}-\\d{3,4}-\\d{4}/;
+                  for (const el of document.querySelectorAll('body *')) {
+                    if (el.children.length===0 && re.test(el.textContent)) el.style.filter='blur(6px)'; } }""")
             pg.wait_for_timeout(2500)
             shot = Image.open(io.BytesIO(pg.screenshot())).convert("RGB")
         except Exception as e:
