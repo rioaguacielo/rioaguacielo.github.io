@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /story/
+
+Sitemap: https://omnicanvas.kr/sitemap.xml
