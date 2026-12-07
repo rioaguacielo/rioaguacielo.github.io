@@ -469,6 +469,34 @@
       .logo-pair .mx { display: inline; }
       .collab img { height: 20px; } .collab .collab-road { height: 16px; } .collab-x { font-size: 1.05rem; }
     }
+    /* 첫 화면: 네이비 배경 + 올리브 포인트 (2026-12) */
+    :root { --navy: #17233f; --navy-2: #22325a; --olive: #8a9a4b; --olive-light: #b5c27a; }
+    .hero { max-width: none; padding: 0; border-bottom: 0; position: relative; overflow: hidden;
+      background: radial-gradient(120% 140% at 85% 10%, var(--navy-2) 0%, var(--navy) 55%, #111a30 100%); color: #fff; }
+    .hero-inner { position: relative; z-index: 1; max-width: var(--max-width); margin: 0 auto; padding: 6.5rem 2rem 5.5rem; }
+    .hero::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 6px; background: var(--olive); }
+    .hero .hero-tag { color: var(--olive-light); }
+    .hero h1 { color: #fff; }
+    .hero h1 em { font-style: normal; color: var(--olive-light); position: relative; }
+    .hero p { color: rgba(255,255,255,.74); }
+    .hero .collab-x { color: var(--olive-light); }
+    .hero-cta { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 2.2rem; }
+    .hero-cta a { display: inline-block; padding: .85rem 1.6rem; border-radius: 999px; font-weight: 600; font-size: .98rem; transition: all .2s ease; }
+    .btn-olive { background: var(--olive); color: #fff; }
+    .btn-olive:hover { background: var(--olive-light); color: var(--navy); }
+    .btn-line { border: 1px solid rgba(255,255,255,.45); color: #fff; }
+    .btn-line:hover { border-color: var(--olive-light); color: var(--olive-light); }
+    .hero-deco span { position: absolute; border-radius: 50%; pointer-events: none; }
+    .hero-deco .d1 { width: 520px; height: 520px; right: -120px; top: -160px; border: 1px solid rgba(181,194,122,.28); }
+    .hero-deco .d2 { width: 340px; height: 340px; right: 60px; top: 40px; border: 1px solid rgba(255,255,255,.12); }
+    .hero-deco .d3 { width: 210px; height: 210px; right: 230px; bottom: -70px; background: rgba(138,154,75,.22); }
+    .filter-btn:hover, .filter-btn.active { background: var(--navy); border-color: var(--navy); }
+    @media (max-width: 768px) {
+      .hero-inner { padding: 4.2rem 1.25rem 3.6rem; }
+      .hero-deco .d1 { width: 300px; height: 300px; right: -140px; top: -100px; }
+      .hero-deco .d2 { width: 200px; height: 200px; right: -60px; top: 60px; }
+      .hero-deco .d3 { display: none; }
+    }
 </style>
 </head>
 <body>
@@ -488,14 +516,21 @@
 
   <main>
     <section class="hero">
+      <div class="hero-deco" aria-hidden="true"><span class="d1"></span><span class="d2"></span><span class="d3"></span></div>
+      <div class="hero-inner">
       <span class="hero-tag">Newspaper · Editorial · Book · Print · Card News · Web · Logo</span>
       <div class="collab" aria-label="OmniCanvas × The Road">
-        <img src="images/logo-omnicanvas.svg" alt="OmniCanvas" width="574" height="104" class="collab-omni" />
+        <img src="images/logo-omnicanvas-white.svg" alt="OmniCanvas" width="574" height="104" class="collab-omni" />
         <span class="collab-x">×</span>
-        <img src="images/logo-theroad.png" alt="The Road" width="1032" height="160" class="collab-road" />
+        <img src="images/logo-theroad-white.png" alt="The Road" width="1032" height="160" class="collab-road" />
       </div>
-      <h1>우리가 함께 만들어가는 페이지</h1>
+      <h1>우리가 <em>함께</em> 만들어가는 페이지</h1>
       <p>옴니캔버스와 더로드는 여주·이천·양평·원주를 중심으로 서울·경기·인천·강원·충청권의 기관과 소상공인을 위해 홈페이지, 신문·소식지·책, 인쇄물을 만듭니다. 아래는 함께 작업한 인쇄·편집·웹 디자인 포트폴리오입니다.</p>
+      <div class="hero-cta">
+        <a href="#work" class="btn-olive">포트폴리오 보기</a>
+        <a href="#contact" class="btn-line">제작 문의하기</a>
+      </div>
+      </div>
     </section>
 
     <section class="work-section" id="work">
