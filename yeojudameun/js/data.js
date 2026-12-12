@@ -15,6 +15,7 @@ window.BRAND = {
 window.PRODUCTS = [
   {
     id: "peach",
+    url: "https://smartstore.naver.com/terracefarm/products/13168162524",
     name: "콤부차 피치 & 애플민트",
     short: "복숭아",
     color: "#f8dcd3",
@@ -28,6 +29,7 @@ window.PRODUCTS = [
   },
   {
     id: "apple",
+    url: "https://smartstore.naver.com/terracefarm/products/13168162525",
     name: "콤부차 애플 & 애플민트",
     short: "청사과",
     color: "#e2eed1",
@@ -41,6 +43,7 @@ window.PRODUCTS = [
   },
   {
     id: "yuzu",
+    url: "https://smartstore.naver.com/terracefarm/products/13168162527",
     name: "콤부차 유자 & 애플민트",
     short: "유자",
     color: "#fbe6c8",
@@ -55,9 +58,9 @@ window.PRODUCTS = [
 ];
 
 window.SETS = [
-  { img: "img/set30.webp", name: "3가지 맛 세트", sub: "복숭아·청사과·유자 각 1박스 (총 30포)", tag: "처음 드신다면" },
-  { img: "img/set60.webp", name: "3가지 맛 대용량 세트", sub: "맛별 2박스씩 (총 60포) + 전용 텀블러 증정", tag: "텀블러 증정" },
-  { img: "img/bottle.webp", name: "여주담은 전용 보틀", sub: "스틱 한 포 넣고 흔들어 마시는 눈금 보틀", tag: "함께 쓰면 좋아요" }
+  { url: "https://smartstore.naver.com/terracefarm/products/13168162528", img: "img/set30.webp", name: "3가지 맛 세트", sub: "복숭아·청사과·유자 각 1박스 (총 30포)", tag: "처음 드신다면" },
+  { url: "https://smartstore.naver.com/terracefarm/products/13168162529", img: "img/set60.webp", name: "3가지 맛 대용량 세트", sub: "맛별 2박스씩 (총 60포) + 전용 텀블러 증정", tag: "텀블러 증정" },
+  { url: "", img: "img/bottle.webp", name: "여주담은 전용 보틀", sub: "스틱 한 포 넣고 흔들어 마시는 눈금 보틀", tag: "함께 쓰면 좋아요" }
 ];
 
 window.FEATURES = [

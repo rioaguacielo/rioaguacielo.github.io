@@ -8,7 +8,7 @@
 <meta name="description" content="테라스팜의 식품 브랜드 여주담은. 여주에서 직접 기른 허브와 국내산 과일 원료로 만든 제로슈거, 무카페인 허브 콤부차(복숭아, 청사과, 유자).">
 <link rel="icon" href="img/favicon.png">
 <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
-<link rel="stylesheet" href="css/style.css?v=5">
+<link rel="stylesheet" href="css/style.css?v=6">
 </head>
 <body data-page="home">
 <header id="site-header"></header>
@@ -107,8 +107,8 @@
 
 <footer id="site-footer"></footer>
 
-<script src="js/data.js?v=5"></script>
-<script src="js/common.js?v=5"></script>
+<script src="js/data.js?v=6"></script>
+<script src="js/common.js?v=6"></script>
 <script>
   document.querySelectorAll(".store-link").forEach(a => a.href = BRAND.store);
   document.getElementById("features").innerHTML = FEATURES.map(f =>
@@ -123,16 +123,16 @@
         <p class="p-spec">${SPEC.pack} · 1스틱 ${p.kcal}kcal</p>
         <div class="p-btns">
           <a class="btn btn-line sm" href="product.html?id=${p.id}">자세히 보기</a>
-          <a class="btn btn-dark sm" href="${BRAND.store}" target="_blank" rel="noopener">구매하기</a>
+          <a class="btn btn-dark sm" href="${p.url || BRAND.store}" target="_blank" rel="noopener">구매하기</a>
         </div>
       </div>
     </article>`).join("");
   document.getElementById("set-list").innerHTML = SETS.map(x => `
-    <a class="set" href="${BRAND.store}" target="_blank" rel="noopener">
+    <a class="set" href="${x.url || BRAND.store}" target="_blank" rel="noopener">
       <span class="set-img"><img src="${x.img}" alt="${x.name}" loading="lazy"></span>
       <span class="set-tag">${x.tag}</span>
       <b>${x.name}</b><small>${x.sub}</small>
-      <span class="set-go">스토어에서 보기</span>
+      <span class="set-go">${x.url ? "이 구성 구매하기" : "스토어에서 보기"}</span>
     </a>`).join("");
 </script>
 </body>
