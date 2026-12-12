@@ -7,7 +7,7 @@
 <title>제품 | 여주담은</title>
 <link rel="icon" href="img/favicon.png">
 <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
-<link rel="stylesheet" href="css/style.css?v=4">
+<link rel="stylesheet" href="css/style.css?v=5">
 </head>
 <body data-page="products">
 <header id="site-header"></header>
@@ -23,8 +23,8 @@
 
 <footer id="site-footer"></footer>
 
-<script src="js/data.js?v=4"></script>
-<script src="js/common.js?v=4"></script>
+<script src="js/data.js?v=5"></script>
+<script src="js/common.js?v=5"></script>
 <script>
   const id = new URLSearchParams(location.search).get("id");
   const p = PRODUCTS.find(x => x.id === id) || PRODUCTS[0];
@@ -33,10 +33,10 @@
     <nav class="crumb" aria-label="현재 위치"><a href="index.html">홈</a> / <a href="index.html#products">제품</a> / ${p.short}</nav>
     <div class="pd-grid" style="--c:${p.color};--ink:${p.ink}">
       <div class="pd-imgs">
-        <figure class="pd-main"><img id="pd-main" src="${p.img}" alt="여주담은 ${p.name} 패키지"></figure>
+        <figure class="pd-main cover"><img id="pd-main" src="${p.drink}" alt="${p.short} 맛 콤부차를 탄 음료"></figure>
         <div class="pd-thumbs" role="list">
-          ${[[p.img, p.name + " 패키지"], ["img/set30.webp", "3가지 맛 세트"], ["img/model.webp", "스틱을 든 모델"], [p.drink, p.short + " 음료 연출"]].map(([src, alt], i) =>
-            `<button type="button" role="listitem" class="${i === 0 ? "on" : ""}" data-src="${src}" data-alt="${alt}" aria-label="${alt} 보기"><img src="${src}" alt=""></button>`).join("")}
+          ${[[p.drink, p.short + " 맛 콤부차를 탄 음료", 1], [p.img, "여주담은 " + p.name + " 패키지", 0], ["img/set30.webp", "3가지 맛 세트", 0], ["img/model.webp", "스틱을 든 모델", 1]].map(([src, alt, cover], i) =>
+            `<button type="button" role="listitem" class="${i === 0 ? "on" : ""} ${cover ? "cover" : "fit"}" data-src="${src}" data-alt="${alt}" data-cover="${cover}" aria-label="${alt} 보기"><img src="${src}" alt=""></button>`).join("")}
         </div>
       </div>
       <div class="pd-info">
@@ -59,12 +59,12 @@
   document.querySelectorAll(".pd-thumbs button").forEach(b => b.addEventListener("click", () => {
     const m = document.getElementById("pd-main");
     m.src = b.dataset.src; m.alt = b.dataset.alt;
-    m.parentElement.classList.toggle("cover", !/box-/.test(b.dataset.src));
+    m.parentElement.classList.toggle("cover", b.dataset.cover === "1");
     document.querySelectorAll(".pd-thumbs button").forEach(x => x.classList.toggle("on", x === b));
   }));
   document.getElementById("others").innerHTML = PRODUCTS.filter(x => x.id !== p.id).map(o => `
     <article class="p-card" style="--c:${o.color};--ink:${o.ink}">
-      <a class="p-img box" href="product.html?id=${o.id}"><img src="${o.img}" alt="여주담은 ${o.name} 패키지" loading="lazy"></a>
+      <a class="p-img glass" href="product.html?id=${o.id}"><img src="${o.drink}" alt="${o.short} 맛 콤부차를 탄 음료" loading="lazy"><img class="p-box" src="${o.img}" alt="여주담은 ${o.name} 패키지" loading="lazy"></a>
       <div class="p-body">
         <span class="p-flavor">${o.short}</span>
         <h3><a href="product.html?id=${o.id}">${o.name}</a></h3>

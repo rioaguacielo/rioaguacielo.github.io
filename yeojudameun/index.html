@@ -8,7 +8,7 @@
 <meta name="description" content="테라스팜의 식품 브랜드 여주담은. 여주에서 직접 기른 허브와 국내산 과일 원료로 만든 제로슈거, 무카페인 허브 콤부차(복숭아, 청사과, 유자).">
 <link rel="icon" href="img/favicon.png">
 <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
-<link rel="stylesheet" href="css/style.css?v=4">
+<link rel="stylesheet" href="css/style.css?v=5">
 </head>
 <body data-page="home">
 <header id="site-header"></header>
@@ -107,15 +107,15 @@
 
 <footer id="site-footer"></footer>
 
-<script src="js/data.js?v=4"></script>
-<script src="js/common.js?v=4"></script>
+<script src="js/data.js?v=5"></script>
+<script src="js/common.js?v=5"></script>
 <script>
   document.querySelectorAll(".store-link").forEach(a => a.href = BRAND.store);
   document.getElementById("features").innerHTML = FEATURES.map(f =>
     `<li><span class="f-ic">${featureIcon(f.k)}</span><b>${f.t}</b><small>${f.d}</small></li>`).join("");
   document.getElementById("product-list").innerHTML = PRODUCTS.map(p => `
     <article class="p-card" style="--c:${p.color};--ink:${p.ink}">
-      <a class="p-img box" href="product.html?id=${p.id}"><img src="${p.img}" alt="여주담은 ${p.name} 패키지" loading="lazy"></a>
+      <a class="p-img glass" href="product.html?id=${p.id}"><img src="${p.drink}" alt="${p.short} 맛 콤부차를 탄 음료" loading="lazy"><img class="p-box" src="${p.img}" alt="여주담은 ${p.name} 패키지" loading="lazy"></a>
       <div class="p-body">
         <span class="p-flavor">${p.short}</span>
         <h3><a href="product.html?id=${p.id}">${p.name}</a></h3>
