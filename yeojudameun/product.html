@@ -69,7 +69,7 @@
         <span class="p-flavor">${o.short}</span>
         <h3><a href="product.html?id=${o.id}">${o.name}</a></h3>
         <p>${o.line}</p>
-        <div class="p-btns"><a class="btn btn-line sm" href="product.html?id=${o.id}">자세히 보기</a><a class="btn btn-dark sm" href="${p.url || BRAND.store}" target="_blank" rel="noopener">구매하기</a></div>
+        <div class="p-btns"><a class="btn btn-line sm" href="product.html?id=${o.id}">자세히 보기</a><a class="btn btn-dark sm" href="${o.url || BRAND.store}" target="_blank" rel="noopener">구매하기</a></div>
       </div>
     </article>`).join("");
 </script>
