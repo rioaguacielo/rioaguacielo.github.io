@@ -44,6 +44,7 @@ window.PRODUCTS = [
   {
     id: "yuzu",
     url: "https://smartstore.naver.com/terracefarm/products/13168162527",
+    buyLabel: "3종 세트로 구매",
     name: "콤부차 유자 & 애플민트",
     short: "유자",
     color: "#fbe6c8",
@@ -58,9 +59,10 @@ window.PRODUCTS = [
 ];
 
 window.SETS = [
-  { url: "https://smartstore.naver.com/terracefarm/products/13168162528", img: "img/set30.webp", name: "3가지 맛 세트", sub: "복숭아·청사과·유자 각 1박스 (총 30포)", tag: "처음 드신다면" },
-  { url: "https://smartstore.naver.com/terracefarm/products/13168162529", img: "img/set60.webp", name: "3가지 맛 대용량 세트", sub: "복숭아·사과·유자 10박스 (총 100포) + 텀블러 증정", tag: "텀블러 증정" },
-  { url: "", img: "img/bottle.webp", name: "여주담은 전용 보틀", sub: "스틱 한 포 넣고 흔들어 마시는 눈금 보틀", tag: "함께 쓰면 좋아요" }
+  { url: "https://smartstore.naver.com/terracefarm/products/13168162527", img: "img/set30.webp", name: "3가지 맛 3박스", sub: "복숭아·사과·유자 10개입 3박스 (총 30포)", tag: "처음 드신다면" },
+  { url: "https://smartstore.naver.com/terracefarm/products/13168162528", img: "img/set60.webp", name: "3가지 맛 6박스", sub: "10개입 6박스 (총 60포)", tag: "넉넉하게" },
+  { url: "https://smartstore.naver.com/terracefarm/products/13168162529", img: "img/set60.webp", name: "3가지 맛 10박스", sub: "10개입 10박스 (총 100포), 1포당 가장 알뜰", tag: "가장 알뜰" },
+  { url: "https://smartstore.naver.com/terracefarm/products/13168162527", img: "img/bottle.webp", name: "여주담은 텀블러", sub: "상품 구매 시 추가 옵션으로 함께 담을 수 있어요", tag: "추가 옵션" }
 ];
 
 window.FEATURES = [
