@@ -11,6 +11,7 @@
     sugar: '<path d="M14 18h20v20H14z"/><path d="M14 18l6-6h20l-6 6M34 38l6-6V12"/><path d="M8 44L44 8"/>',
     caffeine: '<ellipse cx="26" cy="26" rx="12" ry="17" transform="rotate(35 26 26)"/><path d="M19 35c6-4 8-14 14-18"/><path d="M8 44L44 8"/>',
     fiber: '<path d="M26 44V18"/><path d="M26 30c-10 0-14-8-14-14 8 0 14 4 14 14zM26 24c0-10 6-14 14-14 0 8-4 14-14 14z"/>',
+    kcal: '<path d="M26 8c6 8 12 13 12 22a12 12 0 0 1-24 0c0-6 3-9 6-12 0 5 2 7 4 7 0-6-1-11 2-17z"/>',
     lacto: '<circle cx="18" cy="20" r="6"/><circle cx="33" cy="17" r="4"/><circle cx="31" cy="33" r="7"/><circle cx="16" cy="36" r="3.5"/>'
   };
   window.featureIcon = k => `<svg viewBox="0 0 52 52" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICON[k] || ""}</svg>`;

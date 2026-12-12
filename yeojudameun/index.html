@@ -19,14 +19,14 @@
       <div class="hero-text">
         <p class="hero-kicker">여주담은 허브 콤부차</p>
         <h1>여주에서 기른 허브,<br>한 포에 담았어요</h1>
-        <p class="lead">설탕도 카페인도 없이 가볍게. 찬물, 따뜻한 물, 탄산수 어디에든 한 포 넣고 저으면 끝이에요.</p>
+        <p class="lead">당류 0g, 카페인 없이 가볍게. 여주에서 10년째 허브를 기르는 농부의 애플민트에 국내산 과일을 더했어요.</p>
         <div class="btns">
           <a class="btn btn-dark" href="#products">세 가지 맛 보기</a>
           <a class="btn btn-line store-link" target="_blank" rel="noopener">스마트스토어에서 구매</a>
         </div>
       </div>
       <figure class="hero-img">
-        <img src="img/hero.webp" alt="복숭아, 청사과, 유자 허브 콤부차를 탄 세 잔의 음료와 허브">
+        <img src="img/gift.webp" alt="여주담은 콤부차를 마시는 모델과 선물 세트, 세 가지 맛 박스와 보틀">
       </figure>
     </div>
   </section>
@@ -36,14 +36,25 @@
     <div class="container">
       <div class="sec-hd">
         <h2>세 가지 맛</h2>
-        <p>스틱 하나, 5g. 기분 따라 골라 드세요.</p>
+        <p>모두 여주 애플민트가 들어가요. 기분 따라 골라 드세요.</p>
       </div>
       <div class="products" id="product-list"></div>
     </div>
   </section>
 
+
+  <section class="sec sets" id="sets">
+    <div class="container">
+      <div class="sec-hd"><h2>구성 고르기</h2><p>맛보기부터 넉넉한 대용량까지. 구매는 스마트스토어에서 할 수 있어요.</p></div>
+      <div class="set-list" id="set-list"></div>
+    </div>
+  </section>
+
   <section class="sec how" id="how">
     <div class="container">
+      <div class="how-grid">
+        <figure class="how-img"><img src="img/model.webp" alt="세 가지 맛 스틱을 들고 있는 모델" loading="lazy"></figure>
+        <div>
       <div class="sec-hd"><h2>마시는 법</h2><p>컵 하나만 있으면 어디서든 만들 수 있어요.</p></div>
       <ol class="steps">
         <li><h3>한 포 뜯기</h3><p>스틱 한 포(5g)를 컵에 털어 넣어요.</p></li>
@@ -55,6 +66,8 @@
         <li><b>따뜻한 물</b><span>향긋한 허브차처럼</span></li>
         <li><b>탄산수</b><span>톡 쏘는 에이드처럼</span></li>
       </ul>
+        </div>
+      </div>
     </div>
   </section>
 
@@ -102,18 +115,25 @@
     `<li><span class="f-ic">${featureIcon(f.k)}</span><b>${f.t}</b><small>${f.d}</small></li>`).join("");
   document.getElementById("product-list").innerHTML = PRODUCTS.map(p => `
     <article class="p-card" style="--c:${p.color};--ink:${p.ink}">
-      <a class="p-img" href="product.html?id=${p.id}"><img src="${p.img}" alt="${p.short} 맛 허브 콤부차를 탄 음료" loading="lazy"></a>
+      <a class="p-img box" href="product.html?id=${p.id}"><img src="${p.img}" alt="여주담은 ${p.name} 패키지" loading="lazy"></a>
       <div class="p-body">
         <span class="p-flavor">${p.short}</span>
-        <h3><a href="product.html?id=${p.id}">여주담은 ${p.name}</a></h3>
+        <h3><a href="product.html?id=${p.id}">${p.name}</a></h3>
         <p>${p.line}</p>
-        <p class="p-spec">${SPEC.pack}</p>
+        <p class="p-spec">${SPEC.pack} · 1스틱 ${p.kcal}kcal</p>
         <div class="p-btns">
           <a class="btn btn-line sm" href="product.html?id=${p.id}">자세히 보기</a>
           <a class="btn btn-dark sm" href="${BRAND.store}" target="_blank" rel="noopener">구매하기</a>
         </div>
       </div>
     </article>`).join("");
+  document.getElementById("set-list").innerHTML = SETS.map(x => `
+    <a class="set" href="${BRAND.store}" target="_blank" rel="noopener">
+      <span class="set-img"><img src="${x.img}" alt="${x.name}" loading="lazy"></span>
+      <span class="set-tag">${x.tag}</span>
+      <b>${x.name}</b><small>${x.sub}</small>
+      <span class="set-go">스토어에서 보기</span>
+    </a>`).join("");
 </script>
 </body>
 </html>

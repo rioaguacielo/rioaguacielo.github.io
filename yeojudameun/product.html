@@ -32,7 +32,7 @@
   document.getElementById("pd").innerHTML = `
     <nav class="crumb" aria-label="현재 위치"><a href="index.html">홈</a> / <a href="index.html#products">제품</a> / ${p.short}</nav>
     <div class="pd-grid" style="--c:${p.color};--ink:${p.ink}">
-      <figure class="pd-img"><img src="${p.img}" alt="${p.short} 맛 허브 콤부차를 탄 음료"><figcaption>음료 연출 이미지입니다. 제품 사진은 받는 대로 넣습니다.</figcaption></figure>
+      <div class="pd-imgs"><figure class="pd-img box"><img src="${p.img}" alt="여주담은 ${p.name} 패키지"></figure><figure class="pd-img sub"><img src="${p.drink}" alt="${p.short} 맛 콤부차를 탄 음료"><figcaption>음료 연출 이미지</figcaption></figure></div>
       <div class="pd-info">
         <span class="p-flavor">${p.short}</span>
         <h1>여주담은 ${p.name}</h1>
@@ -41,6 +41,8 @@
         <ul class="pd-feat">${FEATURES.map(f => `<li><span class="f-ic">${featureIcon(f.k)}</span>${f.t}</li>`).join("")}</ul>
         <dl class="pd-spec">
           <dt>구성</dt><dd>${SPEC.pack}</dd>
+          <dt>열량</dt><dd>1스틱당 ${p.kcal}kcal, 당류 0g</dd>
+          <dt>주원료</dt><dd>${p.base}</dd>
           <dt>특징</dt><dd><ul>${SPEC.points.map(x => `<li>${x}</li>`).join("")}</ul></dd>
           <dt>드시는 법</dt><dd>${SPEC.how}</dd>
           <dt>가격·배송</dt><dd>스마트스토어에서 확인하실 수 있어요.</dd>
@@ -50,10 +52,10 @@
     </div>`;
   document.getElementById("others").innerHTML = PRODUCTS.filter(x => x.id !== p.id).map(o => `
     <article class="p-card" style="--c:${o.color};--ink:${o.ink}">
-      <a class="p-img" href="product.html?id=${o.id}"><img src="${o.img}" alt="${o.short} 맛 허브 콤부차를 탄 음료" loading="lazy"></a>
+      <a class="p-img box" href="product.html?id=${o.id}"><img src="${o.img}" alt="여주담은 ${o.name} 패키지" loading="lazy"></a>
       <div class="p-body">
         <span class="p-flavor">${o.short}</span>
-        <h3><a href="product.html?id=${o.id}">여주담은 ${o.name}</a></h3>
+        <h3><a href="product.html?id=${o.id}">${o.name}</a></h3>
         <p>${o.line}</p>
         <div class="p-btns"><a class="btn btn-line sm" href="product.html?id=${o.id}">자세히 보기</a><a class="btn btn-dark sm" href="${BRAND.store}" target="_blank" rel="noopener">구매하기</a></div>
       </div>

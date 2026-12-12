@@ -47,11 +47,11 @@ button { font: inherit; cursor: pointer; color: inherit; }
 /* hero */
 .hero { padding: 56px 0 64px; }
 .features-band { background: var(--cream); }
-.hero-grid { display: grid; grid-template-columns: 5fr 7fr; gap: 56px; align-items: center; }
+.hero-grid { display: grid; grid-template-columns: 6fr 5fr; gap: 56px; align-items: center; }
 .hero-kicker { display: inline-block; font-size: 14px; font-weight: 700; color: var(--brown); background: var(--yellow); padding: 4px 12px; border-radius: 999px; margin-bottom: 18px; }
 .hero h1 { font-size: clamp(32px, 4.2vw, 52px); line-height: 1.25; font-weight: 800; letter-spacing: -.035em; }
 .hero .lead { font-size: 17px; color: var(--sub); margin: 20px 0 30px; max-width: 26em; }
-.hero-img { border-radius: 28px; overflow: hidden; aspect-ratio: 3 / 2; background: var(--cream); }
+.hero-img { border-radius: 28px; overflow: hidden; aspect-ratio: 1 / 1; max-height: 620px; background: #ffe4e9; }
 .hero-img img { width: 100%; height: 100%; object-fit: cover; }
 
 .features { list-style: none; display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; padding: 44px 0; }
@@ -180,4 +180,53 @@ footer#site-footer { background: var(--dark); color: #b9aea4; font-size: 13.5px;
   .pd-feat { grid-template-columns: repeat(2, 1fr); }
   .proof { padding: 60px 0; }
   .ft-right { align-items: flex-start; }
+}
+
+/* 실제 패키지 사진 */
+.p-img.box { background: #fffbfc; padding: 18px 26px 0; aspect-ratio: auto; display: flex; align-items: flex-end; justify-content: center; border-bottom: 6px solid var(--c); }
+.p-img.box img { width: 78%; height: auto; object-fit: contain; filter: drop-shadow(0 14px 18px rgba(74,35,16,.12)); }
+.products.two .p-img.box { aspect-ratio: auto; }
+.products.two .p-img.box img { width: 46%; }
+
+/* 구성 */
+.sets { padding-top: 0; }
+.set-list { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.set { background: #fff; border: 1px solid var(--line); border-radius: var(--r); padding: 0 0 22px; display: flex; flex-direction: column; overflow: hidden; transition: border-color .15s; }
+.set:hover { border-color: var(--dark); }
+.set-img { background: #fffbfc; aspect-ratio: 1 / 1; display: block; }
+.set-img img { width: 100%; height: 100%; object-fit: contain; }
+.set-tag { align-self: flex-start; margin: 16px 22px 8px; font-size: 12.5px; font-weight: 800; background: var(--yellow); color: var(--brown); padding: 3px 11px; border-radius: 999px; }
+.set b { font-size: 18px; font-weight: 800; letter-spacing: -.03em; margin: 0 22px; }
+.set small { color: var(--sub); font-size: 14.5px; margin: 4px 22px 0; }
+.set-go { margin: 14px 22px 0; font-size: 14px; font-weight: 700; text-decoration: underline; text-underline-offset: 4px; }
+
+/* 마시는 법 사진 */
+.how-grid { display: grid; grid-template-columns: 5fr 7fr; gap: 48px; align-items: start; }
+.how-img { border-radius: 28px; overflow: hidden; background: #fde4ec; position: sticky; top: 120px; }
+.how-img img { width: 100%; aspect-ratio: 1 / 1; object-fit: cover; }
+.how .steps { grid-template-columns: 1fr; gap: 12px; }
+.how .steps li { display: grid; grid-template-columns: 38px 1fr; column-gap: 16px; padding: 20px 22px; }
+.how .steps li::before { margin: 0; grid-row: span 2; }
+.how .waters { grid-template-columns: 1fr; gap: 10px; margin-top: 12px; }
+
+/* 상세 이미지 */
+.pd-imgs { display: grid; grid-template-columns: 1fr; gap: 14px; position: sticky; top: 120px; }
+.pd-img.box { position: static; background: #fffbfc; border: 1px solid var(--line); padding: 30px; display: flex; justify-content: center; }
+.pd-img.box img { width: 70%; aspect-ratio: auto; object-fit: contain; filter: drop-shadow(0 18px 22px rgba(74,35,16,.14)); }
+.pd-img.sub { position: static; display: grid; grid-template-columns: 120px 1fr; align-items: center; background: var(--c); }
+.pd-img.sub img { aspect-ratio: 1; width: 120px; }
+.pd-img.sub figcaption { text-align: left; }
+
+@media (max-width: 900px) {
+  .set-list { grid-template-columns: 1fr 1fr; }
+  .how-grid { grid-template-columns: 1fr; gap: 28px; }
+  .how-img { position: static; }
+  .how-img img { aspect-ratio: 4 / 3; object-position: center 30%; }
+  .pd-imgs { position: static; }
+}
+@media (max-width: 600px) {
+  .set-list { grid-template-columns: 1fr; }
+  .p-img.box { padding: 14px 10px 0; border-bottom: 0; border-right: 5px solid var(--c); align-items: center; }
+  .p-img.box img { width: 92%; }
+  .hero-img { aspect-ratio: 1 / 1; }
 }
