@@ -7,7 +7,7 @@
 <title>제품 | 여주담은</title>
 <link rel="icon" href="img/favicon.png">
 <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
-<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/style.css?v=2">
 </head>
 <body data-page="products">
 <header id="site-header"></header>
@@ -23,8 +23,8 @@
 
 <footer id="site-footer"></footer>
 
-<script src="js/data.js"></script>
-<script src="js/common.js"></script>
+<script src="js/data.js?v=2"></script>
+<script src="js/common.js?v=2"></script>
 <script>
   const id = new URLSearchParams(location.search).get("id");
   const p = PRODUCTS.find(x => x.id === id) || PRODUCTS[0];
