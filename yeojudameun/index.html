@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>여주담은 | 여주에서 기른 허브로 만든 허브 콤부차</title>
+<meta name="description" content="테라스팜의 식품 브랜드 여주담은. 여주에서 직접 기른 허브와 국내산 과일 원료로 만든 제로슈거, 무카페인 허브 콤부차(복숭아, 청사과, 유자).">
+<link rel="icon" href="img/favicon.png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="home">
+<header id="site-header"></header>
+
+<main>
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-text">
+        <p class="hero-kicker">여주담은 허브 콤부차</p>
+        <h1>여주에서 기른 허브,<br>한 포에 담았어요</h1>
+        <p class="lead">설탕도 카페인도 없이 가볍게. 찬물, 따뜻한 물, 탄산수 어디에든 한 포 넣고 저으면 끝이에요.</p>
+        <div class="btns">
+          <a class="btn btn-dark" href="#products">세 가지 맛 보기</a>
+          <a class="btn btn-line store-link" target="_blank" rel="noopener">스마트스토어에서 구매</a>
+        </div>
+      </div>
+      <figure class="hero-img">
+        <img src="img/hero.webp" alt="복숭아, 청사과, 유자 허브 콤부차를 탄 세 잔의 음료와 허브">
+      </figure>
+    </div>
+  </section>
+  <div class="features-band"><ul class="features container" id="features" aria-label="제품 특징"></ul></div>
+
+  <section class="sec" id="products">
+    <div class="container">
+      <div class="sec-hd">
+        <h2>세 가지 맛</h2>
+        <p>스틱 하나, 5g. 기분 따라 골라 드세요.</p>
+      </div>
+      <div class="products" id="product-list"></div>
+    </div>
+  </section>
+
+  <section class="sec how" id="how">
+    <div class="container">
+      <div class="sec-hd"><h2>마시는 법</h2><p>컵 하나만 있으면 어디서든 만들 수 있어요.</p></div>
+      <ol class="steps">
+        <li><h3>한 포 뜯기</h3><p>스틱 한 포(5g)를 컵에 털어 넣어요.</p></li>
+        <li><h3>물 붓기</h3><p>찬물, 따뜻한 물, 탄산수 중 원하는 걸로 한 컵 채워요.</p></li>
+        <li><h3>저어서 마시기</h3><p>잘 저어 녹이면 완성. 얼음을 넣으면 더 시원해요.</p></li>
+      </ol>
+      <ul class="waters">
+        <li><b>찬물</b><span>상큼한 아이스티처럼</span></li>
+        <li><b>따뜻한 물</b><span>향긋한 허브차처럼</span></li>
+        <li><b>탄산수</b><span>톡 쏘는 에이드처럼</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="story" id="story">
+    <div class="container story-grid">
+      <figure class="story-img"><img src="img/farm.webp" alt="여주 허브 농장에서 갓 수확한 허브를 바구니에 담는 모습" loading="lazy"></figure>
+      <div class="story-text">
+        <h2>여주의 흙에서<br>허브부터 기릅니다</h2>
+        <p>여주담은은 테라스팜이 만드는 식품 브랜드예요. 경기도 여주에서 직접 허브를 기르고, 국내산 과일 원료를 더해 일상에서 쉽게 즐길 수 있는 허브 음료를 만듭니다.</p>
+        <p>제품은 HACCP 인증을 받은 제조 시설에서 생산해요.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="proof" aria-labelledby="proof-title">
+    <div class="container">
+      <h2 id="proof-title">여주담은이 걸어온 길</h2>
+      <ul class="proof-list">
+        <li><b>636%</b><span>와디즈 펀딩 달성</span></li>
+        <li><b>항저우</b><span>중국 수출</span></li>
+        <li><b>HACCP</b><span>인증 시설에서 생산</span></li>
+        <li><b>온·오프라인</b><span>다양한 유통·판매</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="cta">
+    <div class="container cta-in">
+      <div>
+        <h2>오늘 한 잔, 여주담은</h2>
+        <p>제품 구매와 배송 문의는 네이버 스마트스토어에서 도와드려요.</p>
+      </div>
+      <a class="btn btn-dark store-link" target="_blank" rel="noopener">스마트스토어 바로가기</a>
+    </div>
+  </section>
+</main>
+
+<footer id="site-footer"></footer>
+
+<script src="js/data.js"></script>
+<script src="js/common.js"></script>
+<script>
+  document.querySelectorAll(".store-link").forEach(a => a.href = BRAND.store);
+  document.getElementById("features").innerHTML = FEATURES.map(f =>
+    `<li><span class="f-ic">${featureIcon(f.k)}</span><b>${f.t}</b><small>${f.d}</small></li>`).join("");
+  document.getElementById("product-list").innerHTML = PRODUCTS.map(p => `
+    <article class="p-card" style="--c:${p.color};--ink:${p.ink}">
+      <a class="p-img" href="product.html?id=${p.id}"><img src="${p.img}" alt="${p.short} 맛 허브 콤부차를 탄 음료" loading="lazy"></a>
+      <div class="p-body">
+        <span class="p-flavor">${p.short}</span>
+        <h3><a href="product.html?id=${p.id}">여주담은 ${p.name}</a></h3>
+        <p>${p.line}</p>
+        <p class="p-spec">${SPEC.pack}</p>
+        <div class="p-btns">
+          <a class="btn btn-line sm" href="product.html?id=${p.id}">자세히 보기</a>
+          <a class="btn btn-dark sm" href="${BRAND.store}" target="_blank" rel="noopener">구매하기</a>
+        </div>
+      </div>
+    </article>`).join("");
+</script>
+</body>
+</html>
