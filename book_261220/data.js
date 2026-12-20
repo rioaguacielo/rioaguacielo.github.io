@@ -72,6 +72,91 @@ window.LIBRARY = {
               id: "2.1.3",
               la: "quosdam torquet cupido militiae numquam non aut alienis periculis intentos aut suis anxios; sunt quos ingratus superiorum cultus voluntaria servitute consumat.",
               ko: "전쟁에서 공을 세우려다 늘 남을 해칠 궁리를 하거나 제 목숨을 걱정하며 시달리는 사람도 있습니다. 알아주지도 않는 윗사람을 섬기느라 스스로 종살이를 하며 닳아 가는 사람도 있지요."
+            },
+            {
+              id: "2.2.1",
+              la: "Multos aut affectatio alienae fortunae aut suae querella detinuit; plerosque nihil certum sequentes vaga et inconstans et sibi displicens levitas per nova consilia iactavit.",
+              ko: "남의 처지를 부러워하거나 제 처지를 불평하느라 발이 묶인 사람도 많습니다. 대부분은 뚜렷한 목표 없이, 늘 흔들리고 제게 불만인 가벼운 마음에 휘둘려 새 계획만 옮겨 다니지요."
+            },
+            {
+              id: "2.2.2",
+              la: "quibusdam nihil, quo cursum derigant, placet, sed marcentis oscitantisque fata deprendunt, adeo ut quod apud maximum poetarum more oraculi dictum est, verum esse non dubitem: \"Exigua pars est vitae, qua vivimus.\"",
+              ko: "어떤 사람은 어디로 갈지 끝내 정하지 못합니다. 그렇게 시들어 하품만 하다가 죽음을 맞지요. 그러니 가장 위대한 시인이 신탁처럼 남긴 말이 참이라고 믿을 수밖에 없습니다. \"우리가 정말 사는 삶은 아주 작은 부분일 뿐이다.\""
+            },
+            {
+              id: "2.2.3",
+              la: "Ceterum quidem omne spatium non vita sed tempus est.",
+              ko: "나머지는 모두 삶이 아니라 그저 시간일 뿐입니다."
+            },
+            {
+              id: "2.3.1",
+              la: "Urgent et circumstant vitia undique nec resurgere aut in dispectum veri attollere oculos sinunt, sed immersos et in cupiditatem infixos premunt.",
+              ko: "악덕이 사방에서 몰려와 사람을 에워쌉니다. 일어서지도, 눈을 들어 참된 것을 보지도 못하게 하고, 욕망에 깊이 빠진 채로 짓누르지요."
+            },
+            {
+              id: "2.3.2",
+              la: "Numquam illis recurrere ad se licet; si quando aliqua fortuito quies contigit, velut profundum mare, in quo post ventum quoque volutatio est, fluctuantur nec umquam illis a cupiditatibus suis otium stat.",
+              ko: "그들은 한 번도 자기 자신에게 돌아가지 못합니다. 어쩌다 잠깐 고요가 찾아와도, 바람이 그친 뒤에도 출렁이는 깊은 바다처럼 계속 흔들립니다. 욕망에서 벗어나 쉴 틈이 끝내 없지요."
+            },
+            {
+              id: "2.4.1",
+              la: "De istis me putas dicere, quorum in confesso mala sunt?",
+              ko: "제가 누가 봐도 잘못 사는 사람들 이야기만 한다고 생각하십니까?"
+            },
+            {
+              id: "2.4.2",
+              la: "Aspice illos, ad quorum felicitatem concurritur; bonis suis offocantur.",
+              ko: "모두가 부러워 몰려드는 행복한 사람들을 보십시오. 그들은 제가 가진 좋은 것들에 숨이 막혀 있습니다."
+            },
+            {
+              id: "2.4.3",
+              la: "Quam multis divitiae graves sunt!",
+              ko: "재산이 짐이 된 사람이 얼마나 많습니까!"
+            },
+            {
+              id: "2.4.4",
+              la: "Quam multorum eloquentia et cotidiana ostentandi ingenii sollicitatio sanguinem educit!",
+              ko: "말솜씨를 뽐내고 날마다 재주를 보이려 애쓰느라 피가 마르는 사람은 또 얼마나 많습니까!"
+            },
+            {
+              id: "2.4.5",
+              la: "Quam multi continuis voluptatibus pallent!",
+              ko: "끝없는 쾌락에 얼굴이 창백해진 사람은 얼마나 많습니까!"
+            },
+            {
+              id: "2.4.6",
+              la: "Quam multis nihil liberi relinquit circumfusus clientium populus!",
+              ko: "둘러싼 추종자 무리 때문에 자유로운 틈이 조금도 없는 사람은 얼마나 많습니까!"
+            },
+            {
+              id: "2.4.7",
+              la: "Omnis denique istos ab infimis usque ad summos pererra: hic advocat, hic adest, ille periclitatur, ille defendit, ille iudicat, nemo se sibi vindicat, alius in alium consumitur.",
+              ko: "가장 낮은 사람부터 가장 높은 사람까지 두루 살펴보십시오. 이 사람은 변호를 부탁하고, 저 사람은 곁에서 거들고, 누구는 재판에 걸려 있고, 누구는 변호하고, 누구는 판결합니다. 자기 자신을 되찾는 사람은 아무도 없고, 모두 서로를 위해 닳아 갑니다."
+            },
+            {
+              id: "2.4.8",
+              la: "Interroga de istis, quorum nomina ediscuntur, his illos dinosci videbis notis: ille illius cultor est, hic illius; suus nemo est.",
+              ko: "사람들이 이름을 외우고 다니는 유명 인사들에 대해 물어보십시오. 그들을 가르는 표시는 이것뿐입니다. \"저 사람은 누구를 섬기고, 이 사람은 또 누구를 섬긴다.\" 자기 자신의 사람은 아무도 없습니다."
+            },
+            {
+              id: "2.5.1",
+              la: "Deinde dementissima quorundam indignatio est: queruntur de superiorum fastidio, quod ipsis adire volentibus non vacaverint!",
+              ko: "게다가 어떤 사람들은 참으로 어리석게 분노합니다. 찾아가려 했는데 윗사람이 시간을 내주지 않았다며 그 거만함을 탓하니까요!"
+            },
+            {
+              id: "2.5.2",
+              la: "Audet quisquam de alterius superbia queri, qui sibi ipse numquam vacat?",
+              ko: "정작 자기 자신에게는 한 번도 시간을 내지 않는 사람이, 감히 남의 오만을 탓할 수 있습니까?"
+            },
+            {
+              id: "2.5.3",
+              la: "Ille tamen te, quisquis es, insolenti quidem vultu sed aliquando respexit, ille aures suas ad tua verba demisit, ille te ad latus suum recepit; tu non inspicere te umquam, non audire dignatus es.",
+              ko: "당신이 누구든, 그 사람은 거만한 얼굴로나마 언젠가 당신을 돌아봐 주었고, 당신 말에 귀를 기울였고, 곁에 받아 주었습니다. 그런데 당신은 자기 자신을 한 번도 들여다보지도, 귀 기울여 주지도 않았지요."
+            },
+            {
+              id: "2.5.4",
+              la: "Non est itaque, quod ista officia cuiquam imputes, quoniam quidem, cum illa faceres, non esse cum alio volebas, sed tecum esse non poteras.",
+              ko: "그러니 그런 수고를 누구에게 생색낼 일도 아닙니다. 당신이 그 일을 한 건 남과 함께 있고 싶어서가 아니라, 자기 자신과 함께 있을 수 없어서였으니까요."
             }
           ]
         }
