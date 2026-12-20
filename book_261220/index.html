@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>세네카의 인생수업</title>
-<meta name="claude:search" content="세네카의 라틴어 원문과 새로 옮긴 한국어 번역을 한 문장씩 넘겨 읽는 전자책 앱입니다. 깊은 자줏빛 표지에 가는 선으로 그린 모래시계가 있고, 내지에는 큰 장 번호와 첫 글자 장식, 장밋빛 원문 상자가 있습니다. 글자 크기, 원문 보기, 순서를 바꿀 수 있고 목차와 이어 읽기를 지원합니다. 대역본, 이북 리더, 고전 번역 앱과 비슷합니다.">
+<meta name="claude:search" content="세네카의 라틴어 원문과 새로 옮긴 한국어 번역을 한 문장씩 넘겨 읽는 전자책 앱입니다. 깊은 자줏빛 표지에 로즈골드 모래시계 그림이 있고, 내지에는 큰 장 번호와 첫 글자 장식, 장밋빛 원문 상자가 있습니다. 글자 크기, 원문 보기, 순서를 바꿀 수 있고 목차와 이어 읽기를 지원합니다. 대역본, 이북 리더, 고전 번역 앱과 비슷합니다.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,400;0,600;1,400;1,500&family=Hahmlet:wght@300;400;600&family=Noto+Sans+KR:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,400;0,600;1,400;1,500&family=Hahmlet:wght@300;400;600&family=Song+Myung&family=Noto+Sans+KR:wght@400;500&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#ffffff,#141014);--ink:light-dark(#2a1722,#f1e9ec);--mute:light-dark(#8a7a82,#a8989f);--line:light-dark(#efe6ea,#2c2329);--rose:light-dark(#c4574a,#f09a8a);--tint:light-dark(#fbf1ef,#21181d);--plum:#2a1622;--sheet:light-dark(#ffffff,#1d161b);--fs:20px}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
@@ -24,13 +24,13 @@ button:focus-visible,input:focus-visible{outline:2px solid var(--rose);outline-o
 <body>
 
 <style>
-#cover{background:radial-gradient(120% 70% at 50% 38%,#47253a 0%,var(--plum) 62%);color:#f6ecef;align-items:center;justify-content:space-between;text-align:center;padding:max(28px,env(safe-area-inset-top)) 24px max(28px,env(safe-area-inset-bottom))}
+#cover{background:radial-gradient(90% 60% at 50% 34%,#3a1527 0%,#30101f 60%,#260b18 100%);color:#f6ecef;align-items:center;justify-content:space-between;text-align:center;padding:max(28px,env(safe-area-inset-top)) 24px max(28px,env(safe-area-inset-bottom))}
 #cover .top{font:italic 400 15px/1 "Cormorant",serif;color:#d9b9c3;opacity:.8}
 #cover .mid{display:flex;flex-direction:column;align-items:center}
-#cover .glass{width:min(38vw,30vh,180px);height:auto;margin-bottom:clamp(22px,5vh,48px);overflow:visible}
+#cover .glass{width:auto;height:min(36vh,64vw,330px);margin-bottom:clamp(14px,3vh,32px);-webkit-mask-image:radial-gradient(50% 50% at 50% 50%,#000 72%,transparent 100%);mask-image:radial-gradient(50% 50% at 50% 50%,#000 72%,transparent 100%)}
 #cover .la-t{font:italic 400 clamp(19px,4.6vw,24px)/1.2 "Cormorant",serif;color:#f0b8a8;margin:0 0 14px}
-#cover h1{font:300 clamp(38px,9.5vw,54px)/1.12 "Hahmlet",serif;margin:0;letter-spacing:-.02em}
-#cover h1 b{font-weight:600}
+#cover h1{font:400 clamp(40px,10vw,58px)/1.15 "Song Myung","Hahmlet",serif;margin:0;letter-spacing:-.01em}
+#cover h1 b{font-weight:400;color:#f3c3b2}
 #cover .rule{width:36px;height:1px;background:#f0b8a8;opacity:.6;margin:22px auto}
 #cover .by{font-size:14px;color:#d9c6cc;margin:0 0 3px}
 #cover .tr{font-size:14px;color:#a98f9a;margin:0}
@@ -38,31 +38,11 @@ button:focus-visible,input:focus-visible{outline:2px solid var(--rose);outline-o
 #cover .acts button{padding:13px 28px;border-radius:999px;font-weight:500;font-size:15px}
 .primary{background:#f6ecef;color:var(--plum)}
 .ghost{box-shadow:inset 0 0 0 1px rgba(240,184,168,.5);color:#f6ecef}
-.stream{stroke-dasharray:2 6;animation:fall 1.2s linear infinite}
-@keyframes fall{to{stroke-dashoffset:-16}}
 </style>
 <section id="cover" class="screen">
   <div class="top" lang="la">L. Annaeus Seneca</div>
   <div class="mid">
-    <svg class="glass" viewBox="0 0 120 200" aria-hidden="true">
-      <defs>
-        <linearGradient id="sand" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f6c9b9"/><stop offset="1" stop-color="#e2897a"/></linearGradient>
-        <linearGradient id="glassL" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity=".16"/><stop offset=".5" stop-color="#fff" stop-opacity=".02"/><stop offset="1" stop-color="#fff" stop-opacity=".08"/></linearGradient>
-        <clipPath id="bulb"><path d="M28 16 C28 62 56 82 58 100 C56 118 28 138 28 184 L92 184 C92 138 64 118 62 100 C64 82 92 62 92 16 Z"/></clipPath>
-      </defs>
-      <path d="M28 16 C28 62 56 82 58 100 C56 118 28 138 28 184 L92 184 C92 138 64 118 62 100 C64 82 92 62 92 16 Z" fill="url(#glassL)"/>
-      <g clip-path="url(#bulb)">
-        <path d="M30 58 L90 58 L90 70 C84 80 66 90 61 99 L59 99 C54 90 36 80 30 70 Z" fill="url(#sand)" opacity=".95"/>
-        <path d="M20 186 L100 186 L100 172 C86 158 70 150 60 148 C50 150 34 158 20 172 Z" fill="url(#sand)"/>
-      </g>
-      <line class="stream" x1="60" y1="100" x2="60" y2="148" stroke="#f6c9b9" stroke-width="1.4" stroke-linecap="round"/>
-      <path d="M28 16 C28 62 56 82 58 100 C56 118 28 138 28 184 M92 16 C92 62 64 82 62 100 C64 118 92 138 92 184" fill="none" stroke="#f6ecef" stroke-width="1.3" stroke-opacity=".85"/>
-      <path d="M34 26 C35 54 46 70 53 84" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width="1.6" stroke-linecap="round"/>
-      <rect x="16" y="10" width="88" height="6" rx="3" fill="none" stroke="#f6ecef" stroke-width="1.3"/>
-      <rect x="16" y="184" width="88" height="6" rx="3" fill="none" stroke="#f6ecef" stroke-width="1.3"/>
-      <line x1="20" y1="16" x2="20" y2="184" stroke="#f6ecef" stroke-opacity=".45" stroke-width="1"/>
-      <line x1="100" y1="16" x2="100" y2="184" stroke="#f6ecef" stroke-opacity=".45" stroke-width="1"/>
-    </svg>
+    <img class="glass" src="hg.webp" alt="" width="590" height="840">
     <p class="la-t" lang="la">De Brevitate Vitae</p>
     <h1>세네카의<br><b>인생수업</b></h1>
     <div class="rule"></div>
