@@ -1192,7 +1192,7 @@ window.LIBRARY = {
             {
               id: "13.6.7",
               la: "Parum est: ingenti mole animalium exterantur!",
-              ko: "그것으로도 모자랍니다. 거대한 짐승들에게 짓밟혀 뭉개져야 하지요!"
+              ko: "그것으로도 모자라, 거대한 짐승 떼에 깔려 짓이겨져야 한다는 겁니다!"
             },
             {
               id: "13.7.1",
