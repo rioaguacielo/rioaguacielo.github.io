@@ -60,22 +60,22 @@ window.LIBRARY = {
           s: [
             {
               id: "2.1.1",
-              la: "Quid de rerum natura querimur? Illa se benigne gessit: vita, si uti scias, longa est.",
+              la: "Quid de rerum natura querimur? Illa se benigne gessit; vita, si uti scias, longa est.",
               ko: "그런데 왜 자연을 탓합니까? 자연은 후하게 베풀었습니다. 쓸 줄만 알면, 인생은 깁니다."
             },
             {
               id: "2.1.2",
-              la: "Alium insatiabilis tenet avaritia; alium in supervacuis laboribus operosa sedulitas; alius vino madet, alius inertia torpet; alium defatigat ex alienis iudiciis suspensa semper ambitio, alium mercandi praeceps cupiditas circa omnis terras, omnia maria spe lucri ducit.",
+              la: "At alium insatiabilis tenet avaritia, alium in supervacuis laboribus operosa sedulitas; alius vino madet, alius inertia torpet; alium defatigat ex alienis iudiciis suspensa semper ambitio, alium mercandi praeceps cupiditas circa omnis terras, omnia maria spe lucri ducit;",
               ko: "어떤 사람은 끝없는 욕심에 붙들려 삽니다. 쓸데없는 일에 바쁘게 매달리는 사람, 술에 절어 사는 사람, 게으름에 빠진 사람도 있지요. 남의 평가에 목매다 지치는 사람도 있고, 돈 벌 욕심에 온 세상 땅과 바다를 떠도는 사람도 있습니다."
             },
             {
               id: "2.1.3",
-              la: "quosdam torquet cupido militiae numquam non aut alienis periculis intentos aut suis anxios; sunt quos ingratus superiorum cultus voluntaria servitute consumat.",
+              la: "quosdam torquet cupido militiae numquam non aut alienis periculis intentos aut suis anxios; sunt quos ingratus superiorum cultus voluntaria servitute consumat;",
               ko: "전쟁에서 공을 세우려다 늘 남을 해칠 궁리를 하거나 제 목숨을 걱정하며 시달리는 사람도 있습니다. 알아주지도 않는 윗사람을 섬기느라 스스로 종살이를 하며 닳아 가는 사람도 있지요."
             },
             {
               id: "2.2.1",
-              la: "Multos aut affectatio alienae fortunae aut suae querella detinuit; plerosque nihil certum sequentes vaga et inconstans et sibi displicens levitas per nova consilia iactavit.",
+              la: "multos aut affectatio alienae fortunae aut suae querella detinuit; plerosque nihil certum sequentis vaga et inconstans et sibi displicens levitas per nova consilia iactavit;",
               ko: "남의 처지를 부러워하거나 제 처지를 불평하느라 발이 묶인 사람도 많습니다. 대부분은 뚜렷한 목표 없이, 늘 흔들리고 제게 불만인 가벼운 마음에 휘둘려 새 계획만 옮겨 다니지요."
             },
             {
