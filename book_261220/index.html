@@ -252,8 +252,11 @@ $("set-btn").onclick=()=>$("set").hidden=false;
 $("toc-btn").onclick=()=>{show(cur());$("toc").hidden=false};
 for(const v of [$("set"),$("toc")])v.addEventListener("click",e=>{if(e.target===v)v.hidden=true});
 $("toc-list").addEventListener("click",e=>{const b=e.target.closest("button");if(b){$("toc").hidden=true;go(+b.dataset.i)}});
-let ff=0;
-$("fs").addEventListener("input",e=>{st.fs=+e.target.value;if(ff)return;ff=requestAnimationFrame(()=>{ff=0;const i=here;apply();save();settle(i)})});
+// 슬라이더를 움직이는 동안에는 글자 크기 값만 한 프레임에 한 번 바꾸고,
+// 손을 뗀 뒤에 한 번만 저장하고 쪽 위치를 맞춘다.
+let ff=0,fsT;
+$("fs").addEventListener("input",e=>{st.fs=+e.target.value;if(!ff)ff=requestAnimationFrame(()=>{ff=0;document.documentElement.style.setProperty("--fs",st.fs+"px")});
+  clearTimeout(fsT);fsT=setTimeout(()=>{save();settle(here)},250)});
 $("la-seg").addEventListener("click",e=>{const b=e.target.closest("button");if(b){const i=here;st.la=+b.dataset.v;apply();save();settle(i)}});
 $("ord-seg").addEventListener("click",e=>{const b=e.target.closest("button");if(b){const i=here;st.ord=b.dataset.v;apply();save();settle(i)}});
 
