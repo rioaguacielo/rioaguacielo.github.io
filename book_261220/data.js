@@ -46,6 +46,11 @@ window.LIBRARY = {
               id: "1.4.1",
               la: "Ita est: non accipimus brevem vitam sed facimus, nec inopes eius sed prodigi sumus.",
               ko: "그렇습니다. 인생은 짧게 주어진 게 아니라 우리가 짧게 만듭니다. 모자란 게 아니라, 헤프게 쓰는 것이지요."
+            },
+            {
+              id: "1.4.2",
+              la: "Sed quemadmodum opes magnae ac regiae, ubi ad malum dominum pervenerunt, momento dissipantur, at quamvis modicae, si bono custodi traditae sunt, usu crescunt, ita aetas nostra bene disponenti multum patet.",
+              ko: "왕의 재산 같은 큰 부도 나쁜 주인을 만나면 순식간에 흩어집니다. 하지만 적은 재산이라도 좋은 관리인에게 맡기면 쓸수록 불어나지요. 인생도 그렇습니다. 잘 꾸리는 사람에게는 넉넉히 펼쳐집니다."
             }
           ]
         }
