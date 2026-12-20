@@ -11,7 +11,7 @@ window.LIBRARY = {
       author: "루키우스 안나이우스 세네카",
       authorOriginal: "L. Annaeus Seneca",
       lang: "la",
-      translators: "Rio · 노바",
+      translators: "노바 · Rio",
       chapters: [
         {
           ch: "제1장",

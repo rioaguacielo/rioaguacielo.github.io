@@ -52,7 +52,7 @@ button:focus-visible,input:focus-visible{outline:2px solid var(--rose);outline-o
     <h1><small>세네카의</small><b>인생수업</b></h1>
     <div class="rule"></div>
     <p class="by">루키우스 안나이우스 세네카 지음</p>
-    <p class="tr">Rio · 노바 옮김</p>
+    <p class="tr">노바 · Rio 번역</p>
   </div>
   <div class="acts">
     <button class="primary" id="start">책 펼치기</button>
@@ -165,6 +165,8 @@ const sp=(g,key)=>g.s.map((s,j)=>`<span class="s" data-k="${j}">${esc(s[key])}${
 const KEY="seneca-reader-v2";
 let st={pos:0,fs:20,la:1,ord:"ko"};
 try{Object.assign(st,JSON.parse(localStorage.getItem(KEY)||"{}"))}catch(e){}
+st.fs=Math.min(28,Math.max(16,Math.round(+st.fs)||20));st.la=+st.la?1:0;if(st.ord!=="la")st.ord="ko";
+st.pos=Math.round(+st.pos)||0;if(st.pos<0||st.pos>=secs.length)st.pos=0;
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}};
 
 const pages=$("pages");
@@ -189,8 +191,17 @@ function apply(){
   for(const b of $("la-seg").children)b.setAttribute("aria-pressed",b.dataset.v==String(st.la));
   for(const b of $("ord-seg").children)b.setAttribute("aria-pressed",b.dataset.v===st.ord);
 }
-function cur(){return Math.round(pages.scrollLeft/pages.clientWidth)}
+let here=0,lock=0;
+function cur(){return Math.max(0,Math.min(total-1,Math.round(pages.scrollLeft/(pages.clientWidth||1))))}
+// 글자 크기·보기 설정·창 크기가 바뀌어 쪽 높이가 달라져도 보던 쪽에 그대로 머물게 한다.
+// 바뀌는 동안에는 스냅과 위치 저장을 멈춰, 브라우저가 첫 쪽으로 되돌리는 일을 막는다.
+function settle(i){
+  lock++;pages.style.scrollSnapType="none";
+  requestAnimationFrame(()=>{pages.scrollTo({left:i*pages.clientWidth,behavior:"instant"});show(i);
+    requestAnimationFrame(()=>{pages.scrollTo({left:i*pages.clientWidth,behavior:"instant"});pages.style.scrollSnapType="";lock--})});
+}
 function show(i){
+  here=i;
   $("count").textContent=i<secs.length?`${i+1} / ${secs.length}`:"끝";
   $("fill").style.width=((i+1)/total*100)+"%";
   $("prev").disabled=i<=0;$("next").disabled=i>=total-1;
@@ -207,8 +218,8 @@ function open(at){
 }
 
 let t;
-pages.addEventListener("scroll",()=>{clearTimeout(t);t=setTimeout(()=>{const i=cur();show(i);if(i<secs.length){st.pos=i;save()}},90)});
-const ro=new ResizeObserver(()=>{if(!$("reader").hidden)go(st.pos,false)});ro.observe(pages);
+pages.addEventListener("scroll",()=>{if(lock)return;clearTimeout(t);t=setTimeout(()=>{const i=cur();show(i);if(i<secs.length){st.pos=i;save()}},90)});
+const ro=new ResizeObserver(()=>{if(!$("reader").hidden)settle(here)});ro.observe(pages);
 
 $("start").onclick=()=>open(0);
 $("resume").onclick=()=>open(st.pos);
@@ -229,9 +240,9 @@ $("set-btn").onclick=()=>$("set").hidden=false;
 $("toc-btn").onclick=()=>{show(cur());$("toc").hidden=false};
 for(const v of [$("set"),$("toc")])v.addEventListener("click",e=>{if(e.target===v)v.hidden=true});
 $("toc-list").addEventListener("click",e=>{const b=e.target.closest("button");if(b){$("toc").hidden=true;go(+b.dataset.i)}});
-$("fs").addEventListener("input",e=>{st.fs=+e.target.value;apply();save()});
-$("la-seg").addEventListener("click",e=>{const b=e.target.closest("button");if(b){st.la=+b.dataset.v;apply();save()}});
-$("ord-seg").addEventListener("click",e=>{const b=e.target.closest("button");if(b){st.ord=b.dataset.v;apply();save()}});
+$("fs").addEventListener("input",e=>{const i=here;st.fs=+e.target.value;apply();save();settle(i)});
+$("la-seg").addEventListener("click",e=>{const b=e.target.closest("button");if(b){const i=here;st.la=+b.dataset.v;apply();save();settle(i)}});
+$("ord-seg").addEventListener("click",e=>{const b=e.target.closest("button");if(b){const i=here;st.ord=b.dataset.v;apply();save();settle(i)}});
 
 apply();show(0);
 addEventListener("claude:export",e=>e.detail.setRows("#pages",flat.map(p=>({"장":p.ch,"번호":String(p.n),"원문":p.la,"번역":p.ko}))));
