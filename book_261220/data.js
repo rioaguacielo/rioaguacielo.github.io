@@ -1227,7 +1227,7 @@ window.LIBRARY = {
             {
               id: "13.8.3",
               la: "Hoc scire magis prodest, quam Aventinum montem extra pomerium esse, ut ille adfirmabat, propter alteram ex duabus causis, aut quod plebs eo secessisset, aut quod Remo auspicante illo loco aves non addixissent, alia deinceps innumerabilia, quae aut farta sunt mendaciis aut similia?",
-              ko: "이걸 아는 게 아벤티누스 언덕이 경계 밖에 있는 까닭을 아는 것보다야 낫지 않겠습니까? 그 사람 말로는 평민들이 그곳으로 물러났기 때문이거나, 레무스가 그곳에서 새점을 쳤을 때 새들이 좋은 징조를 보이지 않았기 때문이라는데, 그 밖에도 거짓으로 가득하거나 그와 비슷한 이야기가 끝없이 이어집니다."
+              ko: "이런 걸 아는 게, 아벤티누스 언덕이 경계 밖에 있는 까닭을 아는 것보다야 쓸모가 있으려나요? 그 학자는 이유가 둘 중 하나라고 했습니다. 평민들이 그 언덕으로 떠나 버렸기 때문이거나, 레무스가 그곳에서 새점을 쳤을 때 좋은 징조가 나오지 않았기 때문이라고요. 그 밖에도 거짓투성이거나 그 비슷한 이야기가 끝도 없지요."
             },
             {
               id: "13.9.1",
