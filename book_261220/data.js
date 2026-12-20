@@ -62,6 +62,11 @@ window.LIBRARY = {
               id: "2.1.1",
               la: "Quid de rerum natura querimur? Illa se benigne gessit: vita, si uti scias, longa est.",
               ko: "그런데 왜 자연을 탓합니까? 자연은 후하게 베풀었습니다. 쓸 줄만 알면, 인생은 깁니다."
+            },
+            {
+              id: "2.1.2",
+              la: "Alium insatiabilis tenet avaritia; alium in supervacuis laboribus operosa sedulitas; alius vino madet, alius inertia torpet; alium defatigat ex alienis iudiciis suspensa semper ambitio, alium mercandi praeceps cupiditas circa omnis terras, omnia maria spe lucri ducit.",
+              ko: "어떤 사람은 끝없는 욕심에 붙들려 삽니다. 쓸데없는 일에 바쁘게 매달리는 사람, 술에 절어 사는 사람, 게으름에 빠진 사람도 있지요. 남의 평가에 목매다 지치는 사람도 있고, 돈 벌 욕심에 온 세상 땅과 바다를 떠도는 사람도 있습니다."
             }
           ]
         }
