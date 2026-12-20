@@ -145,15 +145,12 @@ input[type=range]{width:150px;accent-color:var(--rose);height:44px}
   </div>
 </div>
 
+<script src="data.js"></script>
 <script>
 {
-// ─── 책 내용: 문장을 추가할 때는 여기에만 넣으면 됩니다 ───
-const BOOK=[
-  {ch:"제1장",la:"Caput I",s:[
-    {la:"Maior pars mortalium, Pauline, de naturae malignitate conqueritur, quod in exiguum aevi gignimur, quod haec tam velociter, tam rapide dati nobis temporis spatia decurrant, adeo ut exceptis admodum paucis ceteros in ipso vitae apparatu vita destituat.",
-     ko:"파울리누스 님, 사람들은 대부분 자연이 너무 박하다고 불평합니다. 인생은 짧게 주어졌는데, 그 짧은 시간마저 눈 깜짝할 새에 지나가 버린다고요. 그래서 아주 드문 몇 사람을 빼면, 다들 이제 좀 살아 보려는 참에 인생이 끝나 버린다는 겁니다."}
-  ]}
-];
+const LIB=window.LIBRARY||{books:[]};
+const BK=LIB.books.find(b=>b.id==="seneca-brevitate")||{chapters:[]};
+const BOOK=BK.chapters.map(c=>({ch:c.ch,la:c.original,s:c.s}));
 
 const $=id=>document.getElementById(id);
 const esc=t=>String(t).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
