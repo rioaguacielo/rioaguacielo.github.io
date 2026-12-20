@@ -327,8 +327,8 @@ window.LIBRARY = {
             },
             {
               id: "4.5.4",
-              la: "Nondum horum effugerat insidias: filia et tot nobiles iuvenes adulterio velut sacramento adacti iam infractam aetatem territabant Paulusque et iterum timenda cum Antonio mulier.",
-              ko: "그 음모에서 채 벗어나기도 전에, 딸과 함께 간통을 맹세처럼 나눈 많은 귀족 젊은이들이 이미 늙어 기운이 꺾인 그를 겁에 질리게 했습니다. 파울루스, 그리고 또다시 안토니우스와 손잡은 두려운 여인도 있었지요."
+              la: "Nondum horum effugerat insidias: filia et tot nobiles iuvenes adulterio velut sacramento adacti iam infractam aetatem territabant Iullusque et iterum timenda cum Antonio mulier.",
+              ko: "그 음모를 벗어나기도 전에, 이번에는 딸이, 그리고 간통으로 서로 한패가 된 귀족 청년들이 이미 늙고 지친 그를 떨게 했습니다. 율루스도 있었고, 또다시 안토니우스 집안과 손잡아 두려운 존재가 된 여인도 있었지요."
             },
             {
               id: "4.5.5",
