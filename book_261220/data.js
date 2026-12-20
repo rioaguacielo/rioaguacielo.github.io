@@ -438,6 +438,465 @@ window.LIBRARY = {
               ko: "자연은 빠르게 흘러가도 이성은 늘릴 수 있는 이 시간이, 여러분에게서는 금세 빠져나갈 수밖에 없습니다. 세상에서 가장 빠른 그것을 붙잡지도, 붙들어 두지도, 늦추지도 않고, 마치 남아돌고 다시 채울 수 있는 것인 양 그냥 흘려보내니까요."
             }
           ]
+        },
+        {
+          ch: "제7장",
+          original: "Caput VII",
+          s: [
+            {
+              id: "7.1.1",
+              la: "In primis autem et illos numero, qui nulli rei nisi vino ac libidini vacant; nulli enim turpius occupati sunt.",
+              ko: "그런데 무엇보다 술과 쾌락에만 시간을 쓰는 사람들을 저는 첫손에 꼽습니다. 그보다 더 부끄럽게 바쁜 사람들은 없으니까요."
+            },
+            {
+              id: "7.1.2",
+              la: "Ceteri etiam si vana gloriae imagine teneantur, speciose tamen errant; licet avaros mihi, licet iracundos enumeres vel odia exercentes iniusta vel bella, omnes isti viribus peccant; in ventrem ac libidinem proiectorum inhonesta labes est.",
+              ko: "다른 이들은 헛된 영광의 그림자에 붙들려 있어도 그나마 그럴듯하게 헤매는 셈입니다. 욕심 많은 사람, 화 잘 내는 사람, 부당한 미움이나 전쟁을 일삼는 사람을 들어 보아도, 그들은 모두 사내답게나마 잘못을 저지르지요. 하지만 배와 쾌락에 몸을 내던진 사람의 타락은 수치스럽기만 합니다."
+            },
+            {
+              id: "7.2.1",
+              la: "Omnia istorum tempora excute, aspice quam diu computent, quam diu insidientur, quam diu timeant, quam diu colant, quam diu colantur, quantum vadimonia sua atque aliena occupent, quantum convivia, quae iam ipsa officia sunt: videbis, quemadmodum illos respirare non sinant vel mala sua vel bona.",
+              ko: "이런 사람들의 시간을 하나하나 털어 보십시오. 셈하느라, 남을 노리느라, 두려워하느라, 남을 떠받드느라, 떠받들어지느라 얼마나 오래 걸리는지 보십시오. 자기와 남의 재판 출석에, 이제는 그 자체가 의무가 된 잔치에 시간을 얼마나 빼앗기는지도요. 그들의 불행도 행복도 그들을 숨 돌리지 못하게 한다는 걸 알게 될 겁니다."
+            },
+            {
+              id: "7.3.1",
+              la: "Denique inter omnes convenit nullam rem bene exerceri posse ab homine occupato, non eloquentiam, non liberales disciplinas, quando districtus animus nihil altius recipit, sed omnia velut inculcata respuit.",
+              ko: "결국 바쁜 사람은 어떤 일도 제대로 해낼 수 없다는 데 모두가 동의합니다. 웅변도, 교양 학문도 그렇지요. 한눈팔린 마음은 깊은 것을 받아들이지 못하고, 억지로 밀어 넣은 것처럼 모두 뱉어 내니까요."
+            },
+            {
+              id: "7.3.2",
+              la: "Nihil minus est hominis occupati quam vivere; nullius rei difficilior scientia est.",
+              ko: "바쁜 사람에게 가장 먼 일이 바로 사는 것입니다. 사는 법만큼 배우기 어려운 것도 없지요."
+            },
+            {
+              id: "7.3.3",
+              la: "Professores aliarum artium volgo multique sunt, quasdam vero ex his pueri admodum ita percepisse visi sunt, ut etiam praecipere possent.",
+              ko: "다른 기술을 가르치는 사람은 흔하고 많습니다. 어떤 기술은 아이들조차 남을 가르칠 수 있을 만큼 익힌 듯 보이기도 하지요."
+            },
+            {
+              id: "7.3.4",
+              la: "Vivere tota vita discendum est et, quod magis fortasse miraberis, tota vita discendum est mori.",
+              ko: "하지만 사는 법은 평생 배워야 합니다. 그리고 더 놀라실지 모르지만, 죽는 법도 평생 배워야 합니다."
+            },
+            {
+              id: "7.4.1",
+              la: "Tot maximi viri relictis omnibus impedimentis, cum divitiis officiis voluptatibus renuntiassent, hoc unum in extremam usque aetatem egerunt, ut vivere scirent;",
+              ko: "수많은 위대한 사람들이 거추장스러운 것을 모두 버리고, 재산과 관직과 쾌락을 내려놓은 채, 늙을 때까지 오직 한 가지에 힘썼습니다. 사는 법을 아는 것이었지요."
+            },
+            {
+              id: "7.4.2",
+              la: "plures tamen ex his nondum se scire confessi vita abierunt, nedum ut isti sciant.",
+              ko: "그런데 그들 가운데 많은 이가 아직 모르겠다고 고백하며 세상을 떠났습니다. 하물며 저 사람들이 알 리가 있겠습니까."
+            },
+            {
+              id: "7.5.1",
+              la: "Magni, mihi crede, et supra humanos errores eminentis viri est nihil ex suo tempore delibari sinere, et ideo eius vita longissima est, quia, quantumcumque patuit, totum ipsi vacavit.",
+              ko: "제 말을 믿으십시오. 자기 시간을 조금도 빼앗기지 않는 것은 사람들의 헛됨을 넘어선 위대한 사람이나 할 수 있는 일입니다. 그래서 그의 인생이 가장 깁니다. 길든 짧든 그 시간을 온전히 자기 자신을 위해 썼으니까요."
+            },
+            {
+              id: "7.5.2",
+              la: "Nihil inde incultum otiosumque iacuit, nihil sub alio fuit, neque enim quicquam repperit dignum quod cum tempore suo permutaret custos eius parcissimus.",
+              ko: "한 조각도 버려지거나 놀지 않았고, 남의 손에 넘어간 것도 없었습니다. 자기 시간을 누구보다 아껴 지킨 그는, 그 시간과 바꿀 만한 것을 아무것도 찾지 못했지요."
+            },
+            {
+              id: "7.5.3",
+              la: "Itaque satis illi fuit; iis vero necesse est defuisse, ex quorum vita multum populus tulit.",
+              ko: "그러니 그에게는 시간이 넉넉했습니다. 반면 남들이 인생을 잔뜩 가져간 사람들에게는 모자랄 수밖에 없었지요."
+            },
+            {
+              id: "7.6.1",
+              la: "Nec est quod putes non illos aliquando intellegere damnum suum.",
+              ko: "그렇다고 그들이 자기 손해를 끝내 모른다고 생각하지는 마십시오."
+            },
+            {
+              id: "7.6.2",
+              la: "Plerosque certe audies ex iis, quos magna felicitas gravat, inter clientium greges aut causarum actiones aut ceteras honestas miserias exclamare interdum: \"Vivere mihi non licet.\"",
+              ko: "큰 행운에 짓눌린 사람들이 추종자 무리에 둘러싸이거나, 소송을 맡거나, 그 밖의 번듯한 고생을 하다가 이따금 이렇게 외치는 걸 자주 듣게 될 겁니다. \"나는 살 수가 없어!\""
+            },
+            {
+              id: "7.7.1",
+              la: "Quidni non liceat?",
+              ko: "왜 살 수 없겠습니까?"
+            },
+            {
+              id: "7.7.2",
+              la: "Omnes illi, qui te sibi advocant, tibi abducunt.",
+              ko: "당신을 자기편으로 부르는 사람들은 모두 당신을 당신에게서 데려갑니다."
+            },
+            {
+              id: "7.7.3",
+              la: "Ille reus quot dies abstulit?",
+              ko: "저 피고는 당신의 날을 며칠이나 가져갔습니까?"
+            },
+            {
+              id: "7.7.4",
+              la: "Quot ille candidatus?",
+              ko: "저 출마자는 며칠이나요?"
+            },
+            {
+              id: "7.7.5",
+              la: "Quot illa anus efferendis heredibus lassa?",
+              ko: "상속자들을 묻느라 지친 저 노파는요?"
+            },
+            {
+              id: "7.7.6",
+              la: "Quot ille ad irritandam avaritiam captantium simulatus aeger?",
+              ko: "유산을 노리는 자들의 욕심을 부추기려 병든 척하는 저 사람은요?"
+            },
+            {
+              id: "7.7.7",
+              la: "Quot ille potentior amicus, qui vos non in amicitiam, sed in apparatu habet?",
+              ko: "여러분을 친구가 아니라 장식품으로 거느리는 저 힘센 친구는 며칠이나 가져갔습니까?"
+            },
+            {
+              id: "7.7.8",
+              la: "Dispunge, inquam, et recense vitae tuae dies; videbis paucos admodum et reiculos apud te resedisse.",
+              ko: "자, 인생의 날들을 하나하나 지워 가며 세어 보십시오. 당신 곁에 남은 날은 아주 적고, 그마저 쓸모없는 찌꺼기뿐임을 보게 될 겁니다."
+            },
+            {
+              id: "7.8.1",
+              la: "Adsecutus ille quos optaverat fasces cupit ponere et subinde dicit: \"Quando hic annus praeteribit?\"",
+              ko: "그토록 바라던 집정관의 권표를 얻은 사람은 그것을 내려놓고 싶어 하며 툭하면 말합니다. \"올해는 언제 끝나나?\""
+            },
+            {
+              id: "7.8.2",
+              la: "Facit ille ludos, quorum sortem sibi optingere magno aestimavit: \"Quando,\" inquit, \"istos effugiam?\"",
+              ko: "제 차례가 온 것을 큰 영광으로 여겼던 사람이 경기를 열면서 말합니다. \"이 일에서 언제 빠져나가나?\""
+            },
+            {
+              id: "7.8.3",
+              la: "Diripitur ille toto foro patronus et magno concursu omnia ultra, quam audiri potest, complet: \"Quando,\" inquit, \"res proferentur?\"",
+              ko: "온 광장이 서로 데려가려는 변호사가, 목소리가 닿지 않는 곳까지 사람들로 가득 채우고서 말합니다. \"재판은 언제 미뤄지나?\""
+            },
+            {
+              id: "7.8.4",
+              la: "Praecipitat quisque vitam suam et futuri desiderio laborat, praesentium taedio.",
+              ko: "저마다 제 인생을 앞으로 내몰며, 앞날을 그리워하고 지금을 지겨워하느라 괴로워합니다."
+            },
+            {
+              id: "7.9.1",
+              la: "At ille qui nullum non tempus in usus suos confert, qui omnem diem tamquam ultimum ordinat, nec optat crastinum nec timet.",
+              ko: "그러나 모든 시간을 자신을 위해 쓰고, 하루하루를 마지막 날처럼 꾸리는 사람은 내일을 바라지도 두려워하지도 않습니다."
+            },
+            {
+              id: "7.9.2",
+              la: "Quid enim est, quod iam ulla hora novae voluptatis possit adferre?",
+              ko: "어떤 시간이 그에게 새로운 즐거움을 더 가져다줄 수 있겠습니까?"
+            },
+            {
+              id: "7.9.3",
+              la: "Omnia nota, omnia ad satietatem percepta sunt.",
+              ko: "그는 모든 것을 알고, 모든 것을 넉넉히 누렸습니다."
+            },
+            {
+              id: "7.9.4",
+              la: "De cetero fors fortuna, ut volet, ordinet; vita iam in tuto est.",
+              ko: "나머지는 운명이 마음대로 정하라지요. 그의 인생은 이미 안전합니다."
+            },
+            {
+              id: "7.9.5",
+              la: "Huic adici potest, detrahi nihil, et adici sic, quemadmodum saturo iam ac pleno aliquid cibi, quod nec desiderat et capit.",
+              ko: "그런 사람에게는 더할 수는 있어도 덜 수는 없습니다. 더한다 해도, 이미 배부른 사람에게 바라지는 않지만 먹을 수는 있는 음식을 조금 더 주는 정도지요."
+            },
+            {
+              id: "7.9.6",
+              la: "Non est itaque quod quemquam propter canos aut rugas putes diu vixisse; non ille diu vixit, sed diu fuit.",
+              ko: "그러니 흰머리나 주름을 보고 누가 오래 살았다고 생각하지 마십시오. 그는 오래 산 게 아니라 오래 있었을 뿐입니다."
+            },
+            {
+              id: "7.9.7",
+              la: "Quid enim si illum multum putes navigasse, quem saeva tempestas a portu exceptum huc et illuc tulit ac vicibus ventorum ex diverso furentium per eadem spatia in orbem egit?",
+              ko: "항구를 나서자마자 사나운 폭풍을 만나 이리저리 떠밀리고, 사방에서 미친 듯 부는 바람에 같은 바다를 빙빙 돈 사람을 두고 오래 항해했다고 하겠습니까?"
+            },
+            {
+              id: "7.9.8",
+              la: "Non ille multum navigavit, sed multum iactatus est.",
+              ko: "그는 오래 항해한 게 아니라 오래 흔들렸을 뿐입니다."
+            }
+          ]
+        },
+        {
+          ch: "제8장",
+          original: "Caput VIII",
+          s: [
+            {
+              id: "8.1.1",
+              la: "Mirari soleo, cum video aliquos tempus petentes et eos, qui rogantur, facillimos.",
+              ko: "사람들이 남에게 시간을 달라 하고, 부탁받은 사람이 그걸 아주 쉽게 내주는 걸 볼 때마다 저는 놀라곤 합니다."
+            },
+            {
+              id: "8.1.2",
+              la: "Illud uterque spectat, propter quod tempus petitum est, ipsum quidem neuter; quasi nihil petitur, quasi nihil datur.",
+              ko: "두 사람 모두 시간을 달라고 한 그 일만 볼 뿐, 시간 자체는 아무도 보지 않습니다. 아무것도 청하지 않고, 아무것도 주지 않는 것처럼 말이지요."
+            },
+            {
+              id: "8.1.3",
+              la: "Re omnium pretiosissima luditur; fallit autem illos, quia res incorporalis est, quia sub oculos non venit, ideoque vilissima aestimatur, immo paene nullum eius pretium est.",
+              ko: "세상에서 가장 귀한 것을 가지고 장난을 치는 겁니다. 시간은 몸이 없고 눈에 보이지 않으니 사람들이 속는 것이지요. 그래서 가장 하찮게 여겨지고, 아니 거의 값이 없는 것처럼 취급됩니다."
+            },
+            {
+              id: "8.2.1",
+              la: "Annua, congiaria homines carissime accipiunt et illis aut laborem aut operam aut diligentiam suam locant.",
+              ko: "사람들은 연금이나 하사금은 무척 고맙게 받고, 그 대가로 자기 수고와 노력과 정성을 내놓습니다."
+            },
+            {
+              id: "8.2.2",
+              la: "Nemo aestimat tempus; utuntur illo laxius quasi gratuito.",
+              ko: "그런데 시간은 아무도 값을 따지지 않습니다. 공짜인 양 함부로 쓰지요."
+            },
+            {
+              id: "8.2.3",
+              la: "At eosdem aegros vide, si mortis periculum propius admotum est, medicorum genua tangentes, si metuunt capitale supplicium, omnia sua, ut vivant, paratos impendere!",
+              ko: "하지만 그런 사람들도 병들어 죽음이 가까이 다가오면 의사의 무릎에 매달리고, 사형이 두려우면 살기 위해 가진 것을 모두 내놓으려 하는 모습을 보십시오!"
+            },
+            {
+              id: "8.3.1",
+              la: "Tanta in illis discordia adfectuum est.",
+              ko: "이토록 마음이 앞뒤가 맞지 않습니다."
+            },
+            {
+              id: "8.3.2",
+              la: "Quodsi posset quemadmodum praeteritorum annorum cuiusque numerus proponi, sic futurorum, quomodo illi, qui paucos viderent superesse, trepidarent, quomodo illis parcerent!",
+              ko: "지나간 햇수처럼 앞으로 남은 햇수도 저마다 눈앞에 셀 수 있다면, 얼마 남지 않은 걸 본 사람들은 얼마나 떨며, 그 시간을 얼마나 아끼겠습니까!"
+            },
+            {
+              id: "8.3.3",
+              la: "Atqui facile est quamvis exiguum dispensare, quod certum est; id debet servari diligentius, quod nescias quando deficiat.",
+              ko: "하지만 아무리 적어도 정해진 것은 나눠 쓰기 쉽습니다. 언제 떨어질지 모르는 것일수록 더 정성껏 아껴야 하지요."
+            },
+            {
+              id: "8.4.1",
+              la: "Nec est tamen, quod putes illos ignorare, quam cara res sit; dicere solent eis, quos valdissime diligunt, paratos se partem annorum suorum dare.",
+              ko: "그렇다고 그들이 시간이 얼마나 귀한지 모른다고 생각하지는 마십시오. 가장 사랑하는 사람에게 자기 수명을 떼어 주겠다고들 하니까요."
+            },
+            {
+              id: "8.4.2",
+              la: "Dant nec intellegunt; dant autem ita, ut sine illorum incremento sibi detrahant.",
+              ko: "그들은 주면서도 무엇을 주는지 모릅니다. 상대에게 보태 주지도 못하면서 자기 것만 깎아 내는 식으로 주지요."
+            },
+            {
+              id: "8.4.3",
+              la: "Sed hoc ipsum, an detrahant, nesciunt; ideo tolerabilis est illis iactura detrimenti latentis.",
+              ko: "게다가 깎아 낸다는 사실조차 모릅니다. 그러니 보이지 않는 손해를 견딜 만하다고 여기는 겁니다."
+            },
+            {
+              id: "8.5.1",
+              la: "Nemo restituet annos, nemo iterum te tibi reddet.",
+              ko: "아무도 세월을 돌려주지 않고, 아무도 당신을 다시 당신에게 돌려주지 않습니다."
+            },
+            {
+              id: "8.5.2",
+              la: "Ibit, qua coepit aetas, nec cursum suum aut revocabit aut supprimet; nihil tumultuabitur, nihil admonebit velocitatis suae.",
+              ko: "인생은 처음 출발한 길을 따라갈 뿐, 되돌아가지도 멈추지도 않습니다. 요란하지도 않고, 자기가 얼마나 빠른지 일러 주지도 않지요."
+            },
+            {
+              id: "8.5.3",
+              la: "Tacita labetur; non illa se regis imperio, non favore populi longius proferet.",
+              ko: "소리 없이 미끄러져 갑니다. 왕의 명령으로도, 사람들의 인기로도 더 늘어나지 않습니다."
+            },
+            {
+              id: "8.5.4",
+              la: "Sicut missa est a primo die, curret; nusquam devertetur, nusquam remorabitur.",
+              ko: "첫날 떠난 그대로 달려갈 뿐, 어디에도 들르지 않고 어디서도 머물지 않습니다."
+            },
+            {
+              id: "8.5.5",
+              la: "Quid fiet?",
+              ko: "그러면 어떻게 되겠습니까?"
+            },
+            {
+              id: "8.5.6",
+              la: "Tu occupatus es, vita festinat; mors interim aderit, cui, velis nolis, vacandum est.",
+              ko: "당신은 바쁘고, 인생은 서두릅니다. 그러는 사이 죽음이 찾아올 테고, 원하든 원하지 않든 그때는 시간을 내야만 합니다."
+            }
+          ]
+        },
+        {
+          ch: "제9장",
+          original: "Caput IX",
+          s: [
+            {
+              id: "9.1.1",
+              la: "Potestne quicquam stultius esse quam quorundam sensus, hominum eorum dico qui prudentiam iactant?",
+              ko: "지혜롭다고 뽐내는 사람들의 생각보다 더 어리석은 것이 있을까요?"
+            },
+            {
+              id: "9.1.2",
+              la: "Operosius occupati sunt, ut melius possint vivere; impendio vitae vitam instruunt!",
+              ko: "그들은 더 잘 살아 보겠다고 더 바쁘게 애씁니다. 인생을 쏟아부어 인생을 준비하는 셈이지요!"
+            },
+            {
+              id: "9.1.3",
+              la: "Cogitationes suas in longum ordinant; maxima porro vitae iactura dilatio est; illa primum quemque extrahit diem, illa eripit praesentia, dum ulteriora promittit.",
+              ko: "그들은 먼 앞날까지 계획을 짭니다. 그런데 인생에서 가장 큰 손해는 미루는 것입니다. 미루면 날마다 그날이 빠져나가고, 먼 훗날을 약속하는 사이 지금을 빼앗깁니다."
+            },
+            {
+              id: "9.1.4",
+              la: "Maximum vivendi impedimentum est expectatio, quae pendet ex crastino, perdit hodiernum.",
+              ko: "사는 데 가장 큰 걸림돌은 기대입니다. 내일에 매달려 오늘을 잃게 하니까요."
+            },
+            {
+              id: "9.1.5",
+              la: "Quod in manu fortunae positum est, disponis, quod in tua, dimittis.",
+              ko: "당신은 운명의 손에 놓인 것은 계획하면서, 당신 손에 놓인 것은 놓아 버립니다."
+            },
+            {
+              id: "9.1.6",
+              la: "Quo spectas?",
+              ko: "어디를 보고 있습니까?"
+            },
+            {
+              id: "9.1.7",
+              la: "Quo te extendis?",
+              ko: "어디까지 손을 뻗습니까?"
+            },
+            {
+              id: "9.1.8",
+              la: "Omnia quae ventura sunt in incerto iacent; protinus vive!",
+              ko: "다가올 일은 모두 불확실합니다. 지금 바로 사십시오!"
+            },
+            {
+              id: "9.2.1",
+              la: "Clamat ecce maximus vates et velut divino ore instinctus salutare carmen canit: \"Optima quaeque dies miseris mortalibus aevi prima fugit.\"",
+              ko: "보십시오, 가장 위대한 시인이 신에게 영감을 받은 듯 구원의 노래를 외칩니다. \"불쌍한 사람들에게 생의 가장 좋은 날은 늘 가장 먼저 달아난다.\""
+            },
+            {
+              id: "9.2.2",
+              la: "\"Quid cunctaris?\" inquit, \"Quid cessas? Nisi occupas, fugit.\"",
+              ko: "\"왜 머뭇거리는가?\" 그는 말합니다. \"왜 쉬고 있는가? 붙잡지 않으면 달아난다.\""
+            },
+            {
+              id: "9.2.3",
+              la: "Et cum occupaveris, tamen fugiet; itaque cum celeritate temporis utendi velocitate certandum est et velut ex torrenti rapido nec semper ituro cito hauriendum.",
+              ko: "붙잡는다 해도 결국 달아날 겁니다. 그러니 빠른 시간에 맞서 우리도 빨리 써야 합니다. 늘 흐르지는 않을 거센 급류에서 물을 뜨듯 서둘러 길어 올려야 하지요."
+            },
+            {
+              id: "9.3.1",
+              la: "Hoc quoque pulcherrime ad exprobrandam infinitam cunctationem, quod non optimam quamque aetatem sed diem dicit.",
+              ko: "그 시인이 끝없이 미루는 버릇을 꾸짖으려고 '가장 좋은 나이'가 아니라 '가장 좋은 날'이라고 한 것도 참 멋집니다."
+            },
+            {
+              id: "9.3.2",
+              la: "Quid securus et in tanta temporum fuga lentus menses tibi et annos in longam seriem, utcumque aviditati tuae visum est, exporrigis?",
+              ko: "시간이 이토록 빨리 달아나는데, 어찌 그리 태평하고 느긋하게 몇 달, 몇 해를 욕심나는 대로 길게 늘어놓습니까?"
+            },
+            {
+              id: "9.3.3",
+              la: "De die tecum loquitur et de hoc ipso fugiente.",
+              ko: "시인은 당신에게 하루를, 그것도 지금 달아나고 있는 바로 이 하루를 말하고 있습니다."
+            },
+            {
+              id: "9.4.1",
+              la: "Num dubium est ergo, quin optima quaeque prima dies fugiat mortalibus miseris, id est occupatis?",
+              ko: "그러니 불쌍한 사람들, 곧 바쁜 사람들에게 가장 좋은 날이 가장 먼저 달아난다는 건 의심할 여지가 없지 않겠습니까?"
+            },
+            {
+              id: "9.4.2",
+              la: "Quorum puerilis adhuc animos senectus opprimit, ad quam imparati inermesque perveniunt, nihil enim provisum est; subito in illam necopinantes inciderunt, accedere eam cotidie non sentiebant.",
+              ko: "그들의 마음은 아직 어린데 늙음이 덮칩니다. 아무 준비도 없이 맨몸으로 늙음에 이르지요. 미리 대비한 것이 없으니까요. 날마다 다가오는 걸 느끼지 못하다가 생각지도 못한 순간 갑자기 늙음에 빠집니다."
+            },
+            {
+              id: "9.5.1",
+              la: "Quemadmodum aut sermo aut lectio aut aliqua intentior cogitatio iter facientis decipit et pervenisse ante sentiunt quam adpropinquasse, sic hoc iter vitae adsiduum et citatissimum, quod vigilantes dormientesque eodem gradu facimus, occupatis non apparet nisi in fine.",
+              ko: "길 가는 사람이 이야기나 책이나 깊은 생각에 빠지면 가까워진 줄도 모르다가 어느새 도착해 있지요. 깨어 있든 잠들어 있든 같은 걸음으로 쉼 없이 빠르게 걷는 이 인생길도 그렇습니다. 바쁜 사람들에게는 끝에 가서야 보입니다."
+            }
+          ]
+        },
+        {
+          ch: "제10장",
+          original: "Caput X",
+          s: [
+            {
+              id: "10.1.1",
+              la: "Quod proposui si in partes velim et argumenta diducere, multa mihi occurrent, per quae probem brevissimam esse occupatorum vitam.",
+              ko: "제가 내세운 이 생각을 여러 갈래와 논거로 나눠 펼치자면, 바쁜 사람들의 인생이 가장 짧다는 걸 보여 줄 증거가 얼마든지 떠오를 겁니다."
+            },
+            {
+              id: "10.1.2",
+              la: "Solebat dicere Fabianus, non ex his cathedraris philosophis, sed ex veris et antiquis: 'contra adfectus impetu, non suptilitate pugnandum, nec minutis vulneribus sed incursu avertendam aciem; non probam cavillationem esse, nam contundi debere, non vellicari.'",
+              ko: "파비아누스는 강단에만 앉은 철학자가 아니라 옛날식 참된 철학자였는데, 이렇게 말하곤 했습니다. \"감정과는 섬세한 논리가 아니라 기세로 싸워야 한다. 자잘한 상처가 아니라 돌격으로 적의 대열을 무너뜨려야 한다. 말꼬리 잡기는 소용없다. 꼬집을 게 아니라 짓뭉개야 하니까.\""
+            },
+            {
+              id: "10.1.3",
+              la: "Tamen ut illis error exprobretur suus, docendi, non tantum deplorandi sunt.",
+              ko: "그래도 그들이 자기 잘못을 깨닫게 하려면, 안타까워만 할 게 아니라 가르쳐야 합니다."
+            },
+            {
+              id: "10.2.1",
+              la: "In tria tempora vita dividitur: quod fuit, quod est, quod futurum est.",
+              ko: "인생은 세 시간으로 나뉩니다. 지나간 시간, 지금의 시간, 앞으로 올 시간이지요."
+            },
+            {
+              id: "10.2.2",
+              la: "Ex iis quod agimus breve est, quod acturi sumus dubium, quod egimus certum.",
+              ko: "그 가운데 지금 하는 일은 짧고, 앞으로 할 일은 불확실하며, 이미 한 일은 확실합니다."
+            },
+            {
+              id: "10.2.3",
+              la: "Hoc est enim, in quod fortuna ius perdidit, quod in nullius arbitrium reduci potest.",
+              ko: "지나간 시간은 운명도 손댈 수 없고, 누구의 뜻으로도 되돌릴 수 없으니까요."
+            },
+            {
+              id: "10.2.4",
+              la: "Hoc amittunt occupati; nec enim illis vacat praeterita respicere, et si vacet, iniucunda est paenitendae rei recordatio.",
+              ko: "바쁜 사람들은 바로 이것을 잃습니다. 지난날을 돌아볼 틈이 없고, 틈이 있다 해도 후회스러운 일을 떠올리는 건 괴롭기 때문이지요."
+            },
+            {
+              id: "10.3.1",
+              la: "Inviti itaque ad tempora male exacta animum revocant nec audent ea retemptare, quorum vitia, etiam quae aliquo praesentis voluptatis lenocinio surripiebantur, retractando patescunt.",
+              ko: "그래서 그들은 잘못 보낸 시절로 마음을 돌리기 싫어하고, 다시 들여다볼 엄두도 내지 못합니다. 그때는 당장의 쾌락에 홀려 몰래 저지른 잘못들도 되짚으면 다 드러나니까요."
+            },
+            {
+              id: "10.3.2",
+              la: "Nemo, nisi quoi omnia acta sunt sub censura sua, quae numquam fallitur, libenter se in praeteritum retorquet;",
+              ko: "결코 속지 않는 자기 양심의 심판 아래 모든 일을 해 온 사람이 아니면, 아무도 기꺼이 지난날을 돌아보지 않습니다."
+            },
+            {
+              id: "10.4.1",
+              la: "ille qui multa ambitiose concupiit, superbe contempsit, impotenter vicit, insidiose decepit, avare rapuit, prodige effudit, necesse est memoriam suam timeat.",
+              ko: "야심에 차 많은 것을 탐내고, 오만하게 멸시하고, 마구잡이로 이기고, 교활하게 속이고, 욕심껏 빼앗고, 헤프게 써 버린 사람은 자기 기억이 두려울 수밖에 없지요."
+            },
+            {
+              id: "10.4.2",
+              la: "Atqui haec est pars temporis nostri sacra ac dedicata, omnis humanos casus supergressa, extra regnum fortunae subducta, quam non inopia, non metus, non morborum incursus exagitet;",
+              ko: "그런데 바로 이 지나간 시간이 우리 시간 가운데 거룩하게 바쳐진 부분입니다. 사람의 온갖 불운을 넘어서 운명의 손이 닿지 않는 곳에 있어, 가난도 두려움도 병의 습격도 흔들 수 없지요."
+            },
+            {
+              id: "10.4.3",
+              la: "haec nec turbari nec eripi potest: perpetua eius et intrepida possessio est.",
+              ko: "이것은 어지럽힐 수도 빼앗을 수도 없습니다. 영원히, 두려움 없이 가질 수 있는 것이지요."
+            },
+            {
+              id: "10.4.4",
+              la: "Singuli tantum dies, et hi per momenta, praesentes sunt; at praeteriti temporis omnes, cum iusseritis, aderunt, ad arbitrium tuum inspici se ac detineri patientur, quod facere occupatis non vacat.",
+              ko: "지금이라는 시간은 하루씩, 그것도 한순간씩만 곁에 있습니다. 그러나 지나간 시간은 부르기만 하면 모두 다가와, 마음대로 들여다보고 붙잡아 두게 해 줍니다. 바쁜 사람들에게는 그럴 틈이 없지만요."
+            },
+            {
+              id: "10.5.1",
+              la: "Securae et quietae mentis est in omnes vitae suae partes discurrere; occupatorum animi, velut sub iugo sint, flectere se ac respicere non possunt.",
+              ko: "인생의 모든 부분을 두루 오갈 수 있는 건 걱정 없고 평온한 마음뿐입니다. 바쁜 사람들의 마음은 멍에를 쓴 것처럼 고개를 돌려 뒤돌아보지 못합니다."
+            },
+            {
+              id: "10.5.2",
+              la: "Abit igitur vita eorum in profundum; et ut nihil prodest, licet quantumlibet ingeras, si non subest quod excipiat ac servet, sic, nihil refert quantum temporis detur, si non est ubi subsidat, per quassos foratosque animos transmittitur.",
+              ko: "그래서 그들의 인생은 깊은 구렁 속으로 사라집니다. 아무리 쏟아부어도 받아 담을 그릇이 없으면 소용없듯이, 시간을 얼마나 받든 고일 곳이 없으면 아무 의미가 없습니다. 금 가고 구멍 난 마음을 그대로 빠져나가 버리니까요."
+            },
+            {
+              id: "10.6.1",
+              la: "Praesens tempus brevissimum est, adeo quidem, ut quibusdam nullum videatur; in cursu enim semper est, fluit et praecipitatur;",
+              ko: "지금이라는 시간은 아주 짧습니다. 어떤 이들에게는 아예 없는 것처럼 보일 정도지요. 늘 달려가고, 흐르고, 곤두박질치니까요."
+            },
+            {
+              id: "10.6.2",
+              la: "ante desinit esse quam venit, nec magis moram patitur quam mundus aut sidera, quorum inrequieta semper agitatio numquam in eodem vestigio manet.",
+              ko: "오기도 전에 사라지고, 쉼 없이 움직여 한자리에 머무는 법 없는 하늘이나 별들처럼 조금도 멈추지 않습니다."
+            },
+            {
+              id: "10.6.3",
+              la: "Solum igitur ad occupatos praesens pertinet tempus, quod tam breve est, ut arripi non possit, et id ipsum illis districtis in multa subducitur.",
+              ko: "그러니 바쁜 사람들에게는 지금이라는 시간밖에 없는데, 그것은 붙잡을 수도 없이 짧습니다. 게다가 이 일 저 일에 끌려다니느라 그마저 빼앗기지요."
+            }
+          ]
         }
       ]
     }
