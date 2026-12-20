@@ -4,18 +4,18 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>세네카의 인생수업</title>
-<meta name="claude:search" content="세네카의 라틴어 원문과 새로 옮긴 한국어 번역을 한 문장씩 넘겨 읽는 전자책 앱입니다. 모래시계가 그려진 붉은 표지에서 시작해, 흰 지면에 한국어 번역과 라틴어 원문을 나란히 보여 줍니다. 글자 크기, 원문 보기, 순서를 바꿀 수 있고 목차와 이어 읽기를 지원합니다. 대역본, 이북 리더, 고전 번역 앱과 비슷합니다.">
+<meta name="claude:search" content="세네카의 라틴어 원문과 새로 옮긴 한국어 번역을 한 문장씩 넘겨 읽는 전자책 앱입니다. 깊은 자줏빛 표지에 가는 선으로 그린 모래시계가 있고, 내지에는 큰 장 번호와 첫 글자 장식, 장밋빛 원문 상자가 있습니다. 글자 크기, 원문 보기, 순서를 바꿀 수 있고 목차와 이어 읽기를 지원합니다. 대역본, 이북 리더, 고전 번역 앱과 비슷합니다.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Gowun+Batang:wght@400;700&family=Noto+Sans+KR:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,400;0,600;1,400;1,500&family=Hahmlet:wght@300;400;600&family=Noto+Sans+KR:wght@400;500&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121011);--ink:light-dark(#1d1a19,#efe9e4);--mute:light-dark(#76706b,#a39b95);--line:light-dark(#ebe5e0,#2b2627);--red:light-dark(#a3271f,#e3685c);--cover:light-dark(#a3271f,#3d100d);--sheet:light-dark(#ffffff,#1c1819);--fs:21px}
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#141014);--ink:light-dark(#2a1722,#f1e9ec);--mute:light-dark(#8a7a82,#a8989f);--line:light-dark(#efe6ea,#2c2329);--rose:light-dark(#c4574a,#f09a8a);--tint:light-dark(#fbf1ef,#21181d);--plum:#2a1622;--sheet:light-dark(#ffffff,#1d161b);--fs:20px}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html,body{height:100%;margin:0}
 body{background:var(--bg);color:var(--ink);font:16px/1.6 "Noto Sans KR",system-ui,sans-serif;overflow:hidden;-webkit-tap-highlight-color:transparent}
-button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;min-height:44px;min-width:44px;border-radius:10px}
-button:focus-visible,input:focus-visible{outline:2px solid var(--red);outline-offset:2px}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;min-height:44px;min-width:44px;border-radius:12px}
+button:focus-visible,input:focus-visible{outline:2px solid var(--rose);outline-offset:2px}
 .screen{position:fixed;inset:0;display:flex;flex-direction:column}
 [hidden]{display:none!important}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
@@ -24,42 +24,51 @@ button:focus-visible,input:focus-visible{outline:2px solid var(--red);outline-of
 <body>
 
 <style>
-#cover{background:var(--cover);color:#fff;align-items:center;justify-content:center;text-align:center;padding:max(24px,env(safe-area-inset-top)) 24px max(24px,env(safe-area-inset-bottom))}
-#cover .glass{width:min(46vw,34vh,230px);height:auto;margin-bottom:clamp(16px,4vh,40px)}
-#cover .la-t{font:italic 500 clamp(18px,4.4vw,24px)/1.2 "Cormorant Garamond",serif;opacity:.82;margin:0 0 10px}
-#cover h1{font:700 clamp(36px,9vw,52px)/1.05 "Gowun Batang",serif;margin:0 0 18px;letter-spacing:-.01em}
-#cover .by{font-size:15px;opacity:.85;margin:0 0 4px}
-#cover .tr{font-size:14px;opacity:.7;margin:0 0 clamp(24px,5vh,44px)}
+#cover{background:radial-gradient(120% 70% at 50% 38%,#47253a 0%,var(--plum) 62%);color:#f6ecef;align-items:center;justify-content:space-between;text-align:center;padding:max(28px,env(safe-area-inset-top)) 24px max(28px,env(safe-area-inset-bottom))}
+#cover .top{font:italic 400 15px/1 "Cormorant",serif;color:#d9b9c3;opacity:.8}
+#cover .mid{display:flex;flex-direction:column;align-items:center}
+#cover .glass{width:min(38vw,30vh,180px);height:auto;margin-bottom:clamp(22px,5vh,48px);overflow:visible}
+#cover .la-t{font:italic 400 clamp(19px,4.6vw,24px)/1.2 "Cormorant",serif;color:#f0b8a8;margin:0 0 14px}
+#cover h1{font:300 clamp(38px,9.5vw,54px)/1.12 "Hahmlet",serif;margin:0;letter-spacing:-.02em}
+#cover h1 b{font-weight:600}
+#cover .rule{width:36px;height:1px;background:#f0b8a8;opacity:.6;margin:22px auto}
+#cover .by{font-size:14px;color:#d9c6cc;margin:0 0 3px}
+#cover .tr{font-size:14px;color:#a98f9a;margin:0}
 #cover .acts{display:flex;gap:10px;flex-wrap:wrap;justify-content:center}
-#cover .acts button{padding:12px 26px;border-radius:999px;font-weight:500;font-size:16px}
-.primary{background:#fff;color:#7d1b15}
-.ghost{border:1px solid rgba(255,255,255,.55)!important;color:#fff}
-.sand-fall{stroke-dasharray:4 7;animation:fall .9s linear infinite}
-@keyframes fall{to{stroke-dashoffset:-22}}
+#cover .acts button{padding:13px 28px;border-radius:999px;font-weight:500;font-size:15px}
+.primary{background:#f6ecef;color:var(--plum)}
+.ghost{box-shadow:inset 0 0 0 1px rgba(240,184,168,.5);color:#f6ecef}
+.stream{stroke-dasharray:2 6;animation:fall 1.2s linear infinite}
+@keyframes fall{to{stroke-dashoffset:-16}}
 </style>
 <section id="cover" class="screen">
-  <svg class="glass" viewBox="0 0 200 300" aria-hidden="true">
-    <defs>
-      <linearGradient id="gl" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity=".34"/><stop offset="1" stop-color="#fff" stop-opacity=".08"/></linearGradient>
-      <linearGradient id="sd" x1="0" x2="1"><stop offset="0" stop-color="#ffe3b0"/><stop offset="1" stop-color="#e8b46a"/></linearGradient>
-    </defs>
-    <ellipse cx="100" cy="290" rx="78" ry="7" fill="#000" opacity=".22"/>
-    <rect x="22" y="14" width="156" height="18" rx="5" fill="#f3e6dc"/>
-    <rect x="22" y="14" width="156" height="6" rx="3" fill="#fff" opacity=".7"/>
-    <rect x="22" y="268" width="156" height="18" rx="5" fill="#f3e6dc"/>
-    <rect x="22" y="280" width="156" height="6" rx="3" fill="#000" opacity=".12"/>
-    <rect x="34" y="32" width="8" height="236" rx="3" fill="#e9d7c9"/>
-    <rect x="158" y="32" width="8" height="236" rx="3" fill="#d4bfae"/>
-    <path d="M52 34 C52 100 92 128 96 150 C92 172 52 200 52 266 L148 266 C148 200 108 172 104 150 C108 128 148 100 148 34 Z" fill="url(#gl)" stroke="#fff" stroke-opacity=".7" stroke-width="2"/>
-    <path d="M70 92 C78 116 94 132 98 146 L102 146 C106 132 122 116 130 92 Z" fill="url(#sd)"/>
-    <path d="M56 264 C64 222 88 212 100 206 C112 212 136 222 144 264 Z" fill="url(#sd)"/>
-    <line class="sand-fall" x1="100" y1="148" x2="100" y2="206" stroke="#ffe3b0" stroke-width="2.4" stroke-linecap="round"/>
-    <path d="M60 44 C60 92 80 116 90 134" fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="3" stroke-linecap="round"/>
-  </svg>
-  <p class="la-t" lang="la">De Brevitate Vitae</p>
-  <h1>세네카의<br>인생수업</h1>
-  <p class="by">루키우스 안나이우스 세네카 지음</p>
-  <p class="tr">Rio · 노바 옮김</p>
+  <div class="top" lang="la">L. Annaeus Seneca</div>
+  <div class="mid">
+    <svg class="glass" viewBox="0 0 120 200" aria-hidden="true">
+      <defs>
+        <linearGradient id="sand" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f6c9b9"/><stop offset="1" stop-color="#e2897a"/></linearGradient>
+        <linearGradient id="glassL" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity=".16"/><stop offset=".5" stop-color="#fff" stop-opacity=".02"/><stop offset="1" stop-color="#fff" stop-opacity=".08"/></linearGradient>
+        <clipPath id="bulb"><path d="M28 16 C28 62 56 82 58 100 C56 118 28 138 28 184 L92 184 C92 138 64 118 62 100 C64 82 92 62 92 16 Z"/></clipPath>
+      </defs>
+      <path d="M28 16 C28 62 56 82 58 100 C56 118 28 138 28 184 L92 184 C92 138 64 118 62 100 C64 82 92 62 92 16 Z" fill="url(#glassL)"/>
+      <g clip-path="url(#bulb)">
+        <path d="M30 58 L90 58 L90 70 C84 80 66 90 61 99 L59 99 C54 90 36 80 30 70 Z" fill="url(#sand)" opacity=".95"/>
+        <path d="M20 186 L100 186 L100 172 C86 158 70 150 60 148 C50 150 34 158 20 172 Z" fill="url(#sand)"/>
+      </g>
+      <line class="stream" x1="60" y1="100" x2="60" y2="148" stroke="#f6c9b9" stroke-width="1.4" stroke-linecap="round"/>
+      <path d="M28 16 C28 62 56 82 58 100 C56 118 28 138 28 184 M92 16 C92 62 64 82 62 100 C64 118 92 138 92 184" fill="none" stroke="#f6ecef" stroke-width="1.3" stroke-opacity=".85"/>
+      <path d="M34 26 C35 54 46 70 53 84" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width="1.6" stroke-linecap="round"/>
+      <rect x="16" y="10" width="88" height="6" rx="3" fill="none" stroke="#f6ecef" stroke-width="1.3"/>
+      <rect x="16" y="184" width="88" height="6" rx="3" fill="none" stroke="#f6ecef" stroke-width="1.3"/>
+      <line x1="20" y1="16" x2="20" y2="184" stroke="#f6ecef" stroke-opacity=".45" stroke-width="1"/>
+      <line x1="100" y1="16" x2="100" y2="184" stroke="#f6ecef" stroke-opacity=".45" stroke-width="1"/>
+    </svg>
+    <p class="la-t" lang="la">De Brevitate Vitae</p>
+    <h1>세네카의<br><b>인생수업</b></h1>
+    <div class="rule"></div>
+    <p class="by">루키우스 안나이우스 세네카 지음</p>
+    <p class="tr">Rio · 노바 옮김</p>
+  </div>
   <div class="acts">
     <button class="primary" id="start">처음부터 읽기</button>
     <button class="ghost" id="resume" hidden>이어 읽기</button>
@@ -67,75 +76,78 @@ button:focus-visible,input:focus-visible{outline:2px solid var(--red);outline-of
 </section>
 
 <style>
-#reader header{display:flex;align-items:center;gap:4px;padding:max(6px,env(safe-area-inset-top)) max(10px,env(safe-area-inset-right)) 6px max(10px,env(safe-area-inset-left));border-bottom:1px solid var(--line)}
-#reader header .ttl{flex:1;text-align:center;font:700 16px/1.2 "Gowun Batang",serif}
-#reader header svg{width:22px;height:22px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round}
+#reader header{position:relative;display:flex;align-items:center;gap:2px;padding:max(6px,env(safe-area-inset-top)) max(8px,env(safe-area-inset-right)) 6px max(8px,env(safe-area-inset-left))}
+#reader header .ttl{flex:1;text-align:center;font:400 14px/1.2 "Hahmlet",serif;color:var(--mute)}
+#reader header svg{width:22px;height:22px;stroke:currentColor;fill:none;stroke-width:1.6;stroke-linecap:round}
+.bar{position:absolute;left:0;right:0;bottom:0;height:2px;background:var(--line)}
+.bar i{display:block;height:100%;background:var(--rose);transition:width .35s}
 #pages{flex:1;display:flex;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scroll-behavior:smooth;scrollbar-width:none}
 #pages::-webkit-scrollbar{display:none}
-.page{flex:0 0 100%;scroll-snap-align:start;overflow-y:auto;padding:clamp(28px,7vh,72px) max(22px,6vw) 40px}
-.page article{max-width:620px;margin:0 auto;display:flex;flex-direction:column;gap:34px}
-.meta{display:flex;align-items:baseline;gap:12px;color:var(--mute);font-size:14px}
-.meta b{font:600 34px/1 "Cormorant Garamond",serif;color:var(--red)}
-.ko{font:400 var(--fs)/1.95 "Gowun Batang",serif;margin:0;word-break:keep-all;letter-spacing:-.005em}
-.la-box{border-top:1px solid var(--line);padding-top:22px}
-.la-box span{display:block;font-size:13px;color:var(--mute);margin-bottom:8px}
-.la{font:italic 500 calc(var(--fs)*.92)/1.7 "Cormorant Garamond",serif;margin:0;color:light-dark(#4a4440,#c9c0b9);hyphens:auto}
-.la-first .la-box{order:-1;border-top:0;padding-top:0;border-bottom:1px solid var(--line);padding-bottom:22px}
+.page{flex:0 0 100%;scroll-snap-align:start;overflow-y:auto;padding:clamp(24px,6vh,64px) max(24px,6vw) 120px}
+.page article{max-width:600px;margin:0 auto;display:flex;flex-direction:column;gap:30px}
+.meta{display:flex;align-items:flex-end;justify-content:space-between;border-bottom:1px solid var(--line);padding-bottom:14px}
+.meta .num{font:400 clamp(56px,14vw,84px)/.8 "Cormorant",serif;color:var(--rose)}
+.meta .ch{text-align:right;font-size:13px;color:var(--mute);line-height:1.5}
+.meta .ch em{display:block;font:italic 400 18px/1.2 "Cormorant",serif;color:var(--ink)}
+.ko{font:400 var(--fs)/2 "Hahmlet",serif;margin:0;word-break:keep-all;letter-spacing:-.01em}
+.ko::first-letter{float:left;font:600 calc(var(--fs)*3.1)/.9 "Hahmlet",serif;color:var(--rose);margin:.12em .12em 0 0}
+.la-box{background:var(--tint);border-radius:18px;padding:22px 24px}
+.la-box span{display:block;font-size:13px;color:var(--rose);margin-bottom:6px}
+.la{font:italic 400 calc(var(--fs)*.98)/1.65 "Cormorant",serif;margin:0;hyphens:auto}
+.la-first .la-box{order:-1}
 .la-first .meta{order:-2}
 .no-la .la-box{display:none}
-.end{text-align:center;padding-top:8vh}
-.end .mark{font:italic 500 44px/1 "Cormorant Garamond",serif;color:var(--red)}
-.end h2{font:700 26px/1.3 "Gowun Batang",serif;margin:18px 0 8px}
-.end p{color:var(--mute);margin:0 0 24px}
-.end button{border:1px solid var(--line);padding:10px 22px;border-radius:999px}
-#reader footer{display:flex;align-items:center;gap:10px;padding:8px max(10px,env(safe-area-inset-right)) max(8px,env(safe-area-inset-bottom)) max(10px,env(safe-area-inset-left));border-top:1px solid var(--line)}
-#reader footer button{font-size:22px}
-#reader footer button:disabled{opacity:.25;cursor:default}
-.prog{flex:1;display:flex;flex-direction:column;gap:6px;align-items:center}
-.bar{width:100%;height:3px;background:var(--line);border-radius:3px;overflow:hidden}
-.bar i{display:block;height:100%;background:var(--red);transition:width .3s}
-.count{font-size:13px;color:var(--mute)}
+.end{text-align:center;padding-top:10vh;align-items:center}
+.end svg{width:44px;height:72px}
+.end h2{font:400 26px/1.3 "Hahmlet",serif;margin:6px 0 0}
+.end p{color:var(--mute);margin:0}
+.end button{box-shadow:inset 0 0 0 1px var(--line);padding:10px 24px;border-radius:999px}
+#reader nav{position:absolute;left:50%;bottom:max(16px,env(safe-area-inset-bottom));transform:translateX(-50%);display:flex;align-items:center;gap:4px;background:var(--sheet);border-radius:999px;padding:4px;box-shadow:0 6px 24px rgba(42,22,34,.14),0 0 0 1px var(--line)}
+#reader nav button{border-radius:999px;font-size:20px}
+#reader nav button:disabled{opacity:.25;cursor:default}
+.count{font:400 15px "Cormorant",serif;color:var(--mute);min-width:64px;text-align:center;font-variant-numeric:lining-nums}
 </style>
 <section id="reader" class="screen" hidden>
   <header>
     <button id="home" aria-label="표지로"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
     <button id="toc-btn" aria-label="목차"><svg viewBox="0 0 24 24"><path d="M5 7h14M5 12h14M5 17h9"/></svg></button>
     <div class="ttl">세네카의 인생수업</div>
-    <button id="set-btn" aria-label="보기 설정" style="font:600 18px 'Gowun Batang',serif">가</button>
+    <button id="set-btn" aria-label="보기 설정" style="font:400 17px 'Hahmlet',serif">가</button>
     <span style="width:44px"></span>
+    <div class="bar"><i id="fill"></i></div>
   </header>
   <div id="pages" tabindex="0" aria-live="polite"></div>
-  <footer>
+  <nav>
     <button id="prev" aria-label="이전 문장">‹</button>
-    <div class="prog"><div class="bar"><i id="fill"></i></div><span class="count" id="count"></span></div>
+    <span class="count" id="count"></span>
     <button id="next" aria-label="다음 문장">›</button>
-  </footer>
+  </nav>
 </section>
 
 <style>
-.veil{position:fixed;inset:0;background:rgba(0,0,0,.38);display:flex;align-items:flex-end;justify-content:center;z-index:5}
-.sheet{background:var(--sheet);width:min(560px,100%);max-height:78%;overflow-y:auto;border-radius:20px 20px 0 0;padding:10px 22px max(24px,env(safe-area-inset-bottom));box-shadow:0 -10px 40px rgba(0,0,0,.18)}
-.sheet .grip{width:40px;height:4px;border-radius:4px;background:var(--line);margin:0 auto 14px}
-.sheet h3{font:700 20px/1.3 "Gowun Batang",serif;margin:0 0 14px}
+.veil{position:fixed;inset:0;background:rgba(20,8,14,.42);display:flex;align-items:flex-end;justify-content:center;z-index:5}
+.sheet{background:var(--sheet);width:min(560px,100%);max-height:78%;overflow-y:auto;border-radius:24px 24px 0 0;padding:10px 24px max(24px,env(safe-area-inset-bottom))}
+.sheet .grip{width:40px;height:4px;border-radius:4px;background:var(--line);margin:0 auto 16px}
+.sheet h3{font:400 21px/1.3 "Hahmlet",serif;margin:0 0 12px}
 .row{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}
 .row:last-child{border-bottom:0}
-.seg{display:flex;background:var(--line);border-radius:12px;padding:3px}
+.seg{display:flex;background:var(--tint);border-radius:14px;padding:3px}
 .seg button{padding:6px 14px;font-size:15px}
-.seg button[aria-pressed=true]{background:var(--sheet);color:var(--red);font-weight:500;box-shadow:0 1px 3px rgba(0,0,0,.1)}
-input[type=range]{width:150px;accent-color:var(--red);height:44px}
+.seg button[aria-pressed=true]{background:var(--sheet);color:var(--rose);font-weight:500;box-shadow:0 1px 4px rgba(42,22,34,.12)}
+input[type=range]{width:150px;accent-color:var(--rose);height:44px}
 .toc li{list-style:none}
 .toc ol{padding:0;margin:0}
-.toc .ch{font-size:13px;color:var(--mute);margin:14px 0 4px}
-.toc button{display:flex;gap:14px;width:100%;text-align:left;padding:10px 6px;align-items:baseline}
-.toc button b{font:600 20px "Cormorant Garamond",serif;color:var(--red);flex:none;width:24px}
-.toc button span{font:400 16px/1.5 "Gowun Batang",serif;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.toc button[aria-current=true]{background:var(--line)}
+.toc .ch{font:italic 400 17px "Cormorant",serif;color:var(--mute);margin:12px 0 4px}
+.toc button{display:flex;gap:14px;width:100%;text-align:left;padding:10px 8px;align-items:baseline}
+.toc button b{font:400 24px "Cormorant",serif;color:var(--rose);flex:none;width:26px}
+.toc button span{font:400 16px/1.5 "Hahmlet",serif;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.toc button[aria-current=true]{background:var(--tint)}
 </style>
 <div class="veil" id="set" hidden>
   <div class="sheet" role="dialog" aria-label="보기 설정">
     <div class="grip"></div>
     <h3>보기 설정</h3>
-    <div class="row"><label for="fs">글자 크기</label><input type="range" id="fs" min="17" max="28" step="1" value="21"></div>
+    <div class="row"><label for="fs">글자 크기</label><input type="range" id="fs" min="16" max="28" step="1" value="20"></div>
     <div class="row"><span>라틴어 원문</span><div class="seg" id="la-seg"><button data-v="1">보기</button><button data-v="0">숨기기</button></div></div>
     <div class="row"><span>먼저 보일 글</span><div class="seg" id="ord-seg"><button data-v="ko">한국어</button><button data-v="la">원문</button></div></div>
   </div>
@@ -152,7 +164,7 @@ input[type=range]{width:150px;accent-color:var(--red);height:44px}
 {
 // ─── 책 내용: 문장을 추가할 때는 여기에만 넣으면 됩니다 ───
 const BOOK=[
-  {ch:"제1장",s:[
+  {ch:"제1장",la:"Caput I",s:[
     {la:"Maior pars mortalium, Pauline, de naturae malignitate conqueritur, quod in exiguum aevi gignimur, quod haec tam velociter, tam rapide dati nobis temporis spatia decurrant, adeo ut exceptis admodum paucis ceteros in ipso vitae apparatu vita destituat.",
      ko:"파울리누스 님, 사람들은 대부분 자연이 너무 박하다고 불평합니다. 인생은 짧게 주어졌는데, 그 짧은 시간마저 눈 깜짝할 새에 지나가 버린다고요. 그래서 아주 드문 몇 사람을 빼면, 다들 이제 좀 살아 보려는 참에 인생이 끝나 버린다는 겁니다."}
   ]}
@@ -160,27 +172,27 @@ const BOOK=[
 
 const $=id=>document.getElementById(id);
 const esc=t=>String(t).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-const flat=[];BOOK.forEach((c,ci)=>c.s.forEach((s,si)=>flat.push({...s,ch:c.ch,n:si+1})));
+const flat=[];BOOK.forEach(c=>c.s.forEach((s,si)=>flat.push({...s,ch:c.ch,chla:c.la,n:si+1})));
 const total=flat.length+1;
 
 const KEY="seneca-reader-v1";
-let st={pos:0,fs:21,la:1,ord:"ko"};
+let st={pos:0,fs:20,la:1,ord:"ko"};
 try{Object.assign(st,JSON.parse(localStorage.getItem(KEY)||"{}"))}catch(e){}
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}};
 
 const pages=$("pages");
 pages.innerHTML=flat.map(p=>`<section class="page"><article>
-  <div class="meta"><b>${p.n}</b><span>${esc(p.ch)}</span></div>
+  <div class="meta"><span class="num">${p.n}</span><span class="ch"><em lang="la">${esc(p.chla)}</em>${esc(p.ch)}</span></div>
   <p class="ko">${esc(p.ko)}</p>
   <div class="la-box"><span>원문</span><p class="la" lang="la">${esc(p.la)}</p></div>
 </article></section>`).join("")+`<section class="page"><article class="end">
-  <div class="mark" lang="la">finis interim</div>
+  <svg viewBox="0 0 40 66" aria-hidden="true"><path d="M8 4 C8 22 18 28 19 33 C18 38 8 44 8 62 L32 62 C32 44 22 38 21 33 C22 28 32 22 32 4 Z" fill="none" stroke="var(--rose)" stroke-width="1.3"/><path d="M10 62 C12 54 17 51 20 50 C23 51 28 54 30 62 Z" fill="var(--rose)" opacity=".8"/></svg>
   <h2>여기까지 옮겼습니다</h2>
   <p>지금까지 ${flat.length}문장을 옮겼습니다.<br>다음 문장도 곧 이어집니다.</p>
   <button id="again">처음 문장으로</button>
 </article></section>`;
 
-$("toc-list").innerHTML=BOOK.map(c=>`<li><div class="ch">${esc(c.ch)}</div><ol>${c.s.map(s=>{const i=flat.findIndex(f=>f.ko===s.ko);return `<li><button data-i="${i}"><b>${flat[i].n}</b><span>${esc(s.ko)}</span></button></li>`}).join("")}</ol></li>`).join("");
+$("toc-list").innerHTML=BOOK.map(c=>`<li><div class="ch" lang="la">${esc(c.la)} · ${esc(c.ch)}</div><ol>${c.s.map(s=>{const i=flat.findIndex(f=>f.ko===s.ko);return `<li><button data-i="${i}"><b>${flat[i].n}</b><span>${esc(s.ko)}</span></button></li>`}).join("")}</ol></li>`).join("");
 
 function apply(){
   document.documentElement.style.setProperty("--fs",st.fs+"px");
@@ -209,7 +221,7 @@ function open(at){
 
 let t;
 pages.addEventListener("scroll",()=>{clearTimeout(t);t=setTimeout(()=>{const i=cur();show(i);if(i<flat.length){st.pos=i;save()}},90)});
-new ResizeObserver(()=>{if(!$("reader").hidden)go(st.pos,false)}).observe(pages);
+const ro=new ResizeObserver(()=>{if(!$("reader").hidden)go(st.pos,false)});ro.observe(pages);
 
 $("start").onclick=()=>open(0);
 $("resume").onclick=()=>open(st.pos);
