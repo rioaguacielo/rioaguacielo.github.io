@@ -41,6 +41,11 @@ window.LIBRARY = {
               id: "1.3.2",
               la: "Satis longa vita et in maximarum rerum consummationem large data est, si tota bene collocaretur; sed ubi per luxum ac neglegentiam diffluit, ubi nulli bonae rei impenditur, ultima demum necessitate cogente, quam ire non intelleximus transisse sentimus.",
               ko: "인생은 충분히 깁니다. 잘 쓰기만 하면 큰일을 이루고도 남지요. 그런데 사치와 무심함 속에 허투루 흘려보내면, 마지막 순간에야 깨닫습니다. 흘러가는 줄도 몰랐던 인생이 이미 다 지나갔다는 것을."
+            },
+            {
+              id: "1.4.1",
+              la: "Ita est: non accipimus brevem vitam sed facimus, nec inopes eius sed prodigi sumus.",
+              ko: "그렇습니다. 인생은 짧게 주어진 게 아니라 우리가 짧게 만듭니다. 모자란 게 아니라, 헤프게 쓰는 것이지요."
             }
           ]
         }
