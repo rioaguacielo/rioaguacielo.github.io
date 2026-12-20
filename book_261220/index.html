@@ -191,7 +191,7 @@ function apply(){
 }
 function cur(){return Math.round(pages.scrollLeft/pages.clientWidth)}
 function show(i){
-  $("count").textContent=i<secs.length?secs[i].k:"끝";
+  $("count").textContent=i<secs.length?`${i+1} / ${secs.length}`:"끝";
   $("fill").style.width=((i+1)/total*100)+"%";
   $("prev").disabled=i<=0;$("next").disabled=i>=total-1;
   document.querySelectorAll(".toc button").forEach(b=>b.setAttribute("aria-current",+b.dataset.i===i));
