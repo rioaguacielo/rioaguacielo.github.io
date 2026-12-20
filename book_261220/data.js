@@ -1412,6 +1412,421 @@ window.LIBRARY = {
               ko: "모든 시간을 하나로 모으니, 그의 인생은 길어집니다."
             }
           ]
+        },
+        {
+          ch: "제16장",
+          original: "Caput XVI",
+          s: [
+            {
+              id: "16.1.1",
+              la: "Illorum brevissima ac sollicitissima aetas est, qui praeteritorum obliviscuntur, praesentia neclegunt, de futuro timent; cum ad extrema venerunt, sero intellegunt miseri, tam diu se, dum nihil agunt, occupatos fuisse.",
+              ko: "지난날을 잊고, 지금을 소홀히 하고, 앞날을 두려워하는 사람들의 인생은 가장 짧고 가장 불안합니다. 끝에 이르러서야 불쌍하게도, 아무것도 하지 않으면서 그토록 오래 바빴다는 걸 깨닫지요. 너무 늦게 말입니다."
+            },
+            {
+              id: "16.2.1",
+              la: "Nec est, quod hoc argumento probari putes longam illos agere vitam, quia interdum mortem invocant.",
+              ko: "그들이 때때로 죽음을 부른다고 해서, 그게 그들이 오래 산다는 증거라고 생각하지는 마십시오."
+            },
+            {
+              id: "16.2.2",
+              la: "Vexat illos imprudentia incertis adfectibus et incurrentibus in ipsa, quae metuunt; mortem saepe ideo optant, quia timent.",
+              ko: "어리석음 때문에 갈피를 못 잡는 감정에 시달리고, 두려워하는 바로 그것을 향해 달려들지요. 그들이 자주 죽음을 바라는 건 바로 죽음이 두렵기 때문입니다."
+            },
+            {
+              id: "16.3.1",
+              la: "Illud quoque argumentum non est quod putes diu viventium, quod saepe illis longus videtur dies, quod, dum veniat condictum tempus cenae, tarde ire horas queruntur;",
+              ko: "그들에게 하루가 길게 느껴지고, 약속한 저녁 식사 시간이 올 때까지 시간이 더디 간다고 불평하는 것도 오래 사는 증거라고 생각하지 마십시오."
+            },
+            {
+              id: "16.3.2",
+              la: "nam si quando illos deseruerunt occupationes, in otio relicti aestuant, nec quomodo id disponant aut extrahant sciunt.",
+              ko: "바쁜 일이 그들을 떠나 한가로움 속에 홀로 남겨지면, 그들은 안절부절못하고 그 시간을 어떻게 쓸지, 어떻게 흘려보낼지 모릅니다."
+            },
+            {
+              id: "16.3.3",
+              la: "Itaque ad occupationem aliquam tendunt et quod interiacet omne tempus grave est; tam me hercules, quam cum dies muneris gladiatorii edictus est, aut cum alicuius alterius vel spectaculi vel voluptatis expectatur constitutum, transilire medios dies volunt.",
+              ko: "그래서 또 어떤 바쁜 일을 찾아 나서고, 그 사이의 시간은 모두 무겁게만 느낍니다. 맹세컨대, 검투사 경기 날짜가 발표되거나 다른 구경거리나 즐길 거리가 정해지기를 기다릴 때처럼, 그사이의 날들을 건너뛰고 싶어 하지요."
+            },
+            {
+              id: "16.3.4",
+              la: "Omnis illis speratae rei longa dilatio est.",
+              ko: "그들에게는 바라는 일이 조금만 미뤄져도 길게 느껴집니다."
+            },
+            {
+              id: "16.4.1",
+              la: "At illud tempus, quod amant, breve est et praeceps breviusque multo suo fit vitio; aliunde enim alio transfugiunt et consistere in una cupiditate non possunt.",
+              ko: "하지만 그들이 좋아하는 시간은 짧고 빠르게 지나가며, 그들 탓에 훨씬 더 짧아집니다. 이것저것으로 옮겨 다니며 한 가지 욕망에 머물지 못하니까요."
+            },
+            {
+              id: "16.4.2",
+              la: "Non sunt illis longi dies, sed invisi; at contra quam exiguae noctes videntur, quas in complexu scortorum aut vino exigunt!",
+              ko: "그들에게 낮은 긴 게 아니라 지긋지긋할 뿐입니다. 반대로 창녀의 품이나 술로 보내는 밤은 얼마나 짧게 느껴집니까!"
+            },
+            {
+              id: "16.5.1",
+              la: "Inde etiam poetarum furor fabulis humanos errores alentium, quibus visus est Iuppiter voluptate concubitus delenitus duplicasse noctem.",
+              ko: "사람의 잘못을 이야기로 부추기는 시인들의 광기도 여기서 나옵니다. 그들은 유피테르가 잠자리의 쾌락에 빠져 밤을 두 배로 늘렸다고 지어냈지요."
+            },
+            {
+              id: "16.5.2",
+              la: "Quid aliud est vitia nostra incendere quam auctores illis inscribere deos et dare morbo exemplo divinitatis excusatam licentiam?",
+              ko: "우리 악덕에 신들을 앞세우고, 신의 본보기로 병든 방종에 핑계를 대 주는 것이 우리 악덕에 불을 지르는 것 말고 무엇이겠습니까?"
+            },
+            {
+              id: "16.5.3",
+              la: "Possunt istis non brevissimae videri noctes, quas tam care mereantur?",
+              ko: "그토록 비싸게 산 밤이 이들에게 짧게 느껴지지 않을 수 있겠습니까?"
+            },
+            {
+              id: "16.5.4",
+              la: "Diem noctis expectatione perdunt, noctem lucis metu.",
+              ko: "그들은 밤을 기다리느라 낮을 잃고, 날이 밝을까 두려워 밤을 잃습니다."
+            }
+          ]
+        },
+        {
+          ch: "제17장",
+          original: "Caput XVII",
+          s: [
+            {
+              id: "17.1.1",
+              la: "Ipsae voluptates eorum trepidae et variis terroribus inquietae sunt subitque cum maxime exsultantis sollicita cogitatio: \"Haec quam diu?\"",
+              ko: "그들의 즐거움조차 불안에 떨고 온갖 두려움으로 편치 않습니다. 가장 신이 날 때 걱정스러운 생각이 슬며시 고개를 들지요. \"이게 얼마나 갈까?\""
+            },
+            {
+              id: "17.1.2",
+              la: "Ab hoc affectu reges suam flevere potentiam, nec illos magnitudo fortunae suae delectavit, sed venturus aliquando finis exterruit.",
+              ko: "이런 마음 때문에 왕들은 자기 권력을 두고 울었습니다. 엄청난 행운이 그들을 기쁘게 하기는커녕, 언젠가 올 끝이 그들을 두렵게 했지요."
+            },
+            {
+              id: "17.1.3",
+              la: "Cum per magna camporum spatia porrigeret exercitum nec numerum eius sed mensuram conprenderet Persarum rex insolentissimus, lacrimas profudit, quod intra centum annos nemo ex tanta iuventute superfuturus esset.",
+              ko: "더없이 오만했던 페르시아 왕은 드넓은 들판에 군대를 펼쳐 놓고, 그 수를 세지 못해 넓이로 가늠하다가 눈물을 쏟았습니다. 이토록 많은 젊은이 가운데 백 년 뒤에는 한 사람도 살아남지 못하리라는 생각에서였지요."
+            },
+            {
+              id: "17.2.1",
+              la: "At illis admoturus erat fatum ipse qui flebat perditurusque alios in mari, alios in terra, alios proelio, alios fuga et intra exiguum tempus consumpturus illos, quibus centesimum annum timebat.",
+              ko: "하지만 울던 그가 바로 그들에게 죽음을 안길 참이었습니다. 어떤 이는 바다에서, 어떤 이는 땅에서, 어떤 이는 싸우다, 어떤 이는 도망치다 잃게 될 터였고, 그가 백 년 뒤를 걱정해 준 그들을 머지않아 모두 쓸어 버릴 참이었지요."
+            },
+            {
+              id: "17.3.1",
+              la: "Quid, quod gaudia quoque eorum trepida sunt?",
+              ko: "게다가 그들의 기쁨마저 불안에 떤다는 건 어떻습니까?"
+            },
+            {
+              id: "17.3.2",
+              la: "Non enim solidis causis innituntur, sed eadem qua oriuntur vanitate turbantur.",
+              ko: "단단한 까닭에 기대지 않고, 생겨날 때와 똑같은 헛됨으로 흔들리기 때문입니다."
+            },
+            {
+              id: "17.3.3",
+              la: "Qualia autem putas esse tempora etiam ipsorum confessione misera, cum haec quoque, quibus se attollunt et super hominem efferunt, parum sincera sint?",
+              ko: "그들이 우쭐대며 사람 위로 올라선 듯 느끼는 순간조차 온전하지 않다면, 그들 스스로도 불행하다고 인정하는 시간은 어떻겠습니까?"
+            },
+            {
+              id: "17.4.1",
+              la: "Maxima quaeque bona sollicita sunt nec ulli fortunae minus bene quam optimae creditur; alia felicitate ad tuendam felicitatem opus est et pro ipsis quae successere votis vota facienda sunt.",
+              ko: "가장 큰 좋은 것일수록 근심이 따르고, 가장 좋은 운일수록 믿기 어렵습니다. 행복을 지키려면 또 다른 행복이 필요하고, 이뤄진 소원을 위해 또 소원을 빌어야 하지요."
+            },
+            {
+              id: "17.4.2",
+              la: "Omne enim quod fortuito obvenit instabile est, quoque altius surrexerit, opportunius est in occasum.",
+              ko: "우연히 찾아온 것은 모두 불안정하고, 높이 오를수록 무너지기 쉽습니다."
+            },
+            {
+              id: "17.4.3",
+              la: "Neminem porro casura delectant; miserrimam ergo necesse est, non tantum brevissimam, vitam esse eorum, qui magno parant labore, quod maiore possideant.",
+              ko: "무너질 것은 아무도 즐겁게 하지 못합니다. 그러니 큰 수고로 얻은 것을 더 큰 수고로 지키는 사람들의 인생은 가장 짧을 뿐 아니라 가장 비참할 수밖에 없습니다."
+            },
+            {
+              id: "17.4.4",
+              la: "Operose adsecuntur quae volunt, anxii tenent quae adsecuti sunt;",
+              ko: "그들은 원하는 것을 애써 얻고, 얻은 것을 조바심 내며 붙듭니다."
+            },
+            {
+              id: "17.5.1",
+              la: "nulla interim numquam amplius redituri temporis ratio est.",
+              ko: "그러는 동안 다시는 돌아오지 않을 시간은 아무도 셈하지 않지요."
+            },
+            {
+              id: "17.5.2",
+              la: "Novae occupationes veteribus substituuntur, spes spem excitat, ambitionem ambitio.",
+              ko: "새 바쁜 일이 옛일을 대신하고, 희망이 희망을, 야심이 야심을 부릅니다."
+            },
+            {
+              id: "17.5.3",
+              la: "Miseriarum non finis quaeritur, sed materia mutatur.",
+              ko: "불행의 끝을 찾는 게 아니라, 불행의 재료만 바꿉니다."
+            },
+            {
+              id: "17.5.4",
+              la: "Nostri nos honores torserunt? Plus temporis alieni auferunt.",
+              ko: "우리 자신의 관직이 우리를 괴롭혔습니까? 남의 관직이 시간을 더 빼앗습니다."
+            },
+            {
+              id: "17.5.5",
+              la: "Candidati laborare desimus? Suffragatores incipimus.",
+              ko: "출마자로 애쓰기를 그만두었습니까? 이제는 남의 표를 모으러 다닙니다."
+            },
+            {
+              id: "17.5.6",
+              la: "Accusandi deposuimus molestiam? Iudicandi nanciscimur.",
+              ko: "고발하는 성가신 일을 내려놓았습니까? 이제는 재판하는 일을 맡습니다."
+            },
+            {
+              id: "17.5.7",
+              la: "Iudex desiit esse? Quaesitor est.",
+              ko: "재판관을 그만두었습니까? 이제는 수사관이 됩니다."
+            },
+            {
+              id: "17.5.8",
+              la: "Alienorum bonorum mercennaria procuratione consenuit? Suis opibus distinetur.",
+              ko: "남의 재산을 돈 받고 관리하다 늙었습니까? 이제는 제 재산에 붙들립니다."
+            },
+            {
+              id: "17.6.1",
+              la: "Marium caliga dimisit? Consulatus exercet.",
+              ko: "마리우스가 군화를 벗었습니까? 집정관직이 그를 바쁘게 합니다."
+            },
+            {
+              id: "17.6.2",
+              la: "Quintius dictaturam properat pervadere? Ab aratro revocabitur.",
+              ko: "퀸크티우스가 독재관 임기를 서둘러 마치려 합니까? 그는 쟁기질하다 다시 불려 갈 겁니다."
+            },
+            {
+              id: "17.6.3",
+              la: "Ibit in Poenos nondum tantae maturus rei Scipio; victor Hannibalis, victor Antiochi, sui consulatus decus, fraterni sponsor, ni per ipsum mora esset, cum Iove reponeretur;",
+              ko: "스키피오는 그런 큰일을 맡기에 아직 어린 나이에 카르타고로 갈 겁니다. 한니발을 이기고, 안티오코스를 이기고, 자기 집정관직의 자랑이 되고, 형의 집정관직을 보증하고, 그가 막지 않았다면 유피테르와 나란히 모셔졌을 사람이지요."
+            },
+            {
+              id: "17.6.4",
+              la: "civiles servatorem agitabunt seditiones et post fastiditos a iuvene diis aequos honores iam senem contumacis exili delectabit ambitio.",
+              ko: "그런데 나라를 구한 그를 시민들의 다툼이 들볶을 테고, 젊은 날 신과 같은 영예를 마다했던 그가 늙어서는 고집스러운 망명을 자랑으로 여기게 될 겁니다."
+            },
+            {
+              id: "17.6.5",
+              la: "Numquam derunt vel felices vel miserae sollicitudinis causae; per occupationes vita trudetur.",
+              ko: "행복한 걱정이든 비참한 걱정이든 걱정거리는 결코 떨어지지 않을 겁니다. 인생은 바쁜 일들에 떠밀려 갈 테지요."
+            },
+            {
+              id: "17.6.6",
+              la: "Otium numquam agetur, semper optabitur.",
+              ko: "한가로움은 결코 누리지 못하고, 늘 바라기만 할 겁니다."
+            }
+          ]
+        },
+        {
+          ch: "제18장",
+          original: "Caput XVIII",
+          s: [
+            {
+              id: "18.1.1",
+              la: "Excerpe itaque te volgo, Pauline carissime, et in tranquilliorem portum non pro aetatis spatio iactatus tandem recede.",
+              ko: "그러니 사랑하는 파울리누스 님, 무리에서 벗어나십시오. 나이에 비해 너무 많이 시달리셨으니, 이제는 더 고요한 항구로 물러나십시오."
+            },
+            {
+              id: "18.1.2",
+              la: "Cogita, quot fluctus subieris, quot tempestates partim privatas sustinueris, partim publicas in te converteris; satis iam per laboriosa et inquieta documenta exhibita virtus est: experire, quid in otio faciat.",
+              ko: "얼마나 많은 파도를 넘었는지, 얼마나 많은 폭풍을 견뎠는지 생각해 보십시오. 어떤 폭풍은 개인의 일로 겪었고, 어떤 폭풍은 나랏일로 스스로 맞으셨지요. 고되고 불안한 일들로 당신의 덕은 이미 충분히 증명되었습니다. 이제는 그 덕이 한가로움 속에서 무엇을 하는지 시험해 보십시오."
+            },
+            {
+              id: "18.1.3",
+              la: "Maior pars aetatis, certe melior rei publicae data sit; aliquid temporis tui sume etiam tibi.",
+              ko: "인생의 더 많은 부분, 분명 더 좋은 부분을 나라에 바쳤으니, 이제 당신의 시간 가운데 얼마쯤은 당신 자신을 위해서도 쓰십시오."
+            },
+            {
+              id: "18.2.1",
+              la: "Nec te ad segnem aut inertem quietem voco, non ut somno et caris turbae voluptatibus quidquid est in te indolis vividae mergas.",
+              ko: "제가 당신을 게으르고 하릴없는 쉼으로 부르는 게 아닙니다. 당신 안의 생기 넘치는 재능을 잠이나 사람들이 좋아하는 쾌락에 빠뜨리라는 게 아니지요."
+            },
+            {
+              id: "18.2.2",
+              la: "Non est istud adquiescere; invenies maiora omnibus adhuc strenue tractatis operibus, quae repositus et securus agites.",
+              ko: "그것은 쉼이 아닙니다. 물러나 평온한 가운데 하게 될 일이, 지금까지 열심히 해 온 어떤 일보다 더 크다는 걸 알게 되실 겁니다."
+            },
+            {
+              id: "18.3.1",
+              la: "Tu quidem orbis terrarum rationes administras tam abstinenter quam alienas, tam diligenter quam tuas, tam religiose quam publicas.",
+              ko: "당신은 온 세상의 살림을 남의 것처럼 청렴하게, 자기 것처럼 성실하게, 나라의 것처럼 경건하게 관리하고 계십니다."
+            },
+            {
+              id: "18.3.2",
+              la: "In officio amorem consequeris, in quo odium vitare difficile est; sed tamen, mihi crede, satius est vitae suae rationem quam frumenti publici nosse.",
+              ko: "미움을 피하기 어려운 자리에서 사랑을 받고 계시지요. 그래도 제 말을 믿으십시오. 나라의 곡식 장부보다 자기 인생의 장부를 아는 편이 낫습니다."
+            },
+            {
+              id: "18.4.1",
+              la: "Istum animi vigorem rerum maximarum capacissimum a ministerio honorifico quidem sed parum ad beatam vitam apto revoca et cogita non id egisse te ab aetate prima omni cultu studiorum liberalium, ut tibi multa milia frumenti bene committerentur; maius quiddam et altius de te promiseras.",
+              ko: "가장 큰일도 넉넉히 감당할 그 마음의 힘을, 명예롭긴 해도 행복한 삶에는 별로 맞지 않는 직무에서 거두어들이십시오. 어려서부터 온갖 교양 학문을 닦은 게 수천 섬의 곡식을 잘 맡기 위해서는 아니었음을 생각하십시오. 당신은 스스로에게 더 크고 높은 것을 약속하셨습니다."
+            },
+            {
+              id: "18.4.2",
+              la: "Non derunt et frugalitatis exactae homines et laboriosae operae; tanto aptiora portandis oneribus tarda iumenta sunt quam nobiles equi, quorum generosam pernicitatem quis umquam gravi sarcina pressit?",
+              ko: "꼼꼼하게 절약하고 부지런히 일할 사람은 얼마든지 있습니다. 짐을 나르기에는 고귀한 말보다 느린 짐승이 훨씬 알맞지요. 그 귀한 날쌤을 무거운 짐으로 짓누른 사람이 누가 있겠습니까?"
+            },
+            {
+              id: "18.5.1",
+              la: "Cogita praeterea, quantum sollicitudinis sit ad tantam te molem obicere; cum ventre tibi humano negotium est.",
+              ko: "게다가 그토록 큰 짐을 떠맡는 게 얼마나 걱정스러운 일인지 생각해 보십시오. 당신이 상대하는 건 사람의 배입니다."
+            },
+            {
+              id: "18.5.2",
+              la: "Nec rationem patitur nec aequitate mitigatur nec ulla prece flectitur populus esuriens.",
+              ko: "굶주린 백성은 이치를 듣지 않고, 공정함으로 누그러지지 않으며, 어떤 간청에도 꺾이지 않습니다."
+            },
+            {
+              id: "18.5.3",
+              la: "Modo modo intra paucos illos dies, quibus C. Caesar perit, si quis inferis sensus est, hoc gravissime ferens, quod sciebat populo Romano superstiti septem aut octo certe dierum cibaria superesse, dum ille pontes navibus iungit et viribus imperi ludit, aderat ultimum malorum obsessis quoque, alimentorum egestas;",
+              ko: "바로 얼마 전, 가이우스 카이사르가 죽기 전 며칠 동안의 일입니다. 죽은 뒤에도 느낌이 있다면, 그는 자기보다 오래 살아남은 로마 백성에게 아직 이레나 여드레 치 식량이 남아 있었다는 걸 가장 원통해할 겁니다. 그가 배를 이어 다리를 놓고 제국의 힘을 장난감처럼 쓰는 동안, 포위당한 사람들에게나 닥칠 최악의 재앙, 곧 식량 부족이 다가오고 있었지요."
+            },
+            {
+              id: "18.5.4",
+              la: "exitio paene ac fame constitit et, quae famem sequitur, rerum omnium ruina furiosi et externi et infeliciter superbi regis imitatio.",
+              ko: "미치광이 같고 불행하게 오만했던 이방의 왕을 흉내 낸 대가로, 하마터면 파멸과 굶주림, 그리고 굶주림 뒤에 따르는 모든 것의 붕괴를 치를 뻔했습니다."
+            },
+            {
+              id: "18.6.1",
+              la: "Quem tunc animum habuerunt illi, quibus erat mandata frumenti publici cura, saxa, ferrum, ignes. Gaium excepturi?",
+              ko: "그때 나라의 곡식을 맡았던 사람들은 어떤 심정이었겠습니까? 돌과 칼과 불, 그리고 가이우스를 맞닥뜨릴 처지였으니까요."
+            },
+            {
+              id: "18.6.2",
+              la: "Summa dissimulatione tantum inter viscera latentis mali tegebant, cum ratione scilicet.",
+              ko: "그들은 몸속 깊이 숨은 그 큰 병을 더없이 감쪽같이 감췄습니다. 물론 까닭이 있었지요."
+            },
+            {
+              id: "18.6.3",
+              la: "Quaedam enim ignorantibus aegris curanda sunt; causa multis moriendi fuit morbum suum nosse.",
+              ko: "어떤 병은 환자가 모르게 고쳐야 합니다. 자기 병을 알게 되어 죽은 사람도 많으니까요."
+            }
+          ]
+        },
+        {
+          ch: "제19장",
+          original: "Caput XIX",
+          s: [
+            {
+              id: "19.1.1",
+              la: "Recipe te ad haec tranquilliora, tutiora, maiora!",
+              ko: "이제 더 고요하고, 더 안전하고, 더 큰 이 일로 돌아오십시오!"
+            },
+            {
+              id: "19.1.2",
+              la: "Simile tu putas esse, utrum cures, ut incorruptum et a fraude advehentium et a neglegentia frumentum transfundatur in horrea, ne concepto umore vitietur et concalescat, ut ad mensuram pondusque respondeat, an ad haec sacra et sublimia accedas sciturus, quae materia sit dei, quae voluptas, quae condicio, quae forma;",
+              ko: "곡식이 실어 나르는 사람들의 속임수나 부주의로 상하지 않고 곳간에 옮겨지도록, 습기를 먹어 썩거나 열이 나지 않도록, 양과 무게가 맞도록 챙기는 일이, 이 거룩하고 숭고한 것들에 다가가는 일과 같다고 생각하십니까? 신은 무엇으로 이루어졌는지, 무엇을 바라는지, 어떤 처지에 있고 어떤 모습인지 알게 되는 일 말입니다."
+            },
+            {
+              id: "19.1.3",
+              la: "quis animum tuum casus expectet; ubi nos a corporibus dimissos natura componat; quid sit quod huius mundi gravissima quaeque in medio sustineat, supra levia suspendat, in summum ignem ferat, sidera vicibus suis excitet; cetera deinceps ingentibus plena miraculis?",
+              ko: "당신의 영혼에 어떤 일이 기다리는지, 몸에서 풀려난 우리를 자연이 어디에 두는지, 이 세상에서 가장 무거운 것은 가운데 붙들고 가벼운 것은 위에 띄우며 불은 가장 높은 곳으로 올리고 별들은 제 차례에 따라 움직이게 하는 힘이 무엇인지, 그 밖에도 놀라운 경이로 가득한 것들을 알게 되는 일 말입니다."
+            },
+            {
+              id: "19.2.1",
+              la: "Vis tu relicto solo mente ad ista respicere!",
+              ko: "땅을 떠나 마음의 눈으로 이런 것들을 바라보고 싶지 않으십니까!"
+            },
+            {
+              id: "19.2.2",
+              la: "Nunc, dum calet sanguis, agentibus ad meliora eundum est.",
+              ko: "피가 아직 뜨거울 때, 힘 있는 사람은 더 나은 것을 향해 가야 합니다."
+            },
+            {
+              id: "19.2.3",
+              la: "Expectat te in hoc genere vitae multum bonarum artium, amor virtutium atque usus, cupiditatium oblivio, vivendi ac moriendi scientia, alta rerum quies.",
+              ko: "이런 삶에서는 많은 훌륭한 학문, 덕에 대한 사랑과 실천, 욕망을 잊는 일, 사는 법과 죽는 법에 대한 앎, 깊은 평온이 당신을 기다립니다."
+            },
+            {
+              id: "19.3.1",
+              la: "Omnium quidem occupatorum condicio misera est, eorum tamen miserrima, qui ne suis quidem laborant occupationibus, ad alienum dormiunt somnum, ad alienum ambulant gradum, amare et odisse, res omnium liberrimas, iubentur.",
+              ko: "바쁜 사람들의 처지는 모두 비참하지만, 가장 비참한 건 자기 일로 바쁜 것도 아닌 사람들입니다. 남의 잠에 맞춰 자고, 남의 걸음에 맞춰 걷고, 세상에서 가장 자유로워야 할 사랑과 미움마저 남이 시키는 대로 하지요."
+            },
+            {
+              id: "19.3.2",
+              la: "Hi si volent scire quam brevis ipsorum vita sit, cogitent ex quota parte sua sit.",
+              ko: "이런 사람들이 자기 인생이 얼마나 짧은지 알고 싶다면, 그 가운데 자기 몫이 얼마나 되는지 생각해 보면 됩니다."
+            }
+          ]
+        },
+        {
+          ch: "제20장",
+          original: "Caput XX",
+          s: [
+            {
+              id: "20.1.1",
+              la: "Cum videris itaque praetextam saepe iam sumptam, cum celebre in foro nomen, ne invideris; ista vitae damno parantur.",
+              ko: "그러니 누가 벌써 여러 번 관직의 예복을 입었거나 광장에서 이름이 널리 알려진 걸 보더라도 부러워하지 마십시오. 그런 것은 인생을 대가로 치르고 얻는 것입니다."
+            },
+            {
+              id: "20.1.2",
+              la: "Ut unus ab illis numeretur annus, omnis annos suos conterent.",
+              ko: "한 해에 자기 이름을 붙이려고, 그들은 자기 세월을 모두 갉아먹을 겁니다."
+            },
+            {
+              id: "20.1.3",
+              la: "Quosdam antequam in summum ambitionis eniterentur, inter prima luctantis aetas reliquit; quosdam cum in consummationem dignitatis per mille indignitates erepsissent, misera subit cogitatio laborasse ipsos in titulum sepulcri;",
+              ko: "어떤 이는 야망의 꼭대기에 오르기도 전에, 첫걸음에서 애쓰던 중에 생이 끝나 버립니다. 어떤 이는 수많은 굴욕을 견디며 기어올라 마침내 최고 지위에 이르렀을 때, 결국 묘비에 새길 직함을 위해 애썼구나 하는 비참한 생각이 밀려듭니다."
+            },
+            {
+              id: "20.1.4",
+              la: "quorundam ultima senectus, dum in novas spes ut iuventa disponitur, inter conatus magnos et improbos invalida defecit.",
+              ko: "어떤 이의 마지막 노년은 젊은이처럼 새 희망을 짜는 동안, 크고 무리한 시도 속에서 힘이 다해 쓰러집니다."
+            },
+            {
+              id: "20.2.1",
+              la: "Foedus ille, quem in iudicio pro ignotissimis litigatoribus grandem natu et imperitae coronae assensiones captantem, spiritus liquit;",
+              ko: "전혀 모르는 소송인들을 위해 법정에서 변론하며, 나이 든 몸으로 무지한 구경꾼들의 박수를 얻으려다 숨이 끊어진 사람은 볼썽사납습니다."
+            },
+            {
+              id: "20.2.2",
+              la: "turpis ille, qui vivendo lassus citius quam laborando inter ipsa officia conlapsus est; turpis, quem accipiendis immorientem rationibus diu tractus risit heres.",
+              ko: "일하다 지치기보다 사는 데 먼저 지쳐 직무 한가운데서 쓰러진 사람도 수치스럽고, 장부를 받다가 죽어 가는 모습을 오래 애태우던 상속자가 비웃은 사람도 수치스럽습니다."
+            },
+            {
+              id: "20.3.1",
+              la: "Praeterire quod mihi occurrit exemplum non possum.",
+              ko: "떠오르는 예 하나를 그냥 지나칠 수 없습니다."
+            },
+            {
+              id: "20.3.2",
+              la: "S. Turannius fuit exactae diligentiae senex, qui post annum nonagesimum, cum vacationem procurationis ab C. Caesare ultro accepisset, componi se in lecto et velut exanimem a circumstante familia plangi iussit.",
+              ko: "섹스투스 투라니우스는 더없이 꼼꼼하고 성실한 노인이었습니다. 아흔 살이 넘어 가이우스 카이사르가 먼저 관리직에서 물러나게 해 주자, 그는 침대에 눕혀 달라 하고는 둘러선 식구들에게 자기가 죽은 듯 곡을 하라고 시켰습니다."
+            },
+            {
+              id: "20.3.3",
+              la: "Lugebat domus otium domini senis nec finivit ante tristitiam, quam labor illi suus restitutus est.",
+              ko: "온 집안이 늙은 주인이 일에서 물러난 걸 슬퍼하며 울었고, 그 슬픔은 그에게 일이 다시 돌아오고서야 그쳤습니다."
+            },
+            {
+              id: "20.3.4",
+              la: "Adeone iuvat occupatum mori?",
+              ko: "바쁜 채로 죽는 게 그토록 좋을까요?"
+            },
+            {
+              id: "20.4.1",
+              la: "Idem plerisque animus est; diutius cupiditas illis laboris quam facultas est; cum imbecillitate corporis pugnant, senectutem ipsam nullo alio nomine gravem iudicant, quam quod illos seponit.",
+              ko: "많은 사람이 같은 마음입니다. 그들에게는 일할 힘보다 일하고 싶은 욕망이 더 오래 남습니다. 몸이 약해지는 것과 싸우고, 늙음이 괴로운 이유는 오직 자신을 일에서 밀어낸다는 것 하나뿐이라고 여기지요."
+            },
+            {
+              id: "20.4.2",
+              la: "Lex a quinquagesimo anno militem non legit, a sexagesimo senatorem non citat; difficilius homines a se otium impetrant quam a lege.",
+              ko: "법은 쉰 살부터 군인으로 뽑지 않고, 예순부터 원로원 의원을 부르지 않습니다. 그런데 사람들은 법보다 자기 자신에게서 한가로움을 얻어 내기가 더 어렵습니다."
+            },
+            {
+              id: "20.5.1",
+              la: "Interim dum rapiuntur et rapiunt, dum alter alterius quietem rumpit, dum mutuo miseri sunt, vita est sine fructu, sine voluptate, sine ullo profectu animi.",
+              ko: "그러는 사이 서로 빼앗고 빼앗기며, 남의 평온을 깨뜨리고, 서로를 불행하게 만드는 동안, 인생은 열매도 즐거움도 마음의 성장도 없이 흘러갑니다."
+            },
+            {
+              id: "20.5.2",
+              la: "Nemo in conspicuo mortem habet, nemo non procul spes intendit; quidam vero disponunt etiam illa, quae ultra vitam sunt, magnas moles sepulcrorum et operum publicorum dedicationes et ad rogum munera et ambitiosas exequias.",
+              ko: "아무도 죽음을 눈앞에 두지 않고, 모두가 먼 데까지 희망을 겁니다. 어떤 이는 심지어 인생 너머의 일까지 계획합니다. 거대한 무덤, 공공건물 봉헌, 화장할 때 열 검투사 경기, 거창한 장례식 같은 것들이지요."
+            },
+            {
+              id: "20.5.3",
+              la: "At me hercules istorum funera, tamquam minimum vixerint, ad faces et cereos ducenda sunt.",
+              ko: "그러나 맹세컨대, 이런 사람들의 장례는 아주 짧게 산 사람처럼 횃불과 촛불을 들고 치러야 합니다."
+            }
+          ]
         }
       ]
     }
