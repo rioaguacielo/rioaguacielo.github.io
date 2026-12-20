@@ -53,6 +53,17 @@ window.LIBRARY = {
               ko: "왕의 재산 같은 큰 부도 나쁜 주인을 만나면 순식간에 흩어집니다. 하지만 적은 재산이라도 좋은 관리인에게 맡기면 쓸수록 불어나지요. 인생도 그렇습니다. 잘 꾸리는 사람에게는 넉넉히 펼쳐집니다."
             }
           ]
+        },
+        {
+          ch: "제2장",
+          original: "Caput II",
+          s: [
+            {
+              id: "2.1.1",
+              la: "Quid de rerum natura querimur? Illa se benigne gessit: vita, si uti scias, longa est.",
+              ko: "그런데 왜 자연을 탓합니까? 자연은 후하게 베풀었습니다. 쓸 줄만 알면, 인생은 깁니다."
+            }
+          ]
         }
       ]
     }
