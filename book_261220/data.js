@@ -268,7 +268,7 @@ window.LIBRARY = {
             {
               id: "4.1.1",
               la: "Potentissimis et in altum sublatis hominibus excidere voces videbis, quibus otium optent, laudent, omnibus bonis suis praeferant.",
-              ko: "가장 큰 권력을 쥐고 높이 오른 사람들도 한가로움을 바라고 칭송하며, 가진 어떤 좋은 것보다 그것을 앞세우는 말을 흘리는 걸 보게 될 겁니다."
+              ko: "가장 큰 권력을 쥐고 높이 오른 사람들도 여유를 바라고 칭송하며, 가진 어떤 좋은 것보다 그것을 앞세우는 말을 흘리는 걸 보게 될 겁니다."
             },
             {
               id: "4.1.2",
@@ -278,7 +278,7 @@ window.LIBRARY = {
             {
               id: "4.2.1",
               la: "Divus Augustus, cui dii plura quam ulli praestiterunt, non desiit quietem sibi precari et vacationem a re publica petere; omnis eius sermo ad hoc semper revolutus est, ut speraret otium.",
-              ko: "신이 된 아우구스투스는 신들에게서 누구보다 많은 것을 받았지만, 쉬게 해 달라고 빌기를 멈추지 않았고 나랏일에서 놓여나기를 청했습니다. 무슨 이야기를 하든 결국은 한가로운 날을 바라는 말로 돌아갔지요."
+              ko: "신이 된 아우구스투스는 신들에게서 누구보다 많은 것을 받았지만, 쉬게 해 달라고 빌기를 멈추지 않았고 나랏일에서 놓여나기를 청했습니다. 무슨 이야기를 하든 결국은 여유로운 날을 바라는 말로 돌아갔지요."
             },
             {
               id: "4.2.2",
@@ -298,7 +298,7 @@ window.LIBRARY = {
             {
               id: "4.4.1",
               la: "Tanta visa est res otium, ut illam, quia usu non poterat, cogitatione praesumeret.",
-              ko: "그에게 한가로움은 그토록 대단한 것으로 보였습니다. 누릴 수 없으니 생각으로라도 미리 누리려 했지요."
+              ko: "그에게 여유는 그토록 대단한 것으로 보였습니다. 누릴 수 없으니 생각으로라도 미리 누리려 했지요."
             },
             {
               id: "4.4.2",
@@ -338,7 +338,7 @@ window.LIBRARY = {
             {
               id: "4.5.6",
               la: "Itaque otium optabat, in huius spe et cogitatione labores eius residebant, hoc votum erat eius, qui voti compotes facere poterat.",
-              ko: "그래서 그는 한가로움을 바랐습니다. 그 희망과 생각 속에서 고단함을 내려놓았지요. 남의 소원을 이뤄 줄 수 있던 사람의 소원이 바로 그것이었습니다."
+              ko: "그래서 그는 여유를 바랐습니다. 그 희망과 생각 속에서 고단함을 내려놓았지요. 남의 소원을 이뤄 줄 수 있던 사람의 소원이 바로 그것이었습니다."
             }
           ]
         },
@@ -446,7 +446,7 @@ window.LIBRARY = {
             {
               id: "7.1.1",
               la: "In primis autem et illos numero, qui nulli rei nisi vino ac libidini vacant; nulli enim turpius occupati sunt.",
-              ko: "그런데 무엇보다 술과 쾌락에만 시간을 쓰는 사람들을 저는 첫손에 꼽습니다. 그보다 더 부끄럽게 바쁜 사람들은 없으니까요."
+              ko: "술과 쾌락에만 시간을 쓰느라 바쁜 사람들을 저는 첫손에 꼽습니다. 그보다 더 부끄러운 사람들은 없으니까요."
             },
             {
               id: "7.1.2",
@@ -925,7 +925,7 @@ window.LIBRARY = {
             {
               id: "11.1.5",
               la: "Stultos se fuisse, qui non vixerint, clamitant et, si modo evaserint ex illa valitudine, in otio victuros; tunc quam frustra paraverint, quibus non fruerentur, quam in cassum omnis ceciderit labor, cogitant.",
-              ko: "제대로 살지 못한 자신이 어리석었다고 외치고, 이 병에서 벗어나기만 하면 한가롭게 살겠다고 다짐합니다. 그제야 누리지도 못할 것을 헛되이 마련했구나, 모든 수고가 물거품이었구나 하고 생각하지요."
+              ko: "제대로 살지 못한 자신이 어리석었다고 외치고, 이 병에서 벗어나기만 하면 여유롭게 살겠다고 다짐합니다. 그제야 누리지도 못할 것을 헛되이 마련했구나, 모든 수고가 물거품이었구나 하고 생각하지요."
             },
             {
               id: "11.1.6",
@@ -961,17 +961,17 @@ window.LIBRARY = {
             {
               id: "12.1.3",
               la: "Quorundam otium occupatum est;",
-              ko: "어떤 사람들은 한가로움마저 바쁩니다."
+              ko: "어떤 사람들은 여유마저 바쁩니다."
             },
             {
               id: "12.2.1",
               la: "in villa aut in lecto suo, in media solitudine, quamvis ab omnibus recesserint, sibi ipsi molesti sunt; quorum non otiosa vita dicenda est, sed desidiosa occupatio.",
-              ko: "별장에서든 침대에서든, 모든 사람에게서 물러나 홀로 있으면서도 자기 자신을 성가시게 하지요. 이런 사람들의 삶은 한가로운 삶이 아니라 게으른 바쁨이라고 불러야 합니다."
+              ko: "별장에서든 침대에서든, 모든 사람에게서 물러나 홀로 있으면서도 자기 자신을 성가시게 하지요. 이런 사람들의 삶은 여유로운 삶이 아니라 게으른 바쁨이라고 불러야 합니다."
             },
             {
               id: "12.2.2",
               la: "Illum tu otiosum vocas qui Corinthia, paucorum furore pretiosa, anxia suptilitate concinnat et maiorem dierum partem in aeruginosis lamellis consumit?",
-              ko: "몇몇 사람이 미친 듯 좋아해서 값이 오른 코린토스 청동 그릇을 조바심 내며 꼼꼼하게 정리하고, 하루의 대부분을 녹슨 금속 조각에 쏟는 사람을 한가하다고 하겠습니까?"
+              ko: "몇몇 사람이 미친 듯 좋아해서 값이 오른 코린토스 청동 그릇을 조바심 내며 꼼꼼하게 정리하고, 하루의 대부분을 녹슨 금속 조각에 쏟는 사람을 여유롭다고 하겠습니까?"
             },
             {
               id: "12.2.3",
@@ -991,7 +991,7 @@ window.LIBRARY = {
             {
               id: "12.3.1",
               la: "Quid? illos otiosos vocas, quibus apud tonsorem multae horae transmittuntur, dum decerpitur, si quid proxima nocte subcrevit, dum de singulis capillis in consilium itur, dum aut disiecta coma restituitur aut deficiens hinc atque illinc in frontem compellitur?",
-              ko: "이발사 앞에서 몇 시간씩 보내는 사람들은 어떻습니까? 간밤에 조금 자란 털을 뽑아내고, 머리카락 한 올 한 올을 두고 상의하고, 흐트러진 머리를 다시 매만지거나, 숱이 모자라면 이쪽저쪽에서 이마 쪽으로 끌어모으는 동안 말이지요. 그런 사람들을 한가하다고 하겠습니까?"
+              ko: "이발사 앞에서 몇 시간씩 보내는 사람들은 어떻습니까? 간밤에 조금 자란 털을 뽑아내고, 머리카락 한 올 한 올을 두고 상의하고, 흐트러진 머리를 다시 매만지거나, 숱이 모자라면 이쪽저쪽에서 이마 쪽으로 끌어모으는 동안 말이지요. 그런 사람들을 여유롭다고 하겠습니까?"
             },
             {
               id: "12.3.2",
@@ -1021,7 +1021,7 @@ window.LIBRARY = {
             {
               id: "12.3.7",
               la: "Hos tu otiosos vocas inter pectinem speculumque occupatos?",
-              ko: "빗과 거울 사이에서 바쁜 이 사람들을 한가하다고 하겠습니까?"
+              ko: "빗과 거울 사이에서 바쁜 이 사람들을 여유롭다고 하겠습니까?"
             },
             {
               id: "12.4.1",
@@ -1031,7 +1031,7 @@ window.LIBRARY = {
             {
               id: "12.4.2",
               la: "Non habent isti otium, sed iners negotium.",
-              ko: "이들에게 있는 건 한가로움이 아니라 게으른 분주함입니다."
+              ko: "이들에게 있는 건 여유가 아니라 게으른 분주함입니다."
             },
             {
               id: "12.5.1",
@@ -1046,7 +1046,7 @@ window.LIBRARY = {
             {
               id: "12.6.1",
               la: "Ne illos quidem inter otiosos numeraverim, qui sella se et lectica huc et illuc ferunt et ad gestationum suarum, quasi deserere illas non liceat, horas occurrunt, quos quando lavari debeant, quando natare, quando cenare, alius admonet;",
-              ko: "의자와 가마를 타고 이리저리 다니며, 안 타면 큰일이라도 나는 듯 가마 탈 시간을 꼬박꼬박 지키고, 언제 씻을지, 언제 헤엄칠지, 언제 저녁을 먹을지 남이 일러 줘야 하는 사람들도 저는 한가한 사람으로 치지 않겠습니다."
+              ko: "의자와 가마를 타고 이리저리 다니며, 안 타면 큰일이라도 나는 듯 가마 탈 시간을 꼬박꼬박 지키고, 언제 씻을지, 언제 헤엄칠지, 언제 저녁을 먹을지 남이 일러 줘야 하는 사람들도 저는 여유로운 사람으로 치지 않겠습니다."
             },
             {
               id: "12.6.2",
@@ -1061,7 +1061,7 @@ window.LIBRARY = {
             {
               id: "12.7.2",
               la: "Hunc tu ignorantem, an sedeat, putas scire an vivat, an videat, an otiosus sit?",
-              ko: "자기가 앉아 있는지도 모르는 사람이, 자기가 살아 있는지, 보고 있는지, 한가한지는 안다고 생각하십니까?"
+              ko: "자기가 앉아 있는지도 모르는 사람이, 자기가 살아 있는지, 보고 있는지, 여유로운지는 안다고 생각하십니까?"
             },
             {
               id: "12.7.3",
@@ -1096,7 +1096,7 @@ window.LIBRARY = {
             {
               id: "12.9.1",
               la: "Non est ergo hic otiosus, aliud illi nomen imponas; aeger est, immo mortuus est; ille otiosus est, cui otii sui et sensus est.",
-              ko: "그러니 이 사람은 한가한 사람이 아닙니다. 다른 이름을 붙이십시오. 그는 병든 사람, 아니 죽은 사람입니다. 한가한 사람이란 자기가 한가하다는 걸 느끼는 사람입니다."
+              ko: "그러니 이 사람은 여유로운 사람이 아닙니다. 다른 이름을 붙이십시오. 그는 병든 사람, 아니 죽은 사람입니다. 여유로운 사람이란 자기가 여유롭다는 걸 느끼는 사람입니다."
             },
             {
               id: "12.9.2",
@@ -1117,7 +1117,7 @@ window.LIBRARY = {
             {
               id: "13.1.2",
               la: "Non sunt otiosi, quorum voluptates multum negotii habent.",
-              ko: "즐기는 일에 할 일이 그리 많은 사람들은 한가한 게 아닙니다."
+              ko: "즐기는 일에 할 일이 그리 많은 사람들은 여유로운 게 아닙니다."
             },
             {
               id: "13.1.3",
@@ -1258,7 +1258,7 @@ window.LIBRARY = {
             {
               id: "14.1.1",
               la: "Soli omnium otiosi sunt qui sapientiae vacant, soli vivunt; nec enim suam tantum aetatem bene tuentur.",
-              ko: "모든 사람 가운데 지혜에 시간을 쓰는 사람들만이 한가하고, 그들만이 진짜로 삽니다. 그들은 자기 생애만 잘 지키는 게 아니기 때문이지요."
+              ko: "모든 사람 가운데 지혜에 시간을 쓰는 사람들만이 참된 여유를 누리고, 그들만이 진짜로 삽니다. 그들은 자기 생애만 잘 지키는 게 아니기 때문이지요."
             },
             {
               id: "14.1.2",
@@ -1440,7 +1440,7 @@ window.LIBRARY = {
             {
               id: "16.3.2",
               la: "nam si quando illos deseruerunt occupationes, in otio relicti aestuant, nec quomodo id disponant aut extrahant sciunt.",
-              ko: "바쁜 일이 그들을 떠나 한가로움 속에 홀로 남겨지면, 그들은 안절부절못하고 그 시간을 어떻게 쓸지, 어떻게 흘려보낼지 모릅니다."
+              ko: "바쁜 일이 그들을 떠나 여유 속에 홀로 남겨지면, 그들은 안절부절못하고 그 시간을 어떻게 쓸지, 어떻게 흘려보낼지 모릅니다."
             },
             {
               id: "16.3.3",
@@ -1611,7 +1611,7 @@ window.LIBRARY = {
             {
               id: "17.6.6",
               la: "Otium numquam agetur, semper optabitur.",
-              ko: "한가로움은 결코 누리지 못하고, 늘 바라기만 할 겁니다."
+              ko: "여유는 결코 누리지 못하고, 늘 바라기만 할 겁니다."
             }
           ]
         },
@@ -1627,7 +1627,7 @@ window.LIBRARY = {
             {
               id: "18.1.2",
               la: "Cogita, quot fluctus subieris, quot tempestates partim privatas sustinueris, partim publicas in te converteris; satis iam per laboriosa et inquieta documenta exhibita virtus est: experire, quid in otio faciat.",
-              ko: "얼마나 많은 파도를 넘었는지, 얼마나 많은 폭풍을 견뎠는지 생각해 보십시오. 어떤 폭풍은 개인의 일로 겪었고, 어떤 폭풍은 나랏일로 스스로 맞으셨지요. 고되고 불안한 일들로 당신의 덕은 이미 충분히 증명되었습니다. 이제는 그 덕이 한가로움 속에서 무엇을 하는지 시험해 보십시오."
+              ko: "얼마나 많은 파도를 넘었는지, 얼마나 많은 폭풍을 견뎠는지 생각해 보십시오. 어떤 폭풍은 개인의 일로 겪었고, 어떤 폭풍은 나랏일로 스스로 맞으셨지요. 고되고 불안한 일들로 당신의 덕은 이미 충분히 증명되었습니다. 이제는 그 덕이 여유 속에서 무엇을 하는지 시험해 보십시오."
             },
             {
               id: "18.1.3",
@@ -1809,7 +1809,7 @@ window.LIBRARY = {
             {
               id: "20.4.2",
               la: "Lex a quinquagesimo anno militem non legit, a sexagesimo senatorem non citat; difficilius homines a se otium impetrant quam a lege.",
-              ko: "법은 쉰 살부터 군인으로 뽑지 않고, 예순부터 원로원 의원을 부르지 않습니다. 그런데 사람들은 법보다 자기 자신에게서 한가로움을 얻어 내기가 더 어렵습니다."
+              ko: "법은 쉰 살부터 군인으로 뽑지 않고, 예순부터 원로원 의원을 부르지 않습니다. 그런데 사람들은 법보다 자기 자신에게서 여유를 얻어 내기가 더 어렵습니다."
             },
             {
               id: "20.5.1",
