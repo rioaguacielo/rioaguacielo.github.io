@@ -1677,7 +1677,7 @@ window.LIBRARY = {
             {
               id: "18.5.3",
               la: "Modo modo intra paucos illos dies, quibus C. Caesar perit, si quis inferis sensus est, hoc gravissime ferens, quod sciebat populo Romano superstiti septem aut octo certe dierum cibaria superesse, dum ille pontes navibus iungit et viribus imperi ludit, aderat ultimum malorum obsessis quoque, alimentorum egestas;",
-              ko: "바로 얼마 전, 가이우스 카이사르가 죽기 전 며칠 동안의 일입니다. 죽은 뒤에도 느낌이 있다면, 그는 자기보다 오래 살아남은 로마 백성에게 아직 이레나 여드레 치 식량이 남아 있었다는 걸 가장 원통해할 겁니다. 그가 배를 이어 다리를 놓고 제국의 힘을 장난감처럼 쓰는 동안, 포위당한 사람들에게나 닥칠 최악의 재앙, 곧 식량 부족이 다가오고 있었지요."
+              ko: "바로 얼마 전, 가이우스 카이사르, 곧 칼리굴라가 죽던 무렵의 일입니다. 죽은 자에게도 느낌이 있다면, 그는 지금 몹시 분해하고 있을 겁니다. 자기가 죽을 때 살아남은 로마 백성에게 아직 이레나 여드레 치 식량이 남아 있었으니까요. 그가 배를 이어 다리를 놓으며 제국의 힘을 장난감 삼는 동안, 포위당한 성에나 닥칠 최악의 재앙이 로마에 와 있었습니다. 바로 굶주림이었지요."
             },
             {
               id: "18.5.4",
