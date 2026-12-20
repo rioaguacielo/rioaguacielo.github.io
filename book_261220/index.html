@@ -7,7 +7,7 @@
 <meta name="claude:search" content="세네카의 라틴어 원문과 새로 옮긴 한국어 번역을 한 문장씩 넘겨 읽는 전자책 앱입니다. 깊은 자줏빛 표지에 로즈골드 모래시계 그림이 있고, 내지에는 큰 장 번호와 첫 글자 장식, 장밋빛 원문 상자가 있습니다. 글자 크기, 원문 보기, 순서를 바꿀 수 있고 목차와 이어 읽기를 지원합니다. 대역본, 이북 리더, 고전 번역 앱과 비슷합니다.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,400;0,600;1,400;1,500&family=Hahmlet:wght@300;400;600&family=Song+Myung&family=Noto+Sans+KR:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,400;0,600;1,400;1,500&family=Noto+Serif+KR:wght@200;300;400;600&family=Noto+Sans+KR:wght@400;500&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#ffffff,#141014);--ink:light-dark(#2a1722,#f1e9ec);--mute:light-dark(#8a7a82,#a8989f);--line:light-dark(#efe6ea,#2c2329);--rose:light-dark(#c4574a,#f09a8a);--tint:light-dark(#fbf1ef,#21181d);--plum:#2a1622;--sheet:light-dark(#ffffff,#1d161b);--fs:20px}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
@@ -29,35 +29,40 @@ button:focus-visible,input:focus-visible{outline:2px solid var(--rose);outline-o
 #cover .mid{display:flex;flex-direction:column;align-items:center}
 #cover .glass{width:auto;height:min(36vh,64vw,330px);margin-bottom:clamp(14px,3vh,32px);-webkit-mask-image:radial-gradient(50% 50% at 50% 50%,#000 72%,transparent 100%);mask-image:radial-gradient(50% 50% at 50% 50%,#000 72%,transparent 100%)}
 #cover .la-t{font:italic 400 clamp(19px,4.6vw,24px)/1.2 "Cormorant",serif;color:#f0b8a8;margin:0 0 14px}
-#cover h1{font:400 clamp(40px,10vw,58px)/1.15 "Song Myung","Hahmlet",serif;margin:0;letter-spacing:-.01em}
-#cover h1 b{font-weight:400;color:#f3c3b2}
-#cover .rule{width:36px;height:1px;background:#f0b8a8;opacity:.6;margin:22px auto}
+#cover h1{margin:0;font-family:"Noto Serif KR",serif;font-weight:200;color:#f6ecef}
+#cover h1 small{display:block;font-size:clamp(17px,4vw,21px);font-weight:300;letter-spacing:.42em;margin:0 0 14px .42em;color:#e7cfd6}
+#cover h1 b{display:block;font-size:clamp(46px,12vw,66px);line-height:1.05;font-weight:200;letter-spacing:.16em;margin-left:.16em;background:linear-gradient(180deg,#fbe3d8 0%,#e8a690 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+#cover .rule{width:28px;height:1px;background:#f0b8a8;opacity:.6;margin:22px auto}
 #cover .by{font-size:14px;color:#d9c6cc;margin:0 0 3px}
 #cover .tr{font-size:14px;color:#a98f9a;margin:0}
-#cover .acts{display:flex;gap:10px;flex-wrap:wrap;justify-content:center}
-#cover .acts button{padding:13px 28px;border-radius:999px;font-weight:500;font-size:15px}
-.primary{background:#f6ecef;color:var(--plum)}
-.ghost{box-shadow:inset 0 0 0 1px rgba(240,184,168,.5);color:#f6ecef}
+#cover .acts{display:flex;flex-direction:column;align-items:center;gap:6px}
+#cover .acts button{font-family:"Noto Serif KR",serif;font-weight:300;letter-spacing:.24em;color:#f3d5ca;transition:color .3s,background-color .3s,border-color .3s}
+.primary{display:inline-flex;align-items:center;gap:14px;padding:15px 34px 15px calc(34px + .24em);border:1px solid rgba(232,166,144,.45);border-radius:2px;font-size:15px;background:rgba(232,166,144,.04)}
+.primary::after{content:"";width:22px;height:1px;background:currentColor;transition:width .3s}
+.primary:hover{background:rgba(232,166,144,.12);border-color:rgba(232,166,144,.8)}
+.primary:hover::after{width:34px}
+.ghost{font-size:13px;opacity:.7;text-decoration:underline;text-underline-offset:6px;text-decoration-color:rgba(232,166,144,.5)}
+.ghost:hover{opacity:1}
 </style>
 <section id="cover" class="screen">
   <div class="top" lang="la">L. Annaeus Seneca</div>
   <div class="mid">
     <img class="glass" src="hg.webp" alt="" width="590" height="840">
     <p class="la-t" lang="la">De Brevitate Vitae</p>
-    <h1>세네카의<br><b>인생수업</b></h1>
+    <h1><small>세네카의</small><b>인생수업</b></h1>
     <div class="rule"></div>
     <p class="by">루키우스 안나이우스 세네카 지음</p>
     <p class="tr">Rio · 노바 옮김</p>
   </div>
   <div class="acts">
-    <button class="primary" id="start">처음부터 읽기</button>
-    <button class="ghost" id="resume" hidden>이어 읽기</button>
+    <button class="primary" id="start">책 펼치기</button>
+    <button class="ghost" id="resume" hidden>읽던 곳부터</button>
   </div>
 </section>
 
 <style>
 #reader header{position:relative;display:flex;align-items:center;gap:2px;padding:max(6px,env(safe-area-inset-top)) max(8px,env(safe-area-inset-right)) 6px max(8px,env(safe-area-inset-left))}
-#reader header .ttl{flex:1;text-align:center;font:400 14px/1.2 "Hahmlet",serif;color:var(--mute)}
+#reader header .ttl{flex:1;text-align:center;font:400 14px/1.2 "Noto Serif KR",serif;color:var(--mute)}
 #reader header svg{width:22px;height:22px;stroke:currentColor;fill:none;stroke-width:1.6;stroke-linecap:round}
 .bar{position:absolute;left:0;right:0;bottom:0;height:2px;background:var(--line)}
 .bar i{display:block;height:100%;background:var(--rose);transition:width .35s}
@@ -69,8 +74,8 @@ button:focus-visible,input:focus-visible{outline:2px solid var(--rose);outline-o
 .meta .num{font:400 clamp(56px,14vw,84px)/.8 "Cormorant",serif;color:var(--rose)}
 .meta .ch{text-align:right;font-size:13px;color:var(--mute);line-height:1.5}
 .meta .ch em{display:block;font:italic 400 18px/1.2 "Cormorant",serif;color:var(--ink)}
-.ko{font:400 var(--fs)/2 "Hahmlet",serif;margin:0;word-break:keep-all;letter-spacing:-.01em}
-.ko::first-letter{float:left;font:600 calc(var(--fs)*3.1)/.9 "Hahmlet",serif;color:var(--rose);margin:.12em .12em 0 0}
+.ko{font:400 var(--fs)/2.05 "Noto Serif KR",serif;margin:0;word-break:keep-all;letter-spacing:-.015em;text-align:justify}
+.ko::first-letter{float:left;font:300 calc(var(--fs)*3.2)/.92 "Noto Serif KR",serif;color:var(--rose);margin:.12em .12em 0 0}
 .la-box{background:var(--tint);border-radius:18px;padding:22px 24px}
 .la-box span{display:block;font-size:13px;color:var(--rose);margin-bottom:6px}
 .la{font:italic 400 calc(var(--fs)*.98)/1.65 "Cormorant",serif;margin:0;hyphens:auto}
@@ -79,7 +84,7 @@ button:focus-visible,input:focus-visible{outline:2px solid var(--rose);outline-o
 .no-la .la-box{display:none}
 .end{text-align:center;padding-top:10vh;align-items:center}
 .end svg{width:44px;height:72px}
-.end h2{font:400 26px/1.3 "Hahmlet",serif;margin:6px 0 0}
+.end h2{font:400 26px/1.3 "Noto Serif KR",serif;margin:6px 0 0}
 .end p{color:var(--mute);margin:0}
 .end button{box-shadow:inset 0 0 0 1px var(--line);padding:10px 24px;border-radius:999px}
 #reader nav{position:absolute;left:50%;bottom:max(16px,env(safe-area-inset-bottom));transform:translateX(-50%);display:flex;align-items:center;gap:4px;background:var(--sheet);border-radius:999px;padding:4px;box-shadow:0 6px 24px rgba(42,22,34,.14),0 0 0 1px var(--line)}
@@ -92,7 +97,7 @@ button:focus-visible,input:focus-visible{outline:2px solid var(--rose);outline-o
     <button id="home" aria-label="표지로"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
     <button id="toc-btn" aria-label="목차"><svg viewBox="0 0 24 24"><path d="M5 7h14M5 12h14M5 17h9"/></svg></button>
     <div class="ttl">세네카의 인생수업</div>
-    <button id="set-btn" aria-label="보기 설정" style="font:400 17px 'Hahmlet',serif">가</button>
+    <button id="set-btn" aria-label="보기 설정" style="font:400 17px 'Noto Serif KR',serif">가</button>
     <span style="width:44px"></span>
     <div class="bar"><i id="fill"></i></div>
   </header>
@@ -108,7 +113,7 @@ button:focus-visible,input:focus-visible{outline:2px solid var(--rose);outline-o
 .veil{position:fixed;inset:0;background:rgba(20,8,14,.42);display:flex;align-items:flex-end;justify-content:center;z-index:5}
 .sheet{background:var(--sheet);width:min(560px,100%);max-height:78%;overflow-y:auto;border-radius:24px 24px 0 0;padding:10px 24px max(24px,env(safe-area-inset-bottom))}
 .sheet .grip{width:40px;height:4px;border-radius:4px;background:var(--line);margin:0 auto 16px}
-.sheet h3{font:400 21px/1.3 "Hahmlet",serif;margin:0 0 12px}
+.sheet h3{font:400 21px/1.3 "Noto Serif KR",serif;margin:0 0 12px}
 .row{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}
 .row:last-child{border-bottom:0}
 .seg{display:flex;background:var(--tint);border-radius:14px;padding:3px}
@@ -120,7 +125,7 @@ input[type=range]{width:150px;accent-color:var(--rose);height:44px}
 .toc .ch{font:italic 400 17px "Cormorant",serif;color:var(--mute);margin:12px 0 4px}
 .toc button{display:flex;gap:14px;width:100%;text-align:left;padding:10px 8px;align-items:baseline}
 .toc button b{font:400 24px "Cormorant",serif;color:var(--rose);flex:none;width:26px}
-.toc button span{font:400 16px/1.5 "Hahmlet",serif;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.toc button span{font:400 16px/1.5 "Noto Serif KR",serif;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .toc button[aria-current=true]{background:var(--tint)}
 </style>
 <div class="veil" id="set" hidden>
