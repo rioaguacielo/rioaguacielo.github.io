@@ -897,6 +897,521 @@ window.LIBRARY = {
               ko: "그러니 바쁜 사람들에게는 지금이라는 시간밖에 없는데, 그것은 붙잡을 수도 없이 짧습니다. 게다가 이 일 저 일에 끌려다니느라 그마저 빼앗기지요."
             }
           ]
+        },
+        {
+          ch: "제11장",
+          original: "Caput XI",
+          s: [
+            {
+              id: "11.1.1",
+              la: "Denique vis scire quam non diu vivant?",
+              ko: "결국 그들이 얼마나 짧게 사는지 알고 싶으십니까?"
+            },
+            {
+              id: "11.1.2",
+              la: "Vide quam cupiant diu vivere.",
+              ko: "그들이 얼마나 오래 살고 싶어 하는지 보십시오."
+            },
+            {
+              id: "11.1.3",
+              la: "Decrepiti senes paucorum annorum accessionem votis mendicant; minores natu se ipsos esse fingunt; mendacio sibi blandiuntur et tam libenter se fallunt quam si una fata decipiant.",
+              ko: "늙어 쇠약한 노인들은 몇 년만 더 살게 해 달라고 빌며 구걸합니다. 자기가 더 젊은 척하고, 거짓말로 자신을 달래며, 운명까지 함께 속일 수 있다는 듯 기꺼이 스스로를 속이지요."
+            },
+            {
+              id: "11.1.4",
+              la: "Iam vero cum illos aliqua imbecillitas mortalitatis admonuit, quemadmodum paventes moriuntur, non tamquam exeant de vita, sed tamquam extrahantur.",
+              ko: "그러다 몸이 약해져 죽을 운명임을 깨닫게 되면, 얼마나 겁에 질려 죽는지 모릅니다. 인생에서 걸어 나가는 게 아니라 끌려 나가는 것처럼요."
+            },
+            {
+              id: "11.1.5",
+              la: "Stultos se fuisse, qui non vixerint, clamitant et, si modo evaserint ex illa valitudine, in otio victuros; tunc quam frustra paraverint, quibus non fruerentur, quam in cassum omnis ceciderit labor, cogitant.",
+              ko: "제대로 살지 못한 자신이 어리석었다고 외치고, 이 병에서 벗어나기만 하면 한가롭게 살겠다고 다짐합니다. 그제야 누리지도 못할 것을 헛되이 마련했구나, 모든 수고가 물거품이었구나 하고 생각하지요."
+            },
+            {
+              id: "11.1.6",
+              la: "At quibus vita procul ab omni negotio agitur, quidni spatiosa sit?",
+              ko: "하지만 모든 바쁜 일에서 멀리 떨어져 사는 사람의 인생이 어찌 길지 않겠습니까?"
+            },
+            {
+              id: "11.1.7",
+              la: "Nihil ex illa delegatur, nihil alio atque alio spargitur, nihil inde fortunae traditur, nihil neglegentia interit, nihil largitione detrahitur, nihil supervacuum est; tota, ut ita dicam, in reditu est.",
+              ko: "그 무엇도 남에게 맡겨지지 않고, 여기저기 흩어지지 않고, 운명에 넘겨지지 않고, 소홀함으로 사라지지 않고, 선심 쓰다 줄어들지 않고, 쓸데없이 남는 것도 없습니다. 말하자면 인생 전체가 고스란히 제 수입이 되는 셈이지요."
+            },
+            {
+              id: "11.1.8",
+              la: "Quantulacumque itaque abunde sufficit, et ideo, quandoque ultimus dies venerit, non cunctabitur sapiens ire ad mortem certo gradu.",
+              ko: "그러니 아무리 짧아도 넉넉하고도 남습니다. 그래서 마지막 날이 언제 오든, 지혜로운 사람은 머뭇거리지 않고 흔들림 없는 걸음으로 죽음을 향해 갈 겁니다."
+            }
+          ]
+        },
+        {
+          ch: "제12장",
+          original: "Caput XII",
+          s: [
+            {
+              id: "12.1.1",
+              la: "Quaeris fortasse, quos occupatos vocem?",
+              ko: "제가 누구를 바쁜 사람들이라고 부르는지 물으실지도 모르겠습니다."
+            },
+            {
+              id: "12.1.2",
+              la: "Non est quod me solos putes dicere, quos a basilica immissi demum canes eiciunt, quos aut in sua vides turba speciosius elidi aut in aliena contemptius, quos officia domibus suis evocant, ut alienis foribus inlidant, aut hasta praetoris infami lucro et quandoque suppuraturo exercet.",
+              ko: "법정 건물에서 마지막에 풀어 놓은 개들이 쫓아내야 나가는 사람들, 자기 무리 속에서는 그럴듯하게, 남의 무리 속에서는 초라하게 짓눌리는 사람들, 인사치레 때문에 제집을 나와 남의 집 문간에 부딪히는 사람들, 언젠가 곪아 터질 부정한 이득을 노려 법무관의 경매에 매달리는 사람들만 말하는 건 아닙니다."
+            },
+            {
+              id: "12.1.3",
+              la: "Quorundam otium occupatum est;",
+              ko: "어떤 사람들은 한가로움마저 바쁩니다."
+            },
+            {
+              id: "12.2.1",
+              la: "in villa aut in lecto suo, in media solitudine, quamvis ab omnibus recesserint, sibi ipsi molesti sunt; quorum non otiosa vita dicenda est, sed desidiosa occupatio.",
+              ko: "별장에서든 침대에서든, 모든 사람에게서 물러나 홀로 있으면서도 자기 자신을 성가시게 하지요. 이런 사람들의 삶은 한가로운 삶이 아니라 게으른 바쁨이라고 불러야 합니다."
+            },
+            {
+              id: "12.2.2",
+              la: "Illum tu otiosum vocas qui Corinthia, paucorum furore pretiosa, anxia suptilitate concinnat et maiorem dierum partem in aeruginosis lamellis consumit?",
+              ko: "몇몇 사람이 미친 듯 좋아해서 값이 오른 코린토스 청동 그릇을 조바심 내며 꼼꼼하게 정리하고, 하루의 대부분을 녹슨 금속 조각에 쏟는 사람을 한가하다고 하겠습니까?"
+            },
+            {
+              id: "12.2.3",
+              la: "Qui in ceromate (nam, pro facinus! ne Romanis quidem vitiis laboramus) spectator puerorum rixantium sedet?",
+              ko: "씨름장에 앉아 소년들이 맞붙는 걸 구경하는 사람은요? 아, 수치스럽게도 우리는 이제 로마의 것도 아닌 악덕에 시달리고 있습니다."
+            },
+            {
+              id: "12.2.4",
+              la: "Qui iumentorum suorum greges in aetatium et colorum paria diducit?",
+              ko: "제 짐승 떼를 나이와 털빛에 맞춰 짝지어 나누는 사람은요?"
+            },
+            {
+              id: "12.2.5",
+              la: "Qui athletas novissimos pascit?",
+              ko: "새로 나온 운동선수들을 먹여 키우는 사람은요?"
+            },
+            {
+              id: "12.3.1",
+              la: "Quid? illos otiosos vocas, quibus apud tonsorem multae horae transmittuntur, dum decerpitur, si quid proxima nocte subcrevit, dum de singulis capillis in consilium itur, dum aut disiecta coma restituitur aut deficiens hinc atque illinc in frontem compellitur?",
+              ko: "이발사 앞에서 몇 시간씩 보내는 사람들은 어떻습니까? 간밤에 조금 자란 털을 뽑아내고, 머리카락 한 올 한 올을 두고 상의하고, 흐트러진 머리를 다시 매만지거나, 숱이 모자라면 이쪽저쪽에서 이마 쪽으로 끌어모으는 동안 말이지요. 그런 사람들을 한가하다고 하겠습니까?"
+            },
+            {
+              id: "12.3.2",
+              la: "Quomodo irascuntur, si tonsor paulo neglegentior fuit, tamquam virum tonderet!",
+              ko: "이발사가 조금만 소홀해도, 마치 진짜 사내의 머리라도 깎은 듯 얼마나 화를 냅니까!"
+            },
+            {
+              id: "12.3.3",
+              la: "Quomodo excandescunt, si quid ex iuba sua decisum est, si quid extra ordinem iacuit, nisi omnia in anulos suos reciderunt!",
+              ko: "갈기 같은 머리에서 조금이라도 잘려 나가거나, 한 올이라도 제자리를 벗어나거나, 모든 머리가 제 곱슬에 딱 맞게 떨어지지 않으면 얼마나 불같이 화를 냅니까!"
+            },
+            {
+              id: "12.3.4",
+              la: "Quis est istorum qui non malit rem publicam turbari quam comam suam?",
+              ko: "이런 사람들 가운데 자기 머리보다 차라리 나라가 어지러운 편을 바라지 않을 사람이 누가 있겠습니까?"
+            },
+            {
+              id: "12.3.5",
+              la: "Qui non sollicitior sit de capitis sui decore quam de salute?",
+              ko: "제 안전보다 머리 모양을 더 걱정하지 않을 사람이 누가 있겠습니까?"
+            },
+            {
+              id: "12.3.6",
+              la: "Qui non comptior esse malit quam honestior?",
+              ko: "훌륭해지기보다 단정해 보이기를 바라지 않을 사람이 누가 있겠습니까?"
+            },
+            {
+              id: "12.3.7",
+              la: "Hos tu otiosos vocas inter pectinem speculumque occupatos?",
+              ko: "빗과 거울 사이에서 바쁜 이 사람들을 한가하다고 하겠습니까?"
+            },
+            {
+              id: "12.4.1",
+              la: "Quid illi, qui in componendis, audiendis, discendis canticis operati sunt, dum vocem, cuius rectum cursum natura et optimum et simplicissimum fecit, in flexus modulationis inertissimae torquent, quorum digiti aliquod intra se carmen metientes semper sonant, quorum, cum ad res serias, etiam saepe tristes adhibiti sunt, exauditur tacita modulatio?",
+              ko: "노래를 짓고 듣고 익히는 데 매달린 사람들은 어떻습니까? 자연이 가장 좋고 가장 단순하게 곧게 흐르도록 만든 목소리를 하릴없는 가락의 굴곡으로 비틀고, 손가락은 늘 속으로 박자를 세며 두드리고, 진지한 일, 심지어 슬픈 자리에 불려 가서도 소리 없는 흥얼거림이 새어 나오는 사람들 말입니다."
+            },
+            {
+              id: "12.4.2",
+              la: "Non habent isti otium, sed iners negotium.",
+              ko: "이들에게 있는 건 한가로움이 아니라 게으른 분주함입니다."
+            },
+            {
+              id: "12.5.1",
+              la: "Convivia me hercules horum non posuerim inter vacantia tempora, cum videam, quam solliciti argentum ordinent, quam diligenter exoletorum suorum tunicas succingant, quam suspensi sint, quomodo aper a coco exeat, qua celeritate signo dato glabri ad ministeria discurrant, quanta arte scindantur aves in frusta non enormia, quam curiose infelices pueruli ebriorum sputa detergeant.",
+              ko: "맹세컨대, 이런 사람들의 잔치를 저는 한가한 시간으로 치지 않겠습니다. 그들이 은그릇을 얼마나 조바심 내며 늘어놓는지, 시중드는 미소년들의 옷자락을 얼마나 꼼꼼히 걷어 올리는지, 멧돼지 요리가 요리사 손에서 어떻게 나올지 얼마나 마음 졸이는지, 신호가 떨어지면 털을 민 노예들이 얼마나 빨리 흩어져 시중을 드는지, 새를 알맞은 크기로 얼마나 솜씨 좋게 자르는지, 불쌍한 어린 종들이 취한 사람들의 침을 얼마나 정성스레 닦아 내는지를 보면 말이지요."
+            },
+            {
+              id: "12.5.2",
+              la: "Ex his elegantiae lautitiaeque fama captatur et usque eo in omnes vitae secessus mala sua illos secuntur, ut nec bibant sine ambitione nec edant.",
+              ko: "이런 것으로 세련되고 호화롭다는 평판을 얻으려 합니다. 그들의 악덕은 인생의 어느 구석까지나 따라다녀서, 마시는 것도 먹는 것도 과시 없이는 하지 못합니다."
+            },
+            {
+              id: "12.6.1",
+              la: "Ne illos quidem inter otiosos numeraverim, qui sella se et lectica huc et illuc ferunt et ad gestationum suarum, quasi deserere illas non liceat, horas occurrunt, quos quando lavari debeant, quando natare, quando cenare, alius admonet;",
+              ko: "의자와 가마를 타고 이리저리 다니며, 안 타면 큰일이라도 나는 듯 가마 탈 시간을 꼬박꼬박 지키고, 언제 씻을지, 언제 헤엄칠지, 언제 저녁을 먹을지 남이 일러 줘야 하는 사람들도 저는 한가한 사람으로 치지 않겠습니다."
+            },
+            {
+              id: "12.6.2",
+              la: "usque eo nimio delicati animi languore solvuntur, ut per se scire non possint, an esuriant!",
+              ko: "그들은 지나치게 나약해진 마음 때문에 맥이 풀려, 자기가 배고픈지조차 스스로 알지 못합니다!"
+            },
+            {
+              id: "12.7.1",
+              la: "Audio quendam ex delicatis—si modo deliciae vocandae sunt vitam et consuetudinem humanam dediscere—, cum ex balneo inter manus elatus et in sella positus esset, dixisse interrogando: \"Iam sedeo?\"",
+              ko: "이런 호사가 가운데 한 사람 이야기를 들었습니다. 사람의 삶과 습관을 잊어버리는 것을 호사라고 부를 수 있다면 말이지요. 그는 목욕탕에서 사람들 손에 들려 나와 의자에 앉혀지자 이렇게 물었다고 합니다. \"나 지금 앉아 있나?\""
+            },
+            {
+              id: "12.7.2",
+              la: "Hunc tu ignorantem, an sedeat, putas scire an vivat, an videat, an otiosus sit?",
+              ko: "자기가 앉아 있는지도 모르는 사람이, 자기가 살아 있는지, 보고 있는지, 한가한지는 안다고 생각하십니까?"
+            },
+            {
+              id: "12.7.3",
+              la: "Non facile dixerim, utrum magis miserear, si hoc ignoravit, an si ignorare se finxit.",
+              ko: "그가 정말 몰랐다면 더 딱한지, 모르는 척했다면 더 딱한지 쉽게 말하기 어렵습니다."
+            },
+            {
+              id: "12.8.1",
+              la: "Multarum quidem rerum oblivionem sentiunt, sed multarum et imitantur.",
+              ko: "그들은 많은 것을 정말 잊어버리지만, 잊은 척하는 것도 많습니다."
+            },
+            {
+              id: "12.8.2",
+              la: "Quaedam vitia illos quasi felicitatis argumenta delectant; nimis humilis et contempti hominis videtur scire quid facias.",
+              ko: "어떤 악덕은 행복의 증거라도 되는 양 그들을 즐겁게 합니다. 자기가 뭘 하는지 아는 건 너무 천하고 하찮은 사람이나 하는 일로 보이는 거지요."
+            },
+            {
+              id: "12.8.3",
+              la: "I nunc et mimos multa mentiri ad exprobrandam luxuriam puta.",
+              ko: "그러니 이제 희극 배우들이 사치를 꼬집으려고 거짓말을 잔뜩 지어낸다고 생각해 보십시오."
+            },
+            {
+              id: "12.8.4",
+              la: "Plura me hercules praetereunt quam fingunt et tanta incredibilium vitiorum copia ingenioso in hoc unum saeculo processit, ut iam mimorum arguere possimus neglegentiam.",
+              ko: "맹세컨대, 그들이 지어내는 것보다 놓치는 게 더 많습니다. 이 한 가지에만 재주 좋은 우리 시대에 믿기 힘든 악덕이 하도 많이 쏟아져 나와서, 이제는 오히려 희극 배우들이 게으르다고 나무랄 판입니다."
+            },
+            {
+              id: "12.8.5",
+              la: "Esse aliquem, qui usque eo deliciis interierit ut an sedeat alteri credat!",
+              ko: "호사에 빠져 망가진 나머지, 자기가 앉아 있는지를 남의 말을 듣고서야 믿는 사람이 있다니요!"
+            },
+            {
+              id: "12.9.1",
+              la: "Non est ergo hic otiosus, aliud illi nomen imponas; aeger est, immo mortuus est; ille otiosus est, cui otii sui et sensus est.",
+              ko: "그러니 이 사람은 한가한 사람이 아닙니다. 다른 이름을 붙이십시오. 그는 병든 사람, 아니 죽은 사람입니다. 한가한 사람이란 자기가 한가하다는 걸 느끼는 사람입니다."
+            },
+            {
+              id: "12.9.2",
+              la: "Hic vero semivivus, cui ad intellegendos corporis sui habitus indice opus est, quomodo potest hic ullius temporis dominus esse?",
+              ko: "자기 몸이 어떤 자세인지 알려 줄 사람이 필요한 이 반쯤 산 사람이, 어떻게 단 한순간이라도 시간의 주인이 될 수 있겠습니까?"
+            }
+          ]
+        },
+        {
+          ch: "제13장",
+          original: "Caput XIII",
+          s: [
+            {
+              id: "13.1.1",
+              la: "Persequi singulos longum est, quorum aut latrunculi aut pila aut excoquendi in sole corporis cura consumpsere vitam.",
+              ko: "장기놀이나 공놀이, 햇볕에 몸 굽는 일로 인생을 다 써 버린 사람들을 하나하나 늘어놓자면 끝이 없습니다."
+            },
+            {
+              id: "13.1.2",
+              la: "Non sunt otiosi, quorum voluptates multum negotii habent.",
+              ko: "즐기는 일에 할 일이 그리 많은 사람들은 한가한 게 아닙니다."
+            },
+            {
+              id: "13.1.3",
+              la: "Nam de illis nemo dubitabit, quin operose nihil agant, qui litterarum inutilium studiis detinentur, quae iam apud Romanos quoque magna manus est.",
+              ko: "쓸모없는 학문 공부에 붙들린 사람들이 애써 아무것도 하지 않는다는 것도 누구나 인정할 겁니다. 이제는 로마에도 그런 사람이 많지요."
+            },
+            {
+              id: "13.2.1",
+              la: "Graecorum iste morbus fuit quaerere, quem numerum Ulixes remigum habuisset, prior scripta esset Ilias an Odyssia, praeterea an eiusdem essent auctoris, alia deinceps huius notae, quae sive contineas, nihil tacitam conscientiam iuvant sive proferas, non doctior videaris sed molestior.",
+              ko: "오디세우스의 노 젓는 사람이 몇 명이었는지, 『일리아스』와 『오디세이아』 중 무엇이 먼저 쓰였는지, 둘이 같은 작가의 작품인지 따위를 캐묻는 건 그리스 사람들의 병이었습니다. 이런 것은 혼자 알고 있으면 마음에 아무 도움이 안 되고, 떠벌리면 박식해 보이기는커녕 성가셔 보일 뿐이지요."
+            },
+            {
+              id: "13.3.1",
+              la: "Ecce Romanos quoque invasit inane studium supervacua discendi.",
+              ko: "보십시오, 쓸데없는 것을 배우려는 헛된 열정이 이제 로마 사람들에게까지 번졌습니다."
+            },
+            {
+              id: "13.3.2",
+              la: "His diebus audii quendam referentem, quae primus quisque ex Romanis ducibus fecisset; primus navali proelio Duilius vicit, primus Curius Dentatus in triumpho duxit elephantos.",
+              ko: "요즘 어떤 사람이 로마 장군들이 저마다 처음으로 한 일을 늘어놓는 걸 들었습니다. 해전에서 처음 이긴 사람은 두일리우스이고, 개선 행진에 처음 코끼리를 끌고 온 사람은 쿠리우스 덴타투스라는 식이었지요."
+            },
+            {
+              id: "13.3.3",
+              la: "Etiamnunc ista, etsi ad veram gloriam non tendunt, circa civilium tamen operum exempla versantur; non est profutura talis scientia, est tamen quae nos speciosa rerum vanitate detineat.",
+              ko: "그래도 이런 것은 참된 영광과는 멀어도 나라를 위한 공적의 본보기와는 관련이 있습니다. 이런 지식이 도움이 되지는 않겠지만, 그럴듯한 헛것으로 우리를 붙잡아 둘 만은 하지요."
+            },
+            {
+              id: "13.4.1",
+              la: "Hoc quoque quaerentibus remittamus, quis Romanis primus persuaserit navem conscendere.",
+              ko: "누가 처음으로 로마 사람들을 배에 오르게 설득했는지 캐묻는 것도 너그럽게 봐 줍시다."
+            },
+            {
+              id: "13.4.2",
+              la: "Claudius is fuit, Caudex ob hoc ipsum appellatus, quia plurium tabularum contextus caudex apud antiquos vocatur, unde publicae tabulae codices dicuntur et naves nunc quoque ex antiqua consuetudine, quae commeatus per Tiberim subvehunt, codicariae vocantur.",
+              ko: "그 사람은 클라우디우스였는데, 바로 그 일 때문에 '카우덱스'라고 불렸습니다. 옛사람들은 여러 판자를 엮은 것을 카우덱스라 했기 때문이지요. 그래서 공문서를 '코덱스'라 하고, 지금도 옛 관습대로 티베리스강으로 식량을 실어 나르는 배를 '코디카리아'라고 부릅니다."
+            },
+            {
+              id: "13.5.1",
+              la: "Sane et hoc ad rem pertineat, quod Valerius Corvinus primus Messanam vicit et primus ex familia Valeriorum urbis captae in se translato nomine Messana appellatus est paulatimque vulgo permutante litteras Messala dictus.",
+              ko: "발레리우스 코르비누스가 처음으로 메사나를 정복했고, 발레리우스 집안에서 처음으로 정복한 도시의 이름을 따 '메사나'라 불렸으며, 사람들이 차츰 글자를 바꿔 '메살라'가 되었다는 것도 그래, 쓸모가 있다고 쳐 둡시다."
+            },
+            {
+              id: "13.6.1",
+              la: "Num et hoc cuiquam curare permittes, quod primus L. Sulla in circo leones solutos dedit, cum alioquin alligati darentur, ad conficiendos eos missis a rege Boccho iaculatoribus?",
+              ko: "하지만 루키우스 술라가 처음으로 원형 경기장에 사자를 풀어 놓고 내보냈다는 것까지 누가 신경 쓰게 두겠습니까? 그전에는 묶어서 내보냈는데, 이때는 보쿠스 왕이 사자를 죽일 창잡이들을 보내왔다지요."
+            },
+            {
+              id: "13.6.2",
+              la: "Et hoc sane remittatur: num et Pompeium primum in circo elephantorum duodeviginti pugnam edidisse commissis more proeli noxiis hominibus ad ullam rem bonam pertinet?",
+              ko: "이것도 넘어가 준다 칩시다. 폼페이우스가 처음으로 원형 경기장에서 코끼리 열여덟 마리의 싸움을 보여 주며 죄인들을 전투하듯 맞붙였다는 것이 무슨 좋은 일에 쓸모가 있습니까?"
+            },
+            {
+              id: "13.6.3",
+              la: "Princeps civitatis et inter antiquos principes, ut fama tradidit, bonitatis eximiae memorabile putavit spectaculi genus novo more perdere homines.",
+              ko: "나라의 으뜸가는 시민이자, 전해지는 말로는 옛 지도자들 가운데서도 뛰어나게 선량했다는 그가, 새로운 방식으로 사람을 죽이는 구경거리를 기억할 만한 일로 여겼습니다."
+            },
+            {
+              id: "13.6.4",
+              la: "Depugnant?",
+              ko: "서로 싸워 죽는다고요?"
+            },
+            {
+              id: "13.6.5",
+              la: "Parum est.",
+              ko: "그것으로는 모자랍니다."
+            },
+            {
+              id: "13.6.6",
+              la: "Lancinantur?",
+              ko: "갈가리 찢긴다고요?"
+            },
+            {
+              id: "13.6.7",
+              la: "Parum est: ingenti mole animalium exterantur!",
+              ko: "그것으로도 모자랍니다. 거대한 짐승들에게 짓밟혀 뭉개져야 하지요!"
+            },
+            {
+              id: "13.7.1",
+              la: "Satius erat ista in oblivionem ire, ne quis postea potens disceret invideretque rei minime humanae.",
+              ko: "차라리 이런 일은 잊혔어야 했습니다. 훗날 어떤 권력자가 그걸 배워 이토록 비인간적인 일을 시샘하지 않도록 말이지요."
+            },
+            {
+              id: "13.7.2",
+              la: "O quantum caliginis mentibus nostris obicit magna felicitas!",
+              ko: "아, 큰 행운은 우리 마음에 얼마나 짙은 어둠을 드리우는지요!"
+            },
+            {
+              id: "13.7.3",
+              la: "Ille se supra rerum naturam esse tunc credidit, cum tot miserorum hominum catervas sub alio caelo natis beluis obiceret, cum bellum inter tam disparia animalia committeret, cum in conspectum populi Romani multum sanguinis funderet mox plus ipsum fundere coacturus.",
+              ko: "그는 다른 하늘 아래 태어난 짐승들에게 불쌍한 사람들을 떼로 던져 주고, 그토록 어울리지 않는 생명들끼리 싸움을 붙이고, 로마 시민들 눈앞에 피를 잔뜩 흘리게 할 때, 자신이 자연 위에 있다고 믿었습니다. 머지않아 자신이 더 많은 피를 흘리게 될 처지였는데도요."
+            },
+            {
+              id: "13.7.4",
+              la: "At idem postea Alexandrina perfidia deceptus ultimo mancipio transfodiendum se praebuit, tum demum intellecta inani iactatione cognominis sui.",
+              ko: "그런 그도 훗날 알렉산드리아의 배신에 속아, 가장 비천한 노예의 칼에 찔리고 말았습니다. 그제야 '위대한 자'라는 자기 별명이 얼마나 허풍이었는지 깨달았지요."
+            },
+            {
+              id: "13.8.1",
+              la: "Sed ut illo revertar, unde decessi, et in eadem materia ostendam supervacuam quorumdam diligentiam: idem narrabat Metellum victis in Sicilia Poenis triumphantem unum omnium Romanorum ante currum centum et viginti captivos elephantos duxisse;",
+              ko: "하지만 제가 벗어났던 이야기로 돌아가, 같은 주제에서 어떤 사람들의 쓸데없는 정성을 보여 드리지요. 그 사람은 이런 이야기도 했습니다. 메텔루스가 시칠리아에서 카르타고인들을 이기고 개선할 때, 로마 사람 가운데 유일하게 사로잡은 코끼리 백이십 마리를 전차 앞에 끌고 갔다고요."
+            },
+            {
+              id: "13.8.2",
+              la: "Sullam ultimum Romanorum protulisse pomerium, quod numquam provinciali, sed Italico agro adquisito proferre moris apud antiquos fuit.",
+              ko: "그리고 술라가 로마 사람으로서 마지막으로 도시의 신성한 경계를 넓혔다고 했습니다. 옛날에는 속주의 땅이 아니라 이탈리아 땅을 얻었을 때만 경계를 넓히는 관습이 있었다지요."
+            },
+            {
+              id: "13.8.3",
+              la: "Hoc scire magis prodest, quam Aventinum montem extra pomerium esse, ut ille adfirmabat, propter alteram ex duabus causis, aut quod plebs eo secessisset, aut quod Remo auspicante illo loco aves non addixissent, alia deinceps innumerabilia, quae aut farta sunt mendaciis aut similia?",
+              ko: "이걸 아는 게 아벤티누스 언덕이 경계 밖에 있는 까닭을 아는 것보다야 낫지 않겠습니까? 그 사람 말로는 평민들이 그곳으로 물러났기 때문이거나, 레무스가 그곳에서 새점을 쳤을 때 새들이 좋은 징조를 보이지 않았기 때문이라는데, 그 밖에도 거짓으로 가득하거나 그와 비슷한 이야기가 끝없이 이어집니다."
+            },
+            {
+              id: "13.9.1",
+              la: "Nam ut concedas omnia eos fide bona dicere, ut ad praestationem scribant, tamen cuius ista errores minuent?",
+              ko: "그들이 모두 진심으로 말하고, 자기 말에 책임을 지겠다며 쓴다고 쳐도, 그것이 누구의 잘못을 줄여 주겠습니까?"
+            },
+            {
+              id: "13.9.2",
+              la: "Cuius cupiditates prement?",
+              ko: "누구의 욕망을 눌러 주겠습니까?"
+            },
+            {
+              id: "13.9.3",
+              la: "Quem fortiorem, quem iustiorem, quem liberaliorem facient?",
+              ko: "누구를 더 용감하게, 더 정의롭게, 더 너그럽게 만들어 주겠습니까?"
+            },
+            {
+              id: "13.9.4",
+              la: "Dubitare se interim Fabianus noster aiebat, an satius esset nullis studiis admoveri quam his implicari.",
+              ko: "우리 파비아누스는, 이런 공부에 얽매이느니 차라리 아무 공부도 하지 않는 편이 낫지 않을까 망설여진다고 말하곤 했습니다."
+            }
+          ]
+        },
+        {
+          ch: "제14장",
+          original: "Caput XIV",
+          s: [
+            {
+              id: "14.1.1",
+              la: "Soli omnium otiosi sunt qui sapientiae vacant, soli vivunt; nec enim suam tantum aetatem bene tuentur.",
+              ko: "모든 사람 가운데 지혜에 시간을 쓰는 사람들만이 한가하고, 그들만이 진짜로 삽니다. 그들은 자기 생애만 잘 지키는 게 아니기 때문이지요."
+            },
+            {
+              id: "14.1.2",
+              la: "Omne aevum suo adiciunt; quidquid annorum ante illos actum est, illis adquisitum est.",
+              ko: "그들은 모든 시대를 제 생에 보탭니다. 그들보다 앞서 흘러간 세월이 모두 그들 것이 됩니다."
+            },
+            {
+              id: "14.1.3",
+              la: "Nisi ingratissimi sumus, illi clarissimi sacrarum opinionum conditores nobis nati sunt, nobis vitam praeparaverunt.",
+              ko: "우리가 배은망덕하지 않다면, 거룩한 사상을 세운 저 빛나는 사람들은 우리를 위해 태어났고 우리를 위해 삶을 마련해 둔 셈입니다."
+            },
+            {
+              id: "14.1.4",
+              la: "Ad res pulcherrimas ex tenebris ad lucem erutas alieno labore deducimur; nullo nobis saeculo interdictum est, in omnia admittimur et, si magnitudine animi egredi humanae imbecillitatis angustias libet, multum, per quod spatiemur, temporis est.",
+              ko: "남이 애써 어둠에서 빛으로 끌어낸 더없이 아름다운 것들로 우리는 이끌려 갑니다. 어느 시대도 우리에게 닫혀 있지 않고, 모든 시대가 우리를 받아들입니다. 마음을 크게 먹고 사람의 나약함이라는 좁은 틀을 벗어나고 싶다면, 거닐 시간은 얼마든지 있지요."
+            },
+            {
+              id: "14.2.1",
+              la: "Disputare cum Socrate licet, dubitare cum Carneade, cum Epicuro quiescere, hominis naturam cum Stoicis vincere, cum Cynicis excedere.",
+              ko: "소크라테스와 토론할 수도, 카르네아데스와 함께 의심할 수도, 에피쿠로스와 함께 쉴 수도, 스토아학파와 함께 사람의 본성을 이겨 낼 수도, 견유학파와 함께 그것을 넘어설 수도 있습니다."
+            },
+            {
+              id: "14.2.2",
+              la: "Cum rerum natura in consortium omnis aevi patiatur incedere, quidni ab hoc exiguo et caduco temporis transitu in illa toto nos demus animo, quae immensa, quae aeterna sunt, quae cum melioribus communia?",
+              ko: "자연이 모든 시대와 어울리도록 허락해 주는데, 이 짧고 덧없이 지나가는 시간에서 벗어나 끝없고 영원하며 더 나은 이들과 함께 나누는 것에 마음을 다 바치지 않을 까닭이 무엇이겠습니까?"
+            },
+            {
+              id: "14.3.1",
+              la: "Isti, qui per officia discursant, qui se aliosque inquietant, cum bene insanierint, cum omnium limina cotidie perambulaverint nec ullas apertas fores praeterierint, cum per diversissimas domos meritoriam salutationem circumtulerint, quotum quemque ex tam immensa et variis cupiditatibus districta urbe poterunt videre?",
+              ko: "인사치레로 바삐 뛰어다니며 자기와 남을 들볶는 사람들을 보십시오. 실컷 미쳐 날뛰고, 날마다 모든 집 문지방을 넘나들고, 열린 문은 하나도 그냥 지나치지 않으며, 온갖 집을 돌며 품삯 같은 문안 인사를 올린다 해도, 이토록 거대하고 온갖 욕망으로 갈라진 도시에서 과연 몇 사람이나 만날 수 있겠습니까?"
+            },
+            {
+              id: "14.4.1",
+              la: "Quam multi erunt, quorum illos aut somnus aut luxuria aut inhumanitas summoveat!",
+              ko: "잠이나 사치나 무례함 때문에 그들을 문밖으로 내칠 사람이 얼마나 많겠습니까!"
+            },
+            {
+              id: "14.4.2",
+              la: "Quam multi qui illos, cum diu torserint, simulata festinatione transcurrant!",
+              ko: "한참 애태우게 해 놓고 바쁜 척 그냥 지나쳐 버릴 사람은 또 얼마나 많겠습니까!"
+            },
+            {
+              id: "14.4.3",
+              la: "Quam multi per refertum clientibus atrium prodire vitabunt et per obscuros aedium aditus profugient, quasi non inhumanius sit decipere quam excludere!",
+              ko: "추종자로 가득한 현관으로 나오기 싫어 집 안의 어두운 통로로 빠져나갈 사람은 얼마나 많겠습니까! 내치는 것보다 속이는 게 더 무례하지 않다는 듯이 말이지요."
+            },
+            {
+              id: "14.4.4",
+              la: "Quam multi hesterna crapula semisomnes et graves illis miseris suum somnum rumpentibus ut alienum expectent, vix adlevatis labris insusurratum miliens nomen oscitatione superbissima reddent!",
+              ko: "간밤의 숙취로 반쯤 잠든 채 무거운 몸으로, 남의 잠을 기다리느라 제 잠을 깨운 불쌍한 사람들에게, 천 번은 귀띔받은 그 이름을 입술도 겨우 떼며 더없이 거만한 하품과 함께 내뱉을 사람은 얼마나 많겠습니까!"
+            },
+            {
+              id: "14.5.1",
+              la: "Hos in veris officiis morari licet dicamus, qui Zenonem, qui Pythagoran cotidie et Democritum ceterosque antistites bonarum artium, qui Aristotelen et Theophrastum volent habere quam familiarissimos.",
+              ko: "제논과 피타고라스, 데모크리토스와 그 밖의 훌륭한 학문의 스승들, 아리스토텔레스와 테오프라스토스를 날마다 더없이 가까운 벗으로 삼으려는 사람들이야말로 참된 의무를 다하며 지낸다고 할 수 있습니다."
+            },
+            {
+              id: "14.5.2",
+              la: "Nemo horum non vacabit, nemo non venientem ad se beatiorem, amantiorem sui dimittet, nemo quemquam vacuis a se manibus abire patietur; nocte conveniri, interdiu ab omnibus mortalibus possunt.",
+              ko: "이들 가운데 시간이 없다는 사람은 아무도 없고, 찾아온 사람을 더 행복하고 자기 자신을 더 사랑하게 해서 돌려보내지 않는 사람도 없습니다. 누구도 빈손으로 떠나게 두지 않지요. 밤이든 낮이든 모든 사람이 그들을 만날 수 있습니다."
+            }
+          ]
+        },
+        {
+          ch: "제15장",
+          original: "Caput XV",
+          s: [
+            {
+              id: "15.1.1",
+              la: "Horum te mori nemo coget, omnes docebunt; horum nemo annos tuos conteret, suos tibi contribuet; nullius ex his sermo periculosus erit, nullius amicitia capitalis, nullius sumptuosa observatio.",
+              ko: "이들 가운데 누구도 당신에게 죽으라고 강요하지 않고, 모두가 죽는 법을 가르쳐 줄 겁니다. 아무도 당신의 세월을 갉아먹지 않고, 오히려 자기 세월을 보태 줍니다. 이들과 나누는 이야기는 위험하지 않고, 이들과의 우정은 목숨을 걸 일이 아니며, 이들을 섬기는 데 돈이 들지도 않지요."
+            },
+            {
+              id: "15.1.2",
+              la: "Feres ex illis, quidquid voles; per illos non stabit, quominus quantum plurimum cupiens haurias.",
+              ko: "원하는 건 무엇이든 그들에게서 얻을 수 있습니다. 당신이 원하는 만큼 마음껏 길어 가는 걸 그들은 막지 않을 겁니다."
+            },
+            {
+              id: "15.2.1",
+              la: "Quae illum felicitas, quam pulchra senectus manet, qui se in horum clientelam contulit!",
+              ko: "이들의 문하에 들어간 사람에게는 얼마나 큰 행복과 아름다운 노년이 기다리고 있겠습니까!"
+            },
+            {
+              id: "15.2.2",
+              la: "Habebit, cum quibus de minimis maximisque rebus deliberet, quos de se cotidie consulat, a quibus audiat verum sine contumelia, laudetur sine adulatione, ad quorum se similitudinem effingat.",
+              ko: "그는 크고 작은 일을 의논할 사람들, 날마다 자신에 대해 물을 수 있는 사람들을 갖게 됩니다. 모욕 없이 진실을 듣고, 아첨 없이 칭찬받으며, 닮고 싶은 본보기를 얻게 되지요."
+            },
+            {
+              id: "15.3.1",
+              la: "Solemus dicere non fuisse in nostra potestate, quos sortiremur parentes, forte hominibus datos; nobis vero ad nostrum arbitrium nasci licet.",
+              ko: "우리는 흔히 부모는 우연히 주어지는 것이라 고를 수 없었다고 말합니다. 하지만 우리는 원하는 대로 다시 태어날 수 있습니다."
+            },
+            {
+              id: "15.3.2",
+              la: "Nobilissimorum ingeniorum familiae sunt; elige in quam adscisci velis; non in nomen tantum adoptaberis, sed in ipsa bona, quae non erunt sordide nec maligne custodienda; maiora fient, quo illa pluribus diviseris.",
+              ko: "더없이 고귀한 정신들의 가문이 있으니, 어느 집안에 들어가고 싶은지 고르십시오. 이름만 물려받는 게 아니라 그 재산까지 물려받게 될 겁니다. 그 재산은 인색하게 움켜쥘 필요도 없습니다. 여러 사람과 나눌수록 더 커지니까요."
+            },
+            {
+              id: "15.4.1",
+              la: "Hi tibi dabunt ad aeternitatem iter et te in illum locum, ex quo nemo deicitur, sublevabunt.",
+              ko: "이들은 당신에게 영원으로 가는 길을 열어 주고, 아무도 끌어내려지지 않는 자리로 당신을 들어 올려 줄 겁니다."
+            },
+            {
+              id: "15.4.2",
+              la: "Haec una ratio est extendendae mortalitatis, immo in immortalitatem vertendae.",
+              ko: "죽을 운명을 늘리는, 아니 죽지 않는 것으로 바꾸는 길은 이것 하나뿐입니다."
+            },
+            {
+              id: "15.4.3",
+              la: "Honores, monimenta, quidquid aut decretis ambitio iussit aut operibus extruxit, cito subruitur; nihil non longa demolitur vetustas et movet.",
+              ko: "명예, 기념비, 야심이 법령으로 명하거나 건물로 쌓아 올린 것은 모두 금세 무너집니다. 오랜 세월은 무엇이든 허물고 옮겨 놓지요."
+            },
+            {
+              id: "15.4.4",
+              la: "At iis, quae consecravit sapientia, nocere non potest; nulla abolebit aetas, nulla deminuet;",
+              ko: "하지만 지혜가 거룩하게 바친 것은 세월도 해칠 수 없습니다. 어떤 시대도 그것을 지우거나 줄이지 못하지요."
+            },
+            {
+              id: "15.4.5",
+              la: "sequens ac deinde semper ulterior aliquid ad venerationem conferet, quoniam quidem in vicino versatur invidia, simplicius longe posita miramur.",
+              ko: "오히려 다음 시대, 그다음 시대가 갈수록 더 큰 존경을 보탭니다. 가까이 있는 것에는 시샘이 따르지만, 멀리 있는 것은 훨씬 순수하게 우러러보기 때문이지요."
+            },
+            {
+              id: "15.5.1",
+              la: "Sapientis ergo multum patet vita, non idem illum qui ceteros terminus cludit.",
+              ko: "그러니 지혜로운 사람의 인생은 넓게 펼쳐집니다. 다른 사람들을 가두는 경계가 그를 가두지는 못하지요."
+            },
+            {
+              id: "15.5.2",
+              la: "Solus generis humani legibus solvitur; omnia illi saecula ut deo serviunt.",
+              ko: "그 혼자만이 사람에게 정해진 법칙에서 풀려납니다. 모든 시대가 신을 섬기듯 그를 섬기지요."
+            },
+            {
+              id: "15.5.3",
+              la: "Transit tempus aliquod? Hoc recordatione comprendit.",
+              ko: "어떤 시간이 지나갔습니까? 그는 그것을 기억으로 붙잡습니다."
+            },
+            {
+              id: "15.5.4",
+              la: "Instat? Hoc utitur.",
+              ko: "지금 곁에 있습니까? 그는 그것을 씁니다."
+            },
+            {
+              id: "15.5.5",
+              la: "Venturum est? Hoc praecipit.",
+              ko: "앞으로 올 시간입니까? 그는 그것을 미리 맞이합니다."
+            },
+            {
+              id: "15.5.6",
+              la: "Longam illi vitam facit omnium temporum in unum conlatio.",
+              ko: "모든 시간을 하나로 모으니, 그의 인생은 길어집니다."
+            }
+          ]
         }
       ]
     }
