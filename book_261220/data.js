@@ -996,7 +996,7 @@ window.LIBRARY = {
             {
               id: "12.3.2",
               la: "Quomodo irascuntur, si tonsor paulo neglegentior fuit, tamquam virum tonderet!",
-              ko: "이발사가 조금만 소홀해도, 마치 진짜 사내의 머리라도 깎은 듯 얼마나 화를 냅니까!"
+              ko: "이발사가 조금만 소홀해도 얼마나 화를 내는지요! 마치 사내 머리 깎듯 거칠게 다뤘다는 듯이 말입니다."
             },
             {
               id: "12.3.3",
