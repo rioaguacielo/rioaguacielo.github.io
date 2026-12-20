@@ -36,6 +36,11 @@ window.LIBRARY = {
               id: "1.3.1",
               la: "Non exiguum temporis habemus, sed multum perdidimus.",
               ko: "우리에게 주어진 시간이 적은 게 아닙니다. 우리가 그만큼 많이 흘려보냈을 뿐이지요."
+            },
+            {
+              id: "1.3.2",
+              la: "Satis longa vita et in maximarum rerum consummationem large data est, si tota bene collocaretur; sed ubi per luxum ac neglegentiam diffluit, ubi nulli bonae rei impenditur, ultima demum necessitate cogente, quam ire non intelleximus transisse sentimus.",
+              ko: "인생은 충분히 깁니다. 잘 쓰기만 하면 큰일을 이루고도 남지요. 그런데 사치와 무심함 속에 허투루 흘려보내면, 마지막 순간에야 깨닫습니다. 흘러가는 줄도 몰랐던 인생이 이미 다 지나갔다는 것을."
             }
           ]
         }
