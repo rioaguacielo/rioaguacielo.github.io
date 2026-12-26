@@ -506,10 +506,19 @@
       .hero-deco .d2 { width: 200px; height: 200px; right: -60px; top: 60px; }
       .hero-deco .d3 { display: none; }
     }
+    /* 블로그 두 곳을 펼쳐 보는 메뉴 */
+    .nav-blog { position: relative; }
+    nav ul { align-items: baseline; }
+    .contact-list a { display: inline-block; }
+    .nav-blog summary { cursor: pointer; list-style: none; }
+    .nav-blog summary::-webkit-details-marker { display: none; }
+    .nav-blog summary:hover, .nav-blog[open] summary { color: var(--accent); }
+    .nav-blog div { position: absolute; top: calc(100% + .7rem); right: -1rem; background: #fff; border: 1px solid var(--border-color); border-radius: 10px; box-shadow: 0 10px 28px rgba(15,42,61,.14); padding: .4rem 0; white-space: nowrap; }
+    .nav-blog div a { display: block; padding: .6rem 1.1rem; font-size: .92rem; }
     /* 메뉴 5개가 좁은 화면에서 잘리지 않게 */
     @media (max-width: 430px) {
       nav ul { gap: .6rem; }
-      nav a { font-size: .82rem; }
+      nav a, .nav-blog summary { font-size: .82rem; }
     }
 </style>
 </head>
@@ -522,7 +531,15 @@
           <li><a href="#work">Work</a></li>
           <li><a href="#price">Price</a></li>
           <li><a href="#about">About</a></li>
-          <li><a href="https://therio.tistory.com" target="_blank" rel="noopener">Blog</a></li>
+          <li>
+            <details class="nav-blog">
+              <summary>Blog</summary>
+              <div>
+                <a href="https://therio.tistory.com" target="_blank" rel="noopener">더로드의 작업노트</a>
+                <a href="https://omnicanvas.tistory.com" target="_blank" rel="noopener">옴니캔버스 블로그</a>
+              </div>
+            </details>
+          </li>
           <li><a href="#contact">Contact</a></li>
         </ul>
       </nav>
@@ -1168,7 +1185,7 @@
         <ul class="contact-list">
           <li>전화 <a href="tel:031-886-1915">031-886-1915</a></li>
           <li>이메일 <a href="mailto:road725@daum.net">road725@daum.net</a></li>
-          <li>블로그 <a href="https://therio.tistory.com" target="_blank" rel="noopener">옴니캔버스 작업노트</a></li>
+          <li>블로그 <a href="https://therio.tistory.com" target="_blank" rel="noopener">더로드의 작업노트</a> · <a href="https://omnicanvas.tistory.com" target="_blank" rel="noopener">옴니캔버스 블로그</a></li>
           <li>서비스 지역 여주 · 이천 · 양평 · 원주 중심, 서울 · 경기 · 인천 · 강원 · 충청권</li>
         </ul>
         <!-- 문의 양식: 구글 Apps Script(홈페이지 문의 접수) → 시트 저장 + 메일 알림. 화인회 사이트와 같은 주소를 쓰고 site 값으로 구분 -->
@@ -1219,6 +1236,11 @@
         });
       });
     });
+
+    // 블로그 메뉴: 바깥을 누르거나 Esc를 누르면 닫습니다.
+    const nb = document.querySelector('.nav-blog');
+    document.addEventListener('click', e => { if (!nb.contains(e.target) || e.target.closest('.nav-blog a')) nb.open = false; });
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') nb.open = false; });
 
     // 책 작업물: 표지를 누르면 내지 여러 쪽을 넘겨 볼 수 있습니다.
     const lb = document.createElement('div');
